@@ -2969,7 +2969,7 @@ f98cc8b2b6	InventoryTools/Logic/ItemRenderers/ItemGCExpertDeliverySourceRenderer
 bff6d9d6ae	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	69	translate	P1	Grand Company Shops	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	軍隊商店	
 b25761cdbf	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	70	translate	P1	Can the item be purchased at your grand company shop?	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	此道具能否在你的軍隊商店購買？	
 7b2cdbaebb	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	82	translate	P1	Cost: {0} x {1}	!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0	花費：{0} x {1}	
-20001b9bfb	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	88	translate	P1	Rank Required: 		所需軍銜：	
+20001b9bfb	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	88	translate	P1	Rank Required: 		所需等級：	
 b04908efba	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	103	preserve	-	(			
 4f9605a470	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	103	preserve	-	)			
 d0ab3c8d4c	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	124	preserve	-	{0}			
@@ -4829,7 +4829,7 @@ a57dae8e40	InventoryTools/Ui/Windows/AirshipWindow.cs	54	internal-id	-	airship	a
 4f40a6ccc1	InventoryTools/Ui/Windows/AirshipWindow.cs	61	translate	P1	Airship Exploration Point with the ID {0} could not be found.	airship=飛空艇#glossary;ID=編號#Addon:1897:0	找不到編號為 {0} 的飛空艇探索點。	
 cf922e83df	InventoryTools/Ui/Windows/AirshipWindow.cs	66	translate	P1	Unlocked Via: 		解鎖方式：	
 bfe02959b6	InventoryTools/Ui/Windows/AirshipWindow.cs	66	translate	P1	N/A		N/A	
-a3e9361c39	InventoryTools/Ui/Windows/AirshipWindow.cs	67	translate	P1	Rank Required: 		所需軍銜：	
+a3e9361c39	InventoryTools/Ui/Windows/AirshipWindow.cs	67	translate	P1	Rank Required: 		所需等級：	
 c5021bb71a	InventoryTools/Ui/Windows/AirshipWindow.cs	73	translate	P1	Rewards (	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0	獎勵（	
 734341ec19	InventoryTools/Ui/Windows/AirshipWindow.cs	73	preserve	-	)			
 6030694345	InventoryTools/Ui/Windows/AirshipWindow.cs	80	internal-id	-	Reward			
@@ -6310,7 +6310,7 @@ e3bc0aa364	InventoryTools/Ui/Windows/SubmarineWindow.cs	62	translate	P1	Submarin
 b55b483472	InventoryTools/Ui/Windows/SubmarineWindow.cs	68	translate	P1	Submarine Exploration Point with the ID {0} could not be found.	ID=編號#Addon:1897:0	找不到編號為 {0} 的潛水艇探索點。	
 cc3ec5cb02	InventoryTools/Ui/Windows/SubmarineWindow.cs	73	translate	P1	Unlocked Via: 		解鎖方式：	
 5585414da3	InventoryTools/Ui/Windows/SubmarineWindow.cs	73	translate	P1	N/A		N/A	
-b803b2bba4	InventoryTools/Ui/Windows/SubmarineWindow.cs	74	translate	P1	Rank Required: 		所需軍銜：	
+b803b2bba4	InventoryTools/Ui/Windows/SubmarineWindow.cs	74	translate	P1	Rank Required: 		所需等級：	
 2a9698c0cc	InventoryTools/Ui/Windows/SubmarineWindow.cs	79	translate	P1	Rewards (	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0	獎勵（	
 ba00821569	InventoryTools/Ui/Windows/SubmarineWindow.cs	79	preserve	-	)			
 d25ec9aa91	InventoryTools/Ui/Windows/SubmarineWindow.cs	86	internal-id	-	Reward			
