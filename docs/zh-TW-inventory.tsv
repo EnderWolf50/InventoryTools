@@ -398,7 +398,7 @@ f75e45a45e	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	34	pres
 3fc5918b9b	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	44	translate	P1	Off Hand	Off Hand=副手#Addon:739:0	副手	
 afd4de14bc	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	46	translate	P1	Head	Head=頭部#Addon:740:0;Head=頭部裝備#Addon:4950:0;Head=・頭部#Addon:11983:0	頭部	
 7aa3cce580	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	48	translate	P1	Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	身體	
-91fa89f6f1	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	50	translate	P1	Gloves		手部	
+91fa89f6f1	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	50	translate	P1	Gloves		手臂	
 d10a468f56	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	52	translate	P1	Legs	Legs=腿部#Addon:744:0;Legs=腿部裝備#Addon:4954:0;Legs=・腿部#Addon:11986:0	腿部	
 993eebf847	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	54	translate	P1	Feet	Feet=腳部#Addon:745:0;Feet=・腳部#Addon:11987:0	腳部	
 53768d459c	InventoryTools/EquipmentSuggest/EquipmentSuggestSlotColumn.cs	56	translate	P1	Ears	Ears=耳部#Addon:746:0	耳部	
@@ -416,7 +416,7 @@ b86c3d438a	InventoryTools/EquipmentSuggest/EquipmentSuggestSourceTypeField.cs	28
 378f22fd05	InventoryTools/EquipmentSuggest/EquipmentSuggestSuggestionColumn.cs	50	internal-id	-	Suggestion			
 adba47a625	InventoryTools/EquipmentSuggest/EquipmentSuggestSuggestionColumn.cs	54	preserve	-				
 27c1705de6	InventoryTools/EquipmentSuggest/EquipmentSuggestSuggestionColumn.cs	66	translate	P1	Items	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	道具	
-3634b76bb8	InventoryTools/EquipmentSuggest/EquipmentSuggestSuggestionColumn.cs	143	translate	P1	This item is from outside the range visible as it's the closest item that matches, it has a lower level than the level of this column.		此道具超出可見範圍，因為它是最接近的符合道具，其等級低於此欄位的等級。	
+3634b76bb8	InventoryTools/EquipmentSuggest/EquipmentSuggestSuggestionColumn.cs	143	translate	P1	This item is from outside the range visible as it's the closest item that matches, it has a lower level than the level of this column.		此道具雖低於這一欄的等級，仍是符合條件且等級最接近的道具，因此列在這裡。	
 2d600c74cc	InventoryTools/EquipmentSuggest/EquipmentSuggestSuggestionColumn.cs	155	internal-id	-	RightClickMenu			
 bf7b0b55b7	InventoryTools/EquipmentSuggest/EquipmentSuggestSuggestionColumn.cs	165	preserve	-	RightClickMenu			
 2f87f0a552	InventoryTools/EquipmentSuggest/EquipmentSuggestSuggestionColumn.cs	206	preserve	-				
@@ -433,7 +433,7 @@ bc176b686b	InventoryTools/EquipmentSuggest/EquipmentSuggestToolModeCategorySetti
 ec840bcadc	InventoryTools/EquipmentSuggest/EquipmentSuggestToolModeCategorySetting.cs	39	translate	P1	Combat (Tank)	Tank=防護職業#Addon:1082:0;Tank=防護系#Addon:10669:0	戰鬥（防護職業）	wrapped at use (ChoiceSetting draw)
 cb989aeba3	InventoryTools/EquipmentSuggest/EquipmentSuggestToolModeCategorySetting.cs	40	translate	P1	Combat (Healer)	Healer=治療職業#Addon:1083:0;Healer=治療#Addon:4913:0	戰鬥（治療職業）	wrapped at use (ChoiceSetting draw)
 444b29b544	InventoryTools/EquipmentSuggest/EquipmentSuggestToolModeCategorySetting.cs	41	translate	P1	Combat (Melee)	Melee=近戰職業#Addon:1621:0	戰鬥（近戰職業）	wrapped at use (ChoiceSetting draw)
-8846cb52e8	InventoryTools/EquipmentSuggest/EquipmentSuggestToolModeCategorySetting.cs	42	translate	P1	Combat (Ranged)		戰鬥（遠程）	wrapped at use (ChoiceSetting draw)
+8846cb52e8	InventoryTools/EquipmentSuggest/EquipmentSuggestToolModeCategorySetting.cs	42	translate	P1	Combat (Ranged)		戰鬥（遠程職業）	wrapped at use (ChoiceSetting draw)
 e2755e7db0	InventoryTools/EquipmentSuggest/EquipmentSuggestViewModeSetting.cs	19	preserve	-	EquipSuggestViewMode			
 c84be34958	InventoryTools/EquipmentSuggest/EquipmentSuggestViewModeSetting.cs	19	translate	P1	View Mode		檢視模式	wrapped at use (Setting/Filter base draw)
 c1158ed2ee	InventoryTools/EquipmentSuggest/EquipmentSuggestViewModeSetting.cs	19	translate	P1	Should the equipment recommendation screen be compact or normal?		裝備推薦畫面要使用精簡還是一般檢視？	wrapped at use (Setting/Filter base draw)
@@ -1026,14 +1026,14 @@ eec7aee383	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	118	preserv
 371e0f45c7	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	124	translate	P1	Teleport	Teleport=傳送#Addon:186:0	傳送	
 de1538e738	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	124	preserve	-	_			
 9ffc93ffa9	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	124	preserve	-	_			
-f5768ded6d	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	192	translate	P1	 (Up in 		 （出現於	
+f5768ded6d	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	192	translate	P1	 (Up in 		 （距離出現還有 	
 a8c4ec7316	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	194	preserve	-	)			
-00a1c1e0dd	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	201	translate	P1	 (Up for 		 （持續	
+00a1c1e0dd	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	201	translate	P1	 (Up for 		 （剩餘開放時間：	
 a056c792eb	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	203	preserve	-	)			
 c0e9efb665	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	221	preserve	-	: 			
-b3d7cb4569	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	227	translate	P1	 (Up in 		 （出現於	
+b3d7cb4569	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	227	translate	P1	 (Up in 		 （距離出現還有 	
 32fa986737	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	229	preserve	-	)			
-fcccf0cca7	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	236	translate	P1	 (Up for 		 （持續	
+fcccf0cca7	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	236	translate	P1	 (Up for 		 （剩餘開放時間：	
 f92d0dfbdb	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	238	preserve	-	)			
 f82b09d9a7	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	258	translate	P1	Gather		採集	
 c73688d55f	InventoryTools/Logic/Columns/Buttons/CraftGatherColumn.cs	260	preserve	-	/gather 			
@@ -1075,7 +1075,7 @@ f807ac0bea	InventoryTools/Logic/Columns/Buttons/CustomButtonColumn.cs	51	parser	
 921b0fac27	InventoryTools/Logic/Columns/Buttons/CustomButtonColumn.cs	59	preserve	-	/			
 036a56be5c	InventoryTools/Logic/Columns/Buttons/CustomLinkButtonColumn.cs	23	preserve	-	cb_action			
 13761e6bf5	InventoryTools/Logic/Columns/Buttons/CustomLinkButtonColumn.cs	23	translate	P1	Command	Command=項目#Addon:1783:0;Command=指令#Addon:4965:0	指令	
-d3c45c5e42	InventoryTools/Logic/Columns/Buttons/CustomLinkButtonColumn.cs	24	translate	P1	The web link to open. You can add the ***Name*** to output the name of the item or ***ID*** to output the name of the item in the command.	ID=編號#Addon:1897:0	要開啟的網頁連結。可加入 ***Name*** 輸出道具名稱，或 ***ID*** 在命令中輸出道具編號。	
+d3c45c5e42	InventoryTools/Logic/Columns/Buttons/CustomLinkButtonColumn.cs	24	translate	P1	The web link to open. You can add the ***Name*** to output the name of the item or ***ID*** to output the name of the item in the command.	ID=編號#Addon:1897:0	要開啟的網頁連結。可在連結中加入 ***Name*** 或 ***ID***，分別帶入道具名稱或編號。	
 d7cc026c64	InventoryTools/Logic/Columns/Buttons/CustomLinkButtonColumn.cs	25	preserve	-				
 e5a48dd998	InventoryTools/Logic/Columns/Buttons/CustomLinkButtonColumn.cs	25	preserve	-	https://site.com			
 45b694c2ec	InventoryTools/Logic/Columns/Buttons/CustomLinkButtonColumn.cs	26	preserve	-	cb_label			
@@ -1179,9 +1179,9 @@ d231fa3eaa	InventoryTools/Logic/Columns/ColumnSettings/SourceTypeSelectorSetting
 5e699f1f2b	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	42	internal-id	-	Display Mode	Display Mode=功能表模式#Addon:14466:0		
 7bfae5a256	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	43	translate	P1	Display Mode	!Display Mode=功能表模式#Addon:14466:0	顯示模式	wrapped at use (Setting/Filter/Column base draw)
 2380243fb6	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	44	translate	P1	Choose the display mode of the dye column	!Display Mode=功能表模式#Addon:14466:0	選擇染色欄位的顯示模式	wrapped at use (Setting/Filter/Column base draw)
-f5bc73cc33	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	60	translate	P1	First Dye Only	Dye=染色#Addon:4695:0;Dye=開始染色#Addon:4706:0	僅第一染色	
-21b562ebda	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	61	translate	P1	Second Dye Only	Dye=染色#Addon:4695:0;Dye=開始染色#Addon:4706:0	僅第二染色	
-bae5b155c8	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	62	translate	P1	Both Dyes	Dyes=染劑#Addon:4703:0	兩種染劑	
+f5bc73cc33	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	60	translate	P1	First Dye Only	Dye=染色#Addon:4695:0;Dye=開始染色#Addon:4706:0	只顯示第一個染色欄位	
+21b562ebda	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	61	translate	P1	Second Dye Only	Dye=染色#Addon:4695:0;Dye=開始染色#Addon:4706:0	只顯示第二個染色欄位	
+bae5b155c8	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	62	translate	P1	Both Dyes	!Dyes=染劑#Addon:4703:0	顯示兩個染色欄位	
 811b19b47c	InventoryTools/Logic/Columns/ColumnSettings/StainColumnSetting.cs	63	translate	P1	Not Set		未設定	
 7cb2f30f60	InventoryTools/Logic/Columns/ColumnSettings/UseTypeSelectorSetting.cs	19	translate	P1	All		全部	
 770768a4d5	InventoryTools/Logic/Columns/ColumnSettings/UseTypeSelectorSetting.cs	49	preserve	-	UseTypes			
@@ -1217,7 +1217,7 @@ ad30d1788c	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	161	transla
 d2a5380545	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	165	translate	P1	Amount Missing: 		缺少數量：	
 39ea6212c2	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	168	translate	P1	Amount Craftable: 	Craftable=可製作數量#Addon:1439:0	可製作數量：	
 bba0125c71	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	172	translate	P1	Craft Operations Required: 	!Craft=開始製作#Addon:14304:0	所需製作次數：	
-9195d5bcb4	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	174	translate	P1	Recipe Yield: 	Yield=收穫數#Addon:14319:0	配方收穫數：	
+9195d5bcb4	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	174	translate	P1	Recipe Yield: 	!Yield=收穫數#Addon:14319:0	每次製作產量：	
 c31290a312	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	182	translate	P1	Ingredients: 		素材：	
 ab5f23b3a7	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	189	preserve	-	: 			
 b964160e53	InventoryTools/Logic/Columns/CraftAmountRequiredColumn.cs	198	translate	P1	Amount Required		所需數量	wrapped at use (Setting/Filter/Column base draw)
@@ -1266,7 +1266,7 @@ d546fddf2a	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	134	preserve	-	Co
 c058abff16	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	147	preserve	-	ConfigureRetainerSettings			
 16979f92c8	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	151	translate	P1	Retrieve from Retainer:	Retrieve from Retainer=從僱員處取回#Addon:98:0	從僱員處取回：	
 a39c6f5954	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	160	preserve	-	ConfigureMarketWorldPreference			
-639ff3365b	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	164	translate	P1	Prefer Market World:	Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	偏好的市場 World：	
+639ff3365b	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	164	translate	P1	Prefer Market World:	!Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	優先查價的 World：	
 e0ab99f526	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	169	preserve	-	ConfigureItemPriceOverride			
 7e06bae0f8	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	173	translate	P1	Market Price:	Market=市場#Addon:6556:0	市場價格：	
 19f2c188fe	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	193	preserve	-	cnf_			
@@ -1280,7 +1280,7 @@ c0446dd3f7	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	195	internal-id	-
 665c595734	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	207	translate	P1	Zone: 	zone=區域#glossary	區域：	
 1dfbae35f3	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	207	translate	P1	Use Default		使用預設值	
 bd688c2898	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	207	translate	P1	Use Default		使用預設值	
-40cdccfe4d	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	210	translate	P1	Market World Preference: 	Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	市場 World 偏好：	
+40cdccfe4d	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	210	translate	P1	Market World Preference: 	Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	市場價格來源偏好（World）：	
 7f77ebb972	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	210	translate	P1	Use Default		使用預設值	
 c3afe97fc5	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	210	translate	P1	Use Default		使用預設值	
 11f3e69396	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	211	translate	P1	Market Price Override: 	Market=市場#Addon:6556:0	覆寫市場價格：	
@@ -1335,8 +1335,8 @@ ddde39766e	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	590	preserve	-
 0dbfeea41c	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	594	internal-id	-				
 ab0f859202	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	596	parser	-				
 aab83e9a4c	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	618	translate	P1	Use Default		使用預設值	
-07a8bf2bbd	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	619	translate	P1	Market World Preference:	Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	市場 World 偏好：	
-140a1c8222	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	621	translate	P1	Override the market world preferences for this item. If you select a world here, the craft pricer will attempt to take prices from this world first then follow the normal rules for craft pricing.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	覆寫此道具的市場 World 偏好。若在此選擇 World，製作計價會先嘗試採用該 World 的價格，再依照一般的製作計價規則。	
+07a8bf2bbd	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	619	translate	P1	Market World Preference:	Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	市場價格來源偏好（World）：	
+140a1c8222	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	621	translate	P1	Override the market world preferences for this item. If you select a world here, the craft pricer will attempt to take prices from this world first then follow the normal rules for craft pricing.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	覆寫此道具的市場價格來源偏好。若在此選擇一個 World，製作計價會先嘗試採用該 World 的價格，再依照一般的製作計價規則。	
 b39f5d68a7	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	622	internal-id	-				
 a29629f686	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	626	translate	P1	Use Default		使用預設值	
 dd3e5f1567	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	660	translate	P1	Use Default		使用預設值	
@@ -1440,12 +1440,12 @@ e556b14965	InventoryTools/Logic/Columns/EquippableColumn.cs	16	preserve	-
 325f512f80	InventoryTools/Logic/Columns/EquippableColumn.cs	18	translate	P1	Equipped By (Class/Job)	!Equipped=裝備中#Addon:1391:0;Class/Job=職業#Addon:294:0;Class/Job=按職業排序#Addon:13992:0;Class/Job=職業名#Addon:14108:0	可裝備（職業）	wrapped at use (Setting/Filter/Column base draw)
 5a642164af	InventoryTools/Logic/Columns/EquippableColumn.cs	20	translate	P1	Shows what class/job an item can be equipped by	Class/Job=職業#Addon:294:0;Class/Job=按職業排序#Addon:13992:0;Class/Job=職業名#Addon:14108:0	顯示道具可由哪些職業裝備	wrapped at use (Setting/Filter/Column base draw)
 5a3c980ede	InventoryTools/Logic/Columns/ExpertDeliverySealsColumn.cs	30	translate	P1	Expert Delivery Reward Seal Count	Expert Delivery=籌備稀有品#Addon:4574:0;Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0	籌備稀有品獎勵軍票數量	wrapped at use (Setting/Filter/Column base draw)
-54a17f4c56	InventoryTools/Logic/Columns/ExpertDeliverySealsColumn.cs	34	translate	P1	The number of seals that are rewarded when handing this item in as an expert delivery.	Expert Delivery=籌備稀有品#Addon:4574:0	以籌備稀有品繳交此道具時獎勵的軍票數量。	wrapped at use (Setting/Filter/Column base draw)
+54a17f4c56	InventoryTools/Logic/Columns/ExpertDeliverySealsColumn.cs	34	translate	P1	The number of seals that are rewarded when handing this item in as an expert delivery.	Expert Delivery=籌備稀有品#Addon:4574:0	透過「籌備稀有品」遞交此道具可獲得的軍票數量。	wrapped at use (Setting/Filter/Column base draw)
 ada253842f	InventoryTools/Logic/Columns/FavouritesColumn.cs	43	translate	P1	Click to favourite/unfavourite.		點擊以加入／移除最愛。	
 5ab6a25a65	InventoryTools/Logic/Columns/FavouritesColumn.cs	47	translate	P1	Favourite?		最愛？	wrapped at use (Setting/Filter/Column base draw)
 cef05a0be1	InventoryTools/Logic/Columns/FavouritesColumn.cs	49	translate	P1	Is this item in your list of favourites?		此道具是否在你的最愛列表中？	wrapped at use (Setting/Filter/Column base draw)
 6c908731ab	InventoryTools/Logic/Columns/FromCalamitySalvagerColumn.cs	14	translate	P1	Is from Calamity Salvager?	Calamity salvager=失物管理人#ENpcResident:1006004:0	來自失物管理人？	wrapped at use (Setting/Filter/Column base draw)
-91da9064fc	InventoryTools/Logic/Columns/FromCalamitySalvagerColumn.cs	16	translate	P1	Is this item available at a calmity salvager?		此道具能否在打撈商人處取得？	wrapped at use (Setting/Filter/Column base draw)
+91da9064fc	InventoryTools/Logic/Columns/FromCalamitySalvagerColumn.cs	16	translate	P1	Is this item available at a calmity salvager?		此道具能否從失物管理人處取得？	wrapped at use (Setting/Filter/Column base draw)
 697878d2fd	InventoryTools/Logic/Columns/GatheredByColumn.cs	22	translate	P1	Fishing	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	釣魚	
 a5d1a0534a	InventoryTools/Logic/Columns/GatheredByColumn.cs	25	preserve	-	,			
 95259b5f8e	InventoryTools/Logic/Columns/GatheredByColumn.cs	28	translate	P1	Gathered By?		採集職業？	wrapped at use (Setting/Filter/Column base draw)
@@ -1458,7 +1458,7 @@ eee9fae383	InventoryTools/Logic/Columns/GearSetColumn.cs	31	translate	P1	Gearset
 5ffd1daedc	InventoryTools/Logic/Columns/GearSetColumn.cs	33	translate	P1	Provides the gearsets that an item is part of.		列出包含此道具的套裝。	wrapped at use (Setting/Filter/Column base draw)
 ed44540bab	InventoryTools/Logic/Columns/HasBeenGatheredColumn.cs	24	translate	P1	Logged in Gathering Log?	Gathering Log=採集筆記#Addon:610:0	已記錄於採集筆記？	wrapped at use (Setting/Filter/Column base draw)
 a5109a1686	InventoryTools/Logic/Columns/HasBeenGatheredColumn.cs	25	translate	P1	Logged?		已記錄？	wrapped at use (Setting/Filter/Column base draw)
-b1ac249c41	InventoryTools/Logic/Columns/HasBeenGatheredColumn.cs	29	translate	P1	Has this gathering item been gathered at least once by the currently logged in character? This only supports mining and botany at present.		目前登入的角色是否至少採集過此採集道具一次？目前僅支援採礦與園藝。	wrapped at use (Setting/Filter/Column base draw)
+b1ac249c41	InventoryTools/Logic/Columns/HasBeenGatheredColumn.cs	29	translate	P1	Has this gathering item been gathered at least once by the currently logged in character? This only supports mining and botany at present.		目前登入的角色是否至少採集過此道具一次？目前僅支援採掘與園藝。	wrapped at use (Setting/Filter/Column base draw)
 375d60eb92	InventoryTools/Logic/Columns/HiddenNodeColumn.cs	19	translate	P1	Is From Hidden Node?	!Hidden=隱藏資源#Addon:627:0;node=採集點#glossary	來自隱藏採集點？	wrapped at use (Setting/Filter/Column base draw)
 6647fe26cb	InventoryTools/Logic/Columns/HiddenNodeColumn.cs	20	translate	P1	Hidden Node?	!Hidden=隱藏資源#Addon:627:0;node=採集點#glossary	隱藏採集點？	wrapped at use (Setting/Filter/Column base draw)
 7c4edfffe7	InventoryTools/Logic/Columns/HiddenNodeColumn.cs	22	translate	P1	Is this item available at a hidden node?	node=採集點#glossary	此道具能否在隱藏採集點取得？	wrapped at use (Setting/Filter/Column base draw)
@@ -1530,11 +1530,11 @@ b86991a5d7	InventoryTools/Logic/Columns/MarketBoardMinTotalPriceColumn.cs	88	tra
 43b06eb5d6	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	31	preserve	-	loading...			
 5b89614f8b	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	32	translate	P1	untradable		無法交易	
 eac2a154e6	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	102	translate	P1	No data available		沒有可用資料	
-512d2c2deb	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	107	translate	P1	Listings: 		上架：	
+512d2c2deb	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	107	translate	P1	Listings: 		上架清單：	
 6d76115679	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	112	translate	P1	 available at 		 個，單價	
 cabef9b7a4	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	113	translate	P1	 (HQ)	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	（優質）	
 42ae24b5e8	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	113	preserve	-				
-82b8a82feb	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	119	translate	P1	History: 		歷史：	
+82b8a82feb	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	119	translate	P1	History: 		成交紀錄：	
 53dc5a3a08	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	124	translate	P1	 available at 		 個，單價	
 7dedf7a67f	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	125	translate	P1	 (HQ)	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	（優質）	
 ffe622ad79	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	125	preserve	-				
@@ -1545,8 +1545,8 @@ bbf45eccc8	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	30	pre
 ef79689091	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	31	translate	P1	untradable		無法交易	
 5286fd6334	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	103	preserve	-	Market Board 	Market Board=市場佈告板#PlaceName:1281:0		column Name kept English for exports and saved columns; the header draws the wrapped RenderName
 6cf91412bf	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	103	preserve	-	 Day Sale Count			column Name kept English for exports and saved columns; the header draws the wrapped RenderName
-d121096768	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	107	translate	P1	MB {0} Day Sales		MB {0} 天銷售	
-0ccd34978f	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	111	translate	P1	Shows the number of sales over a {0} day period for the item. If no world is selected, your home world is used. This data is sourced from universalis.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具在 {0} 天內的銷售數量。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	
+d121096768	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	107	translate	P1	MB {0} Day Sales		市場佈告板近 {0} 天成交筆數	
+0ccd34978f	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	111	translate	P1	Shows the number of sales over a {0} day period for the item. If no world is selected, your home world is used. This data is sourced from universalis.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示此道具在 {0} 天內的成交筆數。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	
 dc9eabd96d	InventoryTools/Logic/Columns/MarketBoardTotalPriceColumn.cs	65	translate	P1	Market Board Average Total Price(Qty * Price) NQ/HQ	Market Board=市場佈告板#PlaceName:1281:0;Total Price=價格#Addon:955:0;NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場佈告板平均總價（數量 * 價格）普通/優質	wrapped at use (Setting/Filter/Column base draw)
 27c702d31a	InventoryTools/Logic/Columns/MarketBoardTotalPriceColumn.cs	66	translate	P1	MB Avg. Total NQ/HQ	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場平均總價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
 d09baae972	InventoryTools/Logic/Columns/MarketBoardTotalPriceColumn.cs	68	translate	P1	Shows the average price of both the NQ and HQ form of the item and multiplies it by the quantity available. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具普通與優質版本的平均價格，並乘以可用數量。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
@@ -1672,13 +1672,13 @@ c159acc4fc	InventoryTools/Logic/Columns/UiCategoryColumn.cs	25	translate	P1	Cate
 ec02322796	InventoryTools/Logic/Columns/UiCategoryColumn.cs	26	translate	P1	Category	Category=種類#Addon:612:0;Category=索引#Addon:5490:0;Category=全部條目#Addon:5495:0;Category=範圍#Addon:6624:0;Category=分類#Addon:9075:0;Category=主分類#Addon:13502:0;Category=類別#Addon:14644:0;Category=海島產品分類#Addon:15167:0	分類	wrapped at use (Setting/Filter/Column base draw)
 14f80e24e0	InventoryTools/Logic/Columns/UiCategoryColumn.cs	28	translate	P1	The category of the item.		道具的分類。	wrapped at use (Setting/Filter/Column base draw)
 49b3195c6c	InventoryTools/Logic/Columns/UptimeColumn.cs	33	translate	P1	Next Gather Uptime		下次可採集時間	wrapped at use (Setting/Filter/Column base draw)
-2c955ac4a5	InventoryTools/Logic/Columns/UptimeColumn.cs	35	translate	P1	Shows how long an item will be available to gather if it's already spawned, and when the next time an item will be available to gather		若道具已出現，顯示可採集的剩餘時間，以及下次可採集的時間	wrapped at use (Setting/Filter/Column base draw)
-adcbe2d4ae	InventoryTools/Logic/Columns/UptimeColumn.cs	52	translate	P1	Up in 		出現於	
-6e8dd7b918	InventoryTools/Logic/Columns/UptimeColumn.cs	61	translate	P1	Up for 		持續	
+2c955ac4a5	InventoryTools/Logic/Columns/UptimeColumn.cs	35	translate	P1	Shows how long an item will be available to gather if it's already spawned, and when the next time an item will be available to gather		顯示此道具目前還能採集多久（若採集點已出現），以及下次何時可採集。	wrapped at use (Setting/Filter/Column base draw)
+adcbe2d4ae	InventoryTools/Logic/Columns/UptimeColumn.cs	52	translate	P1	Up in 		距離出現還有 	
+6e8dd7b918	InventoryTools/Logic/Columns/UptimeColumn.cs	61	translate	P1	Up for 		剩餘開放時間：	
 94557d13e4	InventoryTools/Logic/Columns/UptimeColumn.cs	82	preserve	-	: 			
-2be254ff85	InventoryTools/Logic/Columns/UptimeColumn.cs	88	translate	P1	 (Up in 		 （出現於	
+2be254ff85	InventoryTools/Logic/Columns/UptimeColumn.cs	88	translate	P1	 (Up in 		 （距離出現還有 	
 c357e2fe6b	InventoryTools/Logic/Columns/UptimeColumn.cs	90	preserve	-	)			
-ee990ea18e	InventoryTools/Logic/Columns/UptimeColumn.cs	97	translate	P1	 (Up for 		 （持續	
+ee990ea18e	InventoryTools/Logic/Columns/UptimeColumn.cs	97	translate	P1	 (Up for 		 （剩餘開放時間：	
 445091c07c	InventoryTools/Logic/Columns/UptimeColumn.cs	99	preserve	-	)			
 e07235b85f	InventoryTools/Logic/Columns/UseIconsColumn.cs	46	internal-id	-	requirement			column setting key
 af51d5f25d	InventoryTools/Logic/Columns/UseIconsColumn.cs	46	translate	P1	Requires		需要	
@@ -1832,7 +1832,7 @@ cd8f91ceb8	InventoryTools/Logic/Features/FiltersFeature.cs	20	translate	P1	Sampl
 e879f6c624	InventoryTools/Logic/Features/FiltersFeature.cs	21	translate	P1	Select which sample item lists you'd like to install by default. These are good examples of the types of lists that are possible within Allagan Tools.	!Tools=其他#Addon:14286:0	選擇預設要安裝的範例道具列表。這些是 Allagan Tools 中可建立的列表類型的好範例。	
 aa440e66dc	InventoryTools/Logic/Features/HotkeysFeature.cs	29	preserve	-	1.0.0.0			
 82d11391b4	InventoryTools/Logic/Features/HotkeysFeature.cs	30	translate	P1	Hotkeys		快速鍵	
-e3991cca4d	InventoryTools/Logic/Features/HotkeysFeature.cs	33	translate	P1	Set hotkeys for opening the various Allagan Tools windows. A hotkey to open the 'More Information' window for items is also available.	!Tools=其他#Addon:14286:0	設定開啟各個 Allagan Tools 視窗的快速鍵。也提供開啟道具「詳細資訊」視窗的快速鍵。	
+e3991cca4d	InventoryTools/Logic/Features/HotkeysFeature.cs	33	translate	P1	Set hotkeys for opening the various Allagan Tools windows. A hotkey to open the 'More Information' window for items is also available.	!Tools=其他#Addon:14286:0	設定開啟各個 Allagan Tools 視窗的快速鍵。也提供開啟道具「更多資訊」視窗的快速鍵。	
 7ff1a8041a	InventoryTools/Logic/Features/LayoutFeature.cs	18	translate	P1	Layout	Layout=選擇佈局#Addon:5798:0;Layout=佈局#Addon:5807:0;Layout=規劃#Addon:6237:0	佈局	
 7605870f42	InventoryTools/Logic/Features/LayoutFeature.cs	20	translate	P1	How should the main items window and craft windows be laid out? Should we display your lists as tabs or in a side bar?		主道具視窗與製作視窗該如何配置？要以分頁還是側邊欄顯示你的列表？	
 a541045e75	InventoryTools/Logic/Features/MarketboardIntegrationFeature.cs	18	translate	P1	Marketboard		市場佈告板	
@@ -2209,7 +2209,7 @@ a210b1b0bb	InventoryTools/Logic/Filters/CraftDefaultRetrieveFromRetainerOutputFi
 937e3a03e7	InventoryTools/Logic/Filters/CraftDefaultRetrieveFromRetainerOutputFilter.cs	35	translate	P1	What should the default 'Retrieve from Retainer' setting be for 'Output' items?	Retrieve from Retainer=從僱員處取回#Addon:98:0	「成品」道具的「從僱員處取回」預設設定為何？	wrapped at use (Setting/Filter/Column base draw)
 37fce531cd	InventoryTools/Logic/Filters/CraftDestinationInventoriesFilter.cs	16	preserve	-	CraftDestinationInventories			
 3d7489a9dd	InventoryTools/Logic/Filters/CraftDestinationInventoriesFilter.cs	17	translate	P1	Inventories to Retrieve To	!Retrieve=回收#Addon:640:0	取出目標物品欄	wrapped at use (Setting/Filter/Column base draw)
-c76626fba1	InventoryTools/Logic/Filters/CraftDestinationInventoriesFilter.cs	20	translate	P1	Which inventories should the crafting list attempt to sort the items found in 'Inventories to Retrieve From' to? 	!Items Found=獲得道具#Addon:6592:0;!Retrieve=回收#Addon:640:0	製作列表應嘗試將在「要取出的物品欄」中找到的道具整理到哪些物品欄？	wrapped at use (Setting/Filter/Column base draw)
+c76626fba1	InventoryTools/Logic/Filters/CraftDestinationInventoriesFilter.cs	20	translate	P1	Which inventories should the crafting list attempt to sort the items found in 'Inventories to Retrieve From' to? 	!Items Found=獲得道具#Addon:6592:0;!Retrieve=回收#Addon:640:0	製作列表應嘗試將在「取出來源物品欄」中找到的道具整理到哪些物品欄？	wrapped at use (Setting/Filter/Column base draw)
 bcef3e244b	InventoryTools/Logic/Filters/CraftDisplayModeFilter.cs	28	preserve	-	CraftDisplayMode			
 e8f553dc12	InventoryTools/Logic/Filters/CraftDisplayModeFilter.cs	29	translate	P1	Craft Display Mode	!Craft=開始製作#Addon:14304:0;!Display Mode=功能表模式#Addon:14466:0	製作顯示模式	wrapped at use (Setting/Filter/Column base draw)
 35d3be757e	InventoryTools/Logic/Filters/CraftDisplayModeFilter.cs	32	translate	P1	Should the craft items be placed in a single table or grouped into multiple tabs.		製作道具要放在單一表格，還是分組到多個分頁。	wrapped at use (Setting/Filter/Column base draw)
@@ -2217,7 +2217,7 @@ b054e3554d	InventoryTools/Logic/Filters/CraftDisplayModeFilter.cs	61	translate	P
 509fc3dff1	InventoryTools/Logic/Filters/CraftDisplayModeFilter.cs	63	translate	P1	Single Table		單一表格	
 d357a7353e	InventoryTools/Logic/Filters/CraftEverythingElseGroupFilter.cs	41	preserve	-	CraftEverythingElseGroupFilter			
 ffb8521c47	InventoryTools/Logic/Filters/CraftEverythingElseGroupFilter.cs	42	translate	P1	Group Everything Else By		其他項目分組方式	wrapped at use (Setting/Filter/Column base draw)
-4da074737e	InventoryTools/Logic/Filters/CraftEverythingElseGroupFilter.cs	45	translate	P1	How should everything else not in it's own group be grouped?		不屬於任何群組的其他道具該如何分組？	wrapped at use (Setting/Filter/Column base draw)
+4da074737e	InventoryTools/Logic/Filters/CraftEverythingElseGroupFilter.cs	45	translate	P1	How should everything else not in it's own group be grouped?		未單獨成組的其他道具該如何分組？	wrapped at use (Setting/Filter/Column base draw)
 d586789861	InventoryTools/Logic/Filters/CraftEverythingElseGroupFilter.cs	64	translate	P1	Together		合併	
 d1df086027	InventoryTools/Logic/Filters/CraftEverythingElseGroupFilter.cs	66	translate	P1	Zone	zone=區域#glossary	區域	
 4e0bba0747	InventoryTools/Logic/Filters/CraftHeaderColourFilter.cs	13	preserve	-	CraftHeaderColour			
@@ -2284,10 +2284,10 @@ adac60e237	InventoryTools/Logic/Filters/CraftSourceInventoriesFilter.cs	20	trans
 d071dc1152	InventoryTools/Logic/Filters/CraftTrackerTrackCombatDropFilter.cs	23	translate	P1	When you are in combat and an item drops and it matches one of the output items in this craft list, should it reduce the quantity of that item? The craft list must be active for this to count.	!Item Drops=掉落品訊息#Addon:1918:0	戰鬥中掉落的道具符合此製作列表中的某個成品時，是否要減少該道具的數量？製作列表必須處於啟用中才會計入。	wrapped at use (Setting/Filter/Column base draw)
 c10ccfc9cc	InventoryTools/Logic/Filters/CraftTrackerTrackCraftsFilter.cs	19	preserve	-	CraftTrackerTrackCrafts			
 0b7f395ce6	InventoryTools/Logic/Filters/CraftTrackerTrackCraftsFilter.cs	20	translate	P1	Track Crafts?		追蹤製作？	wrapped at use (Setting/Filter/Column base draw)
-ade0110a1d	InventoryTools/Logic/Filters/CraftTrackerTrackCraftsFilter.cs	23	translate	P1	When a craft is completed and it matches one of the output items in this craft list, should it reduce the quantity of that craft item? The craft list must be active for this to count.		完成製作且符合此製作列表中的某個成品時，是否要減少該製作道具的數量？製作列表必須處於啟用中才會計入。	wrapped at use (Setting/Filter/Column base draw)
+ade0110a1d	InventoryTools/Logic/Filters/CraftTrackerTrackCraftsFilter.cs	23	translate	P1	When a craft is completed and it matches one of the output items in this craft list, should it reduce the quantity of that craft item? The craft list must be active for this to count.		若製作完成的道具符合此製作列表中的某個成品，是否要減少該成品的數量？製作列表必須處於啟用中才會計入。	wrapped at use (Setting/Filter/Column base draw)
 c5f82d4b5f	InventoryTools/Logic/Filters/CraftTrackerTrackGatheringFilter.cs	19	preserve	-	CraftTrackerTrackGathering			
 01007f4452	InventoryTools/Logic/Filters/CraftTrackerTrackGatheringFilter.cs	20	translate	P1	Track Gathering?	!Gathering=採集特性#Addon:276:0;!Gathering=獲得力#Addon:277:0;!Gathering=採集資訊#Addon:1922:0;!Gathering=大地使者#Addon:13234:0;!Gathering=開拓採集#Addon:15391:0	追蹤採集？	wrapped at use (Setting/Filter/Column base draw)
-bda6e55226	InventoryTools/Logic/Filters/CraftTrackerTrackGatheringFilter.cs	23	translate	P1	When gathering is performed and it matches one of the output items in this craft list, should it reduce the quantity of that item? The craft list must be active for this to count.		進行採集且符合此製作列表中的某個成品時，是否要減少該道具的數量？製作列表必須處於啟用中才會計入。	wrapped at use (Setting/Filter/Column base draw)
+bda6e55226	InventoryTools/Logic/Filters/CraftTrackerTrackGatheringFilter.cs	23	translate	P1	When gathering is performed and it matches one of the output items in this craft list, should it reduce the quantity of that item? The craft list must be active for this to count.		若採集到的道具符合此製作列表中的某個成品，是否要減少該成品的數量？製作列表必須處於啟用中才會計入。	wrapped at use (Setting/Filter/Column base draw)
 39948a03d2	InventoryTools/Logic/Filters/CraftTrackerTrackMarketBoardFilter.cs	19	preserve	-	CraftTrackerTrackMarketBoard			
 a92df832e7	InventoryTools/Logic/Filters/CraftTrackerTrackMarketBoardFilter.cs	20	translate	P1	Track Market Board?	Market Board=市場佈告板#PlaceName:1281:0	追蹤市場佈告板？	wrapped at use (Setting/Filter/Column base draw)
 d42e1d9cc7	InventoryTools/Logic/Filters/CraftTrackerTrackMarketBoardFilter.cs	23	translate	P1	When you buy something off the market board and it matches one of the output items in this craft list, should it reduce the quantity of that item? The craft list must be active for this to count.	Market Board=市場佈告板#PlaceName:1281:0	在市場佈告板購買的東西符合此製作列表中的某個成品時，是否要減少該道具的數量？製作列表必須處於啟用中才會計入。	wrapped at use (Setting/Filter/Column base draw)
@@ -2387,7 +2387,7 @@ eb192a2921	InventoryTools/Logic/Filters/EquippableByRaceFilter.cs	24	translate	P
 6e665d75a1	InventoryTools/Logic/Filters/EquippableByRaceFilter.cs	25	translate	P1	Which races can this equipment be equipped by?		此裝備可由哪些種族裝備？	wrapped at use (Setting/Filter/Column base draw)
 020cd42e9b	InventoryTools/Logic/Filters/ExpertDeliverySealsFilter.cs	19	preserve	-	ExpertDeliverySeals			
 9c92f9e7b5	InventoryTools/Logic/Filters/ExpertDeliverySealsFilter.cs	20	translate	P1	Expert Delivery Reward Seal Count	Expert Delivery=籌備稀有品#Addon:4574:0;Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0	籌備稀有品獎勵軍票數量	wrapped at use (Setting/Filter/Column base draw)
-f9e8259528	InventoryTools/Logic/Filters/ExpertDeliverySealsFilter.cs	21	translate	P1	The number of seals that are rewarded when handing this item in as an expert delivery.	Expert Delivery=籌備稀有品#Addon:4574:0	以籌備稀有品繳交此道具時獎勵的軍票數量。	wrapped at use (Setting/Filter/Column base draw)
+f9e8259528	InventoryTools/Logic/Filters/ExpertDeliverySealsFilter.cs	21	translate	P1	The number of seals that are rewarded when handing this item in as an expert delivery.	Expert Delivery=籌備稀有品#Addon:4574:0	透過「籌備稀有品」遞交此道具可獲得的軍票數量。	wrapped at use (Setting/Filter/Column base draw)
 a00645ed76	InventoryTools/Logic/Filters/FavouritesFilter.cs	13	internal-id	-	favourites			
 405532e14c	InventoryTools/Logic/Filters/FavouritesFilter.cs	14	translate	P1	Is Favourite?		是否為最愛？	wrapped at use (Setting/Filter/Column base draw)
 e10951285d	InventoryTools/Logic/Filters/FavouritesFilter.cs	15	translate	P1	Is this item a favourite?		此道具是否為最愛？	wrapped at use (Setting/Filter/Column base draw)
@@ -2417,7 +2417,7 @@ a658562c04	InventoryTools/Logic/Filters/GlamourReadyCombinedFilter.cs	12	transla
 47d8e7b00c	InventoryTools/Logic/Filters/GlamourReadyCombinedFilter.cs	13	translate	P1	Is the item combined in the glamour chest?		此道具是否已在投影台中合併？	wrapped at use (Setting/Filter base draw)
 a15454e285	InventoryTools/Logic/Filters/HasBeenGatheredFilter.cs	19	preserve	-	HasBeenGathered			
 76b6399af7	InventoryTools/Logic/Filters/HasBeenGatheredFilter.cs	20	translate	P1	Has been gathered before?		曾經採集過？	wrapped at use (Setting/Filter/Column base draw)
-db44efd7ce	InventoryTools/Logic/Filters/HasBeenGatheredFilter.cs	21	translate	P1	Has this gathering item been gathered at least once by the currently logged in character? This only supports mining and botany at present.		目前登入的角色是否至少採集過此採集道具一次？目前僅支援採礦與園藝。	wrapped at use (Setting/Filter/Column base draw)
+db44efd7ce	InventoryTools/Logic/Filters/HasBeenGatheredFilter.cs	21	translate	P1	Has this gathering item been gathered at least once by the currently logged in character? This only supports mining and botany at present.		目前登入的角色是否至少採集過此道具一次？目前僅支援採掘與園藝。	wrapped at use (Setting/Filter/Column base draw)
 b9646daafd	InventoryTools/Logic/Filters/HighlightColorFilter.cs	15	preserve	-	HighlightColor			
 2ab8dbb0e5	InventoryTools/Logic/Filters/HighlightColorFilter.cs	16	translate	P1	Highlight Color	highlight=標示#glossary	標示顏色	wrapped at use (Setting/Filter/Column base draw)
 3093d342d7	InventoryTools/Logic/Filters/HighlightColorFilter.cs	19	translate	P1	The color to set the highlighted items to for this specific filter. If not overridden the global highlighting color will be used.		此篩選中被標示道具要設定的顏色。若未覆寫，會使用全域標示顏色。	wrapped at use (Setting/Filter/Column base draw)
@@ -2449,10 +2449,10 @@ d5652b6994	InventoryTools/Logic/Filters/IngredientSearchFilter.cs	74	translate	P
 7f94a5a68d	InventoryTools/Logic/Filters/IngredientSearchFilter.cs	94	parser	-				
 3853779090	InventoryTools/Logic/Filters/InvertHighlightingFilter.cs	14	preserve	-	InvertHighlighting			
 dde85c95db	InventoryTools/Logic/Filters/InvertHighlightingFilter.cs	15	translate	P1	Invert Highlighting?		反轉標示？	wrapped at use (Setting/Filter/Column base draw)
-e54022505e	InventoryTools/Logic/Filters/InvertHighlightingFilter.cs	16	translate	P1	Should all the items not matching the filter be highlighted instead? If set to N/A will use the 'Invert Highlighting' setting inside the general configuration.		是否改為標示所有不符合篩選的道具？若設為「不適用」，會使用一般設定中的「反轉標示」設定。	wrapped at use (Setting/Filter/Column base draw)
+e54022505e	InventoryTools/Logic/Filters/InvertHighlightingFilter.cs	16	translate	P1	Should all the items not matching the filter be highlighted instead? If set to N/A will use the 'Invert Highlighting' setting inside the general configuration.		是否改為標示所有不符合篩選的道具？若設為「N/A」，會使用一般設定中的「反轉標示」設定。	wrapped at use (Setting/Filter/Column base draw)
 3deab2a64e	InventoryTools/Logic/Filters/InvertTabHighlightingFilter.cs	14	preserve	-	InvertTabHighlighting			
 07f5418720	InventoryTools/Logic/Filters/InvertTabHighlightingFilter.cs	15	translate	P1	Invert Tab Highlighting?		反轉分頁標示？	wrapped at use (Setting/Filter/Column base draw)
-d573ea652b	InventoryTools/Logic/Filters/InvertTabHighlightingFilter.cs	16	translate	P1	Should all the items not matching the filter be highlighted instead? If set to N/A will use the 'Invert Highlighting' setting inside the general configuration.		是否改為標示所有不符合篩選的道具？若設為「不適用」，會使用一般設定中的「反轉標示」設定。	wrapped at use (Setting/Filter/Column base draw)
+d573ea652b	InventoryTools/Logic/Filters/InvertTabHighlightingFilter.cs	16	translate	P1	Should all the items not matching the filter be highlighted instead? If set to N/A will use the 'Invert Highlighting' setting inside the general configuration.		是否改為標示所有不符合篩選的道具？若設為「N/A」，會使用一般設定中的「反轉標示」設定。	wrapped at use (Setting/Filter/Column base draw)
 4eefe2cb69	InventoryTools/Logic/Filters/IsCollectableFilter.cs	12	preserve	-	IsCollectable			
 3ac5aa9566	InventoryTools/Logic/Filters/IsCollectableFilter.cs	12	translate	P1	Is Collectable?	Collectable=收藏品#Addon:1055:0;Collectable=可採集為收藏品#Addon:3827:0	是否為收藏品？	wrapped at use (Setting/Filter base draw)
 31b2382f34	InventoryTools/Logic/Filters/IsCollectableFilter.cs	12	translate	P1	Is the item collectable?		此道具是否為收藏品？	wrapped at use (Setting/Filter base draw)
@@ -2464,13 +2464,13 @@ b4f13d65c9	InventoryTools/Logic/Filters/IsCollectibleFilter.cs	23	translate	P1	I
 41b2593851	InventoryTools/Logic/Filters/IsGearSetFilter.cs	14	translate	P1	Is the item a part of a gearset?		此道具是否屬於某個套裝？	wrapped at use (Setting/Filter/Column base draw)
 95c3113158	InventoryTools/Logic/Filters/IsHQFilter.cs	12	internal-id	-	HQ	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0		
 019268ab8b	InventoryTools/Logic/Filters/IsHQFilter.cs	13	translate	P1	Is HQ?	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	是否為優質？	wrapped at use (Setting/Filter/Column base draw)
-f33a8285b1	InventoryTools/Logic/Filters/IsHQFilter.cs	14	translate	P1	Is the item High Quality?	Quality=品質#Addon:216:0;Quality=初期品質#Addon:1432:0;Quality=加工技能#Addon:13419:0	此道具是否為優質品質？	wrapped at use (Setting/Filter/Column base draw)
+f33a8285b1	InventoryTools/Logic/Filters/IsHQFilter.cs	14	translate	P1	Is the item High Quality?	!Quality=品質#Addon:216:0;!Quality=初期品質#Addon:1432:0;!Quality=加工技能#Addon:13419:0	此道具是否為優質？	wrapped at use (Setting/Filter/Column base draw)
 2a36a0c860	InventoryTools/Logic/Filters/IsRecipeCompletedFilter.cs	14	preserve	-	IsRecipeCompleted			
 02f9ef63f1	InventoryTools/Logic/Filters/IsRecipeCompletedFilter.cs	15	translate	P1	Are Recipes Completed?		配方已完成？	wrapped at use (Setting/Filter/Column base draw)
 7b74b0ce52	InventoryTools/Logic/Filters/IsRecipeCompletedFilter.cs	16	translate	P1	Have the recipes that make this item been completed?		製作此道具的配方是否已完成？	wrapped at use (Setting/Filter/Column base draw)
 d1abcfbdab	InventoryTools/Logic/Filters/ItemFilter.cs	21	preserve	-	ItemFilter			
 303635817b	InventoryTools/Logic/Filters/ItemFilter.cs	22	translate	P1	Name (Selector)		名稱（選擇器）	wrapped at use (Setting/Filter/Column base draw)
-dbddea259f	InventoryTools/Logic/Filters/ItemFilter.cs	25	translate	P1	Select a list of items and the filter will only display these items. You are better served using a Curated List but this filter will still work.		選擇道具列表，篩選只會顯示這些道具。使用精選列表會更合適，但此篩選仍可運作。	wrapped at use (Setting/Filter/Column base draw)
+dbddea259f	InventoryTools/Logic/Filters/ItemFilter.cs	25	translate	P1	Select a list of items and the filter will only display these items. You are better served using a Curated List but this filter will still work.		選擇一份道具清單，篩選結果將只顯示這些道具。使用「自選列表」更合適，但此篩選仍可運作。	wrapped at use (Setting/Filter/Column base draw)
 1e95bb26c7	InventoryTools/Logic/Filters/ItemUiCategoryFilter.cs	22	preserve	-	UiCategory			
 73a09bca3c	InventoryTools/Logic/Filters/ItemUiCategoryFilter.cs	24	translate	P1	Categories		分類	wrapped at use (Setting/Filter/Column base draw)
 f992642e9f	InventoryTools/Logic/Filters/ItemUiCategoryFilter.cs	26	translate	P1	Filter by the categories the game gives items when you scroll over them.		依滑鼠移到道具上時遊戲顯示的分類篩選。	wrapped at use (Setting/Filter/Column base draw)
@@ -2484,12 +2484,12 @@ dd0c90fdf2	InventoryTools/Logic/Filters/MarketBoardMinTotalPriceFilter.cs	20	tra
 e3620fbd0f	InventoryTools/Logic/Filters/MarketBoardPriceFilter.cs	26	translate	P1	Marketboard Avg. Price		市場佈告板平均價	wrapped at use (Setting/Filter/Column base draw)
 454cabbfb0	InventoryTools/Logic/Filters/MarketBoardPriceFilter.cs	27	translate	P1	The market board price of the item. For this to work you need to have automatic pricing enabled and also note that any background price updates will not be evaluated until an event that refreshes the inventory occurs(this happens fairly often).	Market Board=市場佈告板#PlaceName:1281:0	道具的市場佈告板價格。需要啟用自動價格才能運作，另請注意背景價格更新要等到重新整理物品欄的事件發生後才會評估（這相當頻繁）。	wrapped at use (Setting/Filter/Column base draw)
 361630a1d5	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	25	translate	P1	Marketboard 		市場佈告板	wrapped at use (Setting/Filter/Column base draw)
-50a15d7d90	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	25	translate	P1	 Sale Counter		 銷售計數	wrapped at use (Setting/Filter/Column base draw)
-baf2be7433	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	26	translate	P1	Shows the number of sales that have been made within 		顯示在此期間內的銷售數量：	wrapped at use (Setting/Filter/Column base draw)
+50a15d7d90	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	25	translate	P1	 Sale Counter		 天成交筆數	wrapped at use (Setting/Filter/Column base draw)
+baf2be7433	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	26	translate	P1	Shows the number of sales that have been made within 		顯示此道具的成交筆數，統計期間：	wrapped at use (Setting/Filter/Column base draw)
 70d5d8d864	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	27	preserve	-	 days.			
 edfc815dda	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	31	preserve	-	MBSaleCount			
 4f2aadd548	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	32	translate	P1	Marketboard Sale Counter		市場佈告板銷售數	wrapped at use (Setting/Filter/Column base draw)
-b46849d464	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	34	translate	P1	Shows the number of sales that have been made within X days.		顯示 X 天內的銷售數量。	wrapped at use (Setting/Filter/Column base draw)
+b46849d464	InventoryTools/Logic/Filters/MarketBoardSaleCountFilter.cs	34	translate	P1	Shows the number of sales that have been made within X days.		顯示 X 天內的成交筆數。	wrapped at use (Setting/Filter/Column base draw)
 e97512f847	InventoryTools/Logic/Filters/MarketBoardTotalPriceFilter.cs	25	preserve	-	MBTotalPrice			
 15d6171019	InventoryTools/Logic/Filters/MarketBoardTotalPriceFilter.cs	26	translate	P1	Market Board Avg. Total Price	Market Board=市場佈告板#PlaceName:1281:0;!Total Price=價格#Addon:955:0	市場佈告板平均總價	wrapped at use (Setting/Filter/Column base draw)
 a544dc0bdd	InventoryTools/Logic/Filters/MarketBoardTotalPriceFilter.cs	27	translate	P1	The total market board price of the item(price * quantity). For this to work you need to have automatic pricing enabled and also note that any background price updates will not be evaluated until an event that refreshes the inventory occurs(this happens fairly often).	Market Board=市場佈告板#PlaceName:1281:0	道具的市場佈告板總價（價格 * 數量）。需要啟用自動價格才能運作，另請注意背景價格更新要等到重新整理物品欄的事件發生後才會評估（這相當頻繁）。	wrapped at use (Setting/Filter/Column base draw)
@@ -2589,7 +2589,7 @@ ffecbd08d2	InventoryTools/Logic/Filters/Stats/RequiredLevelFilter.cs	15	translat
 55e191fb37	InventoryTools/Logic/Filters/Stats/RequiredLevelFilter.cs	16	translate	P1	The required level to equip the item.	Required Level=裝備等級#Addon:7872:0	道具的裝備等級。	wrapped at use (Setting/Filter/Column base draw)
 4209c4c60d	InventoryTools/Logic/Filters/TabHighlightColorFilter.cs	15	preserve	-	TabHighlightColor			
 bceeaffe11	InventoryTools/Logic/Filters/TabHighlightColorFilter.cs	16	translate	P1	Tab Highlight Color	highlight=標示#glossary	分頁標示顏色	wrapped at use (Setting/Filter/Column base draw)
-b4099f7345	InventoryTools/Logic/Filters/TabHighlightColorFilter.cs	19	translate	P1	The color to set the highlighted tabs(which contain filtered items) to for this specific filter. If not overridden the tab highlighting color will be used.		此篩選中被標示分頁（包含篩選道具）要設定的顏色。若未覆寫，會使用分頁標示顏色。	wrapped at use (Setting/Filter/Column base draw)
+b4099f7345	InventoryTools/Logic/Filters/TabHighlightColorFilter.cs	19	translate	P1	The color to set the highlighted tabs(which contain filtered items) to for this specific filter. If not overridden the tab highlighting color will be used.		此篩選用於標示符合條件的道具所在分頁的顏色。若未覆寫，會使用分頁標示顏色。	wrapped at use (Setting/Filter/Column base draw)
 2a2ac5059d	InventoryTools/Logic/Filters/TableCraftFreezeColumnsFilter.cs	12	preserve	-	TableCraftFreezeRows			
 a0639243fb	InventoryTools/Logic/Filters/TableCraftFreezeColumnsFilter.cs	13	translate	P1	Freeze Columns		凍結欄位	wrapped at use (Setting/Filter/Column base draw)
 9bdf50597a	InventoryTools/Logic/Filters/TableCraftFreezeColumnsFilter.cs	16	translate	P1	The number of columns starting at 1 to freeze(always display when scrolling).		從第 1 欄起要凍結（捲動時一律顯示）的欄位數。	wrapped at use (Setting/Filter/Column base draw)
@@ -2625,10 +2625,10 @@ f599db2f06	InventoryTools/Logic/ItemRenderers/ItemAchievementSourceRenderer.cs	4
 7f42c89322	InventoryTools/Logic/ItemRenderers/ItemAirshipDropSourceRenderer.cs	27	translate	P1	Airship Exploration	airship=飛空艇#glossary	飛空艇探索	
 2a77dbc5c8	InventoryTools/Logic/ItemRenderers/ItemAirshipDropSourceRenderer.cs	29	translate	P1	Can the item be earned from a airship exploration route?	airship=飛空艇#glossary	此道具能否從飛空艇探索航線取得？	
 47aacc8101	InventoryTools/Logic/ItemRenderers/ItemAirshipDropSourceRenderer.cs	64	preserve	-	{0}			
-4bd509aece	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	28	translate	P1	Can the item be spent at an anima shop?		此道具能否在魂武商店使用？	
+4bd509aece	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	28	translate	P1	Can the item be spent at an anima shop?		此道具能否在聖靈武器商店使用？	
 ee918febe0	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	52	translate	P1	Anima Shop	!Anima=靈力#Addon:102235:0;Shop=商店#Addon:350:0	魂武商店	
 e303175633	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	53	translate	P1	Anima Shops	!Anima=靈力#Addon:102235:0	魂武商店	
-9412add9b1	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	54	translate	P1	Can the item be purchased from a anima currency shop?		此道具能否在魂武貨幣商店購買？	
+9412add9b1	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	54	translate	P1	Can the item be purchased from a anima currency shop?		此道具能否在聖靈武器貨幣商店購買？	
 0dc7e76cf5	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	69	translate	P1	Shop: {0}	Shop=商店#Addon:350:0	商店：{0}	
 86b703baef	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	71	translate	P1	Rewards:	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0	獎勵：	
 bac0ae7b70	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	78	preserve	-	{0} x {1}			
@@ -2645,7 +2645,7 @@ cc482f1807	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	130
 a33b699724	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	130	preserve	-				
 66a73da7e6	InventoryTools/Logic/ItemRenderers/ItemAnimaShopSourceRenderer.cs	131	translate	P1	{0} ({1}) for ({2})		{0}（{1}）換取（{2}）	
 2b5fbd1925	InventoryTools/Logic/ItemRenderers/ItemAnimaWeaponSourceRenderer.cs	22	translate	P1	Anima Weapon	!Anima=靈力#Addon:102235:0	魂武	
-b7b401e887	InventoryTools/Logic/ItemRenderers/ItemAnimaWeaponSourceRenderer.cs	23	translate	P1	Is this a Anima Weapon?	!Anima=靈力#Addon:102235:0	這是魂武嗎？	
+b7b401e887	InventoryTools/Logic/ItemRenderers/ItemAnimaWeaponSourceRenderer.cs	23	translate	P1	Is this a Anima Weapon?	!Anima=靈力#Addon:102235:0	這是聖靈武器嗎？	
 fc26970ab3	InventoryTools/Logic/ItemRenderers/ItemAnimaWeaponSourceRenderer.cs	29	translate	P1	Class: 	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	職業：	
 4b2d601c4c	InventoryTools/Logic/ItemRenderers/ItemAnimaWeaponSourceRenderer.cs	30	translate	P1	Forms:		型態：	
 8f5ea9ec20	InventoryTools/Logic/ItemRenderers/ItemAnimaWeaponSourceRenderer.cs	35	preserve	-	, 			
@@ -2741,7 +2741,7 @@ a63c05363e	InventoryTools/Logic/ItemRenderers/ItemCollectablesShopSourceRenderer
 fc0cb358c6	InventoryTools/Logic/ItemRenderers/ItemCollectablesShopSourceRenderer.cs	103	preserve	-				
 4e140c6807	InventoryTools/Logic/ItemRenderers/ItemCollectablesShopSourceRenderer.cs	104	translate	P1	{0} ({1}) for ({2})		{0}（{1}）換取（{2}）	
 96fb95c890	InventoryTools/Logic/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	29	translate	P1	Company Craft Prototype	Company=公會#Addon:297:0;Company=所屬軍隊#Addon:102466:0;!Craft=開始製作#Addon:14304:0	公會製作原型	
-6ac25da6d8	InventoryTools/Logic/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	30	translate	P1	Is this item used in the creation of a company craft prototype?		此道具是否用於製作公會工坊的原型？	
+6ac25da6d8	InventoryTools/Logic/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	30	translate	P1	Is this item used in the creation of a company craft prototype?		此道具是否用於製作公會製作原型？	
 0672d44be4	InventoryTools/Logic/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	35	translate	P1	Name: {0}		名稱：{0}	
 1f46544e35	InventoryTools/Logic/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	37	translate	P1	Possible Reward Items: 	Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	可能的獎勵道具：	
 d08cc7a2ee	InventoryTools/Logic/ItemRenderers/ItemCompanyCraftDraftSourceRenderer.cs	38	translate	P1	Ingredients: 		素材：	
@@ -2840,7 +2840,7 @@ eff8fa14dc	InventoryTools/Logic/ItemRenderers/ItemCustomDeliverySourceRenderer.c
 a292c2d376	InventoryTools/Logic/ItemRenderers/ItemCustomDeliverySourceRenderer.cs	72	translate	P1	Unknown NPC	NPC=NPC#glossary	未知的 NPC	
 1180bb244b	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	29	translate	P1	Dungeon Boss Chest	boss=頭目#glossary;!Chest=儲物櫃#Addon:776:0	迷宮挑戰頭目寶箱	
 5a7f167985	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	30	translate	P1	Dungeon Boss Chests	boss=頭目#glossary	迷宮挑戰頭目寶箱	
-db21c2a30a	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	31	translate	P1	Can the item appear in a dungeon boss chest?	boss=頭目#glossary	此道具能否出現在迷宮頭目寶箱中？	
+db21c2a30a	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	31	translate	P1	Can the item appear in a dungeon boss chest?	boss=頭目#glossary	此道具能否出現在迷宮挑戰的頭目寶箱中？	
 0a211323bd	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	38	translate	P1	Dungeon: 		迷宮挑戰：	
 ced5d5dfca	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	41	translate	P1	 (Boss 	boss=頭目#glossary	 （頭目	
 756e796fb3	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	41	preserve	-	)			
@@ -2851,7 +2851,7 @@ b88fdaa2d9	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer
 f392658fbf	InventoryTools/Logic/ItemRenderers/ItemDungeonBossChestSourceRenderer.cs	83	preserve	-	{0} ({1})			
 f1c2fd8d98	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	29	translate	P1	Dungeon Boss Drop	boss=頭目#glossary	迷宮挑戰頭目掉落	
 c8f94ce69e	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	30	translate	P1	Dungeon Boss Drops	boss=頭目#glossary	迷宮挑戰頭目掉落	
-0f9818c1b9	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	31	translate	P1	Can the item be drop from a dungeon boss?	boss=頭目#glossary	此道具能否由迷宮頭目掉落？	
+0f9818c1b9	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	31	translate	P1	Can the item be drop from a dungeon boss?	boss=頭目#glossary	此道具能否由迷宮挑戰的頭目掉落？	
 7878dd7950	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	38	translate	P1	Dungeon: 		迷宮挑戰：	
 c83551d104	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	41	translate	P1	 (Boss 	boss=頭目#glossary	 （頭目	
 b7fcd7a176	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	41	preserve	-	)			
@@ -2862,7 +2862,7 @@ b7fcd7a176	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.
 5d2c54c73f	InventoryTools/Logic/ItemRenderers/ItemDungeonBossDropSourceRenderer.cs	83	preserve	-	{0} ({1})			
 bc43522cdf	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	29	translate	P1	Dungeon Chest	!Chest=儲物櫃#Addon:776:0	迷宮挑戰寶箱	
 28d473404d	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	30	translate	P1	Dungeon Chests		迷宮挑戰寶箱	
-f364a81308	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	31	translate	P1	Can the item appear in a dungeon chest?	Dungeon=迷宮#PlaceName:1243:0;Treasure Coffer=寶箱#Addon:395:0	此道具能否出現在迷宮寶箱中？	
+f364a81308	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	31	translate	P1	Can the item appear in a dungeon chest?	Dungeon=迷宮#PlaceName:1243:0;Treasure Coffer=寶箱#Addon:395:0	此道具能否出現在迷宮挑戰的寶箱中？	
 7cc915f2a8	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	38	translate	P1	Dungeon: 		迷宮挑戰：	
 bfcbc4a048	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	42	translate	P1	Chest {0} ({1} / {2})	!Chest=儲物櫃#Addon:776:0	寶箱 {0}（{1} / {2}）	
 6a4e483b97	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	59	translate	P1	Dungeon: 		迷宮挑戰：	
@@ -2870,7 +2870,7 @@ a6456ddf36	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	
 9eacf6f981	InventoryTools/Logic/ItemRenderers/ItemDungeonChestSourceRenderer.cs	85	preserve	-	{0} ({1} / {2})			
 e4523aafed	InventoryTools/Logic/ItemRenderers/ItemDungeonDropSourceRenderer.cs	26	translate	P1	Dungeon Drop	Dungeon=迷宮#PlaceName:1243:0	迷宮挑戰掉落	
 936a05d79b	InventoryTools/Logic/ItemRenderers/ItemDungeonDropSourceRenderer.cs	27	translate	P1	Dungeon Drops		迷宮挑戰掉落	
-9479a33a2c	InventoryTools/Logic/ItemRenderers/ItemDungeonDropSourceRenderer.cs	28	translate	P1	Can the item be dropped from monsters in dungeons?	Dungeon=迷宮#PlaceName:1243:0;Monster=魔物#Addon:9632:0	此道具能否由迷宮中的魔物掉落？	
+9479a33a2c	InventoryTools/Logic/ItemRenderers/ItemDungeonDropSourceRenderer.cs	28	translate	P1	Can the item be dropped from monsters in dungeons?	Dungeon=迷宮#PlaceName:1243:0;Monster=魔物#Addon:9632:0	此道具能否由迷宮挑戰中的魔物掉落？	
 e86a15cfde	InventoryTools/Logic/ItemRenderers/ItemDungeonDropSourceRenderer.cs	35	translate	P1	Dungeon: 		迷宮挑戰：	
 d77617924a	InventoryTools/Logic/ItemRenderers/ItemDungeonDropSourceRenderer.cs	42	translate	P1	Dungeon: 		迷宮挑戰：	
 c82a38faea	InventoryTools/Logic/ItemRenderers/ItemDungeonDropSourceRenderer.cs	58	preserve	-	{0}			
@@ -3026,13 +3026,13 @@ da2e5658dd	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	38	
 69781455c6	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	50	translate	P1	Logging	Logging=採伐#Addon:4842:0	採伐	
 c5366ab5be	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	56	translate	P1	Can the item be gathered from a regular harvesting node?	node=採集點#glossary	此道具能否從一般的割草採集點採集？	
 387104970a	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	63	translate	P1	Harvesting	Harvesting=割草#Addon:4840:0	割草	
-03a044fd34	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	69	translate	P1	Can the item be gathered from a hidden mining node?	!node=採集點#glossary	此道具能否從採掘的隱藏資源採集？	
+03a044fd34	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	69	translate	P1	Can the item be gathered from a hidden mining node?	!node=採集點#glossary	此道具能否從隱藏的採掘採集點採集？	
 2ec5a684fc	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	76	translate	P1	Mining (Hidden)	Mining=採掘考察#Addon:2340:0;Mining=採掘#Addon:4844:0;Hidden=隱藏資源#Addon:627:0	採掘（隱藏資源）	
-ed2f7c3197	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	82	translate	P1	Can the item be gathered from a hidden quarrying node?	!node=採集點#glossary	此道具能否從碎石的隱藏資源採集？	
+ed2f7c3197	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	82	translate	P1	Can the item be gathered from a hidden quarrying node?	!node=採集點#glossary	此道具能否從隱藏的碎石採集點採集？	
 e7b2b91a48	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	89	translate	P1	Quarrying (Hidden)	Quarrying=碎石#Addon:4846:0;Hidden=隱藏資源#Addon:627:0	碎石（隱藏資源）	
-76595345b7	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	95	translate	P1	Can the item be gathered from a hidden logging node?	!node=採集點#glossary	此道具能否從採伐的隱藏資源採集？	
+76595345b7	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	95	translate	P1	Can the item be gathered from a hidden logging node?	!node=採集點#glossary	此道具能否從隱藏的採伐採集點採集？	
 38ba0e17ad	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	102	translate	P1	Logging (Hidden)	Logging=採伐#Addon:4842:0;Hidden=隱藏資源#Addon:627:0	採伐（隱藏資源）	
-9337357cbc	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	108	translate	P1	Can the item be gathered from a hidden harvesting node?	!node=採集點#glossary	此道具能否從割草的隱藏資源採集？	
+9337357cbc	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	108	translate	P1	Can the item be gathered from a hidden harvesting node?	!node=採集點#glossary	此道具能否從隱藏的割草採集點採集？	
 1918d0d874	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	115	translate	P1	Harvesting (Hidden)	Harvesting=割草#Addon:4840:0;Hidden=隱藏資源#Addon:627:0	割草（隱藏資源）	
 d0a8ebb9a3	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	121	translate	P1	Can the item be gathered from a timed mining node?	node=採集點#glossary	此道具能否從限時的採掘採集點採集？	
 0eb6ca3e3d	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	128	translate	P1	Mining (Timed)	Mining=採掘考察#Addon:2340:0;Mining=採掘#Addon:4844:0	採掘（限時）	
@@ -3057,8 +3057,8 @@ e4ef939818	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	245
 a634e28bfd	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	247	translate	P1	Perception Required:	Perception=鑑別力#Addon:278:0	所需鑑別力：	
 6b75f8621c	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	247	translate	P1	N/A		N/A	
 944f48cfb5	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	251	translate	P1	Maps:		地圖：	
-a1c0a46e7c	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	270	translate	P1	: up in 		：出現於	
-d0714ce27e	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	279	translate	P1	 up for 		 持續	
+a1c0a46e7c	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	270	translate	P1	: up in 		：距離出現還有 	
+d0714ce27e	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	279	translate	P1	 up for 		：剩餘開放時間：	
 d9862f4295	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	333	preserve	-				
 51d71c72e6	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	336	preserve	-	*			
 f8253b0001	InventoryTools/Logic/ItemRenderers/ItemGatheringSourceRenderer.cs	339	translate	P1	Level {0} ({1}) ({2} perception required)		等級 {0}（{1}）（需要 {2} 鑑別力）	
@@ -3088,13 +3088,13 @@ c4436baeaa	InventoryTools/Logic/ItemRenderers/ItemGilShopSourceRenderer.cs	161	p
 5fc28f062d	InventoryTools/Logic/ItemRenderers/ItemGilShopSourceRenderer.cs	162	preserve	-				
 5344eb3906	InventoryTools/Logic/ItemRenderers/ItemGilShopSourceRenderer.cs	163	translate	P1	{0} ({1}) for ({2})		{0}（{1}）換取（{2}）	
 4ebe284e0b	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	23	translate	P1	Glamour Ready Set		幻影套裝	
-1f15f3d7ab	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	24	translate	P1	Is this item the glamour ready form of a 'Glamour Ready' outfit set?		此道具是否為「幻影套裝」套裝的幻影形態？	
+1f15f3d7ab	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	24	translate	P1	Is this item the glamour ready form of a 'Glamour Ready' outfit set?		此道具是否為經「套裝幻影化」轉換後的套裝？	
 fb38cbdd8f	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	33	translate	P1	Set Items:	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	套組道具：	
 d2c3eadd7e	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	44	preserve	-				
 fe57ddb5f1	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	50	translate	P1	Contains 		包含	
 913097aa67	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySetSourceRenderer.cs	50	preserve	-	, 			
 e6ff10c423	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySourceRenderer.cs	23	translate	P1	Glamour Ready Set Item	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	幻影套裝道具	
-a6885e0ca3	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySourceRenderer.cs	24	translate	P1	Is the item part of a 'Glamour Ready' outfit set?		此道具是否屬於「幻影套裝」套裝？	
+a6885e0ca3	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySourceRenderer.cs	24	translate	P1	Is the item part of a 'Glamour Ready' outfit set?		此道具是否屬於可進行「套裝幻影化」的套裝？	
 a3e91b0cca	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySourceRenderer.cs	31	translate	P1	Transforms into: 		轉換為：	
 4d3b27364e	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySourceRenderer.cs	34	translate	P1	Set Items:	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	套組道具：	
 68f9c88b30	InventoryTools/Logic/ItemRenderers/ItemGlamourReadySourceRenderer.cs	45	preserve	-				
@@ -3146,7 +3146,7 @@ c4a1a9c5e9	InventoryTools/Logic/ItemRenderers/ItemMonsterDropSourceRenderer.cs	5
 62e1c83df4	InventoryTools/Logic/ItemRenderers/ItemMonsterDropSourceRenderer.cs	56	preserve	-	{0}			
 a43d58c9d1	InventoryTools/Logic/ItemRenderers/ItemPvpSeriesSourceRenderer.cs	20	translate	P1	PVP Series		PvP 系列賽	
 8ade66284d	InventoryTools/Logic/ItemRenderers/ItemPvpSeriesSourceRenderer.cs	21	translate	P1	Is this item rewarded from a PVP series?		此道具是否為 PvP 系列賽的獎勵？	
-5c9bec56b0	InventoryTools/Logic/ItemRenderers/ItemPvpSeriesSourceRenderer.cs	27	translate	P1	Reward in PVP Series 	Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0	PVP 系列獎勵	
+5c9bec56b0	InventoryTools/Logic/ItemRenderers/ItemPvpSeriesSourceRenderer.cs	27	translate	P1	Reward in PVP Series 	Reward=報酬#Addon:463:0;Reward=獎勵#Addon:1885:0;Reward=完成獎勵#Addon:1887:0;Reward=獲得道具#Addon:2347:0;Reward=選擇獎勵#Addon:6504:0;Reward=道具報酬#Addon:13777:0;Reward=酬勞#Addon:14442:0	獎勵來源：PvP 系列賽 	
 4ae13a2123	InventoryTools/Logic/ItemRenderers/ItemPvpSeriesSourceRenderer.cs	28	translate	P1	Unlocks at level 		解鎖等級 	
 b6269c2fde	InventoryTools/Logic/ItemRenderers/ItemPvpSeriesSourceRenderer.cs	34	translate	P1	Series {0} Level {1}		系列 {0} 等級 {1}	
 b97161e103	InventoryTools/Logic/ItemRenderers/ItemPvpSeriesSourceRenderer.cs	41	translate	P1	Series {0} Level {1}		系列 {0} 等級 {1}	
@@ -3156,7 +3156,7 @@ e822e89622	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	39	tran
 ca582601e3	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	57	translate	P1	Name: 		名稱：	
 3a86d818af	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	58	translate	P1	Expansion: 		資料片：	
 3221d148af	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	61	translate	P1	Allied Society: 	!Society=獸人#Addon:9474:0;Allied Society=友好部族#glossary	友好部族：	
-a1f4cbc423	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	66	translate	P1	Only available from 		僅能從此取得：	
+a1f4cbc423	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	66	translate	P1	Only available from 		僅可在下列節日取得：	
 ebc6a7f05e	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	70	translate	P1	Required Items: 	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	所需道具：	
 13877e1ff6	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	71	translate	P1	Rewards: 	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0	獎勵：	
 12cf1106d7	InventoryTools/Logic/ItemRenderers/ItemQuestSourceRenderer.cs	90	preserve	-	 (			
@@ -3311,21 +3311,21 @@ aa0d997501	InventoryTools/Logic/ItemRenderers/ItemSupplementSourceRenderer.cs	45
 f40252f43c	InventoryTools/Logic/ItemRenderers/ItemTripleTriadSourceRenderer.cs	34	translate	P1	No	No=否#Addon:577:0	否	
 ab70cff122	InventoryTools/Logic/ItemRenderers/ItemTripleTriadSourceRenderer.cs	36	translate	P1	Rules: 		規則：	
 fc1108b0cd	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	28	translate	P1	Woodland Exploration Venture (Botany)	!Venture=探險#Addon:2322:0;Botany=採集考察#Addon:2341:0	探索委託：森林（採集考察）	
-e93acf4aaa	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	29	translate	P1	Can the item be returned by retainers from botany exploration ventures?	Venture=探索委託#RetainerTaskRandom:30001:0	此道具能否由僱員從採集考察的探索委託帶回？	
+e93acf4aaa	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	29	translate	P1	Can the item be returned by retainers from botany exploration ventures?	Venture=探索委託#RetainerTaskRandom:30001:0	此道具能否由僱員透過森林探索委託帶回？	
 a9c7ee7415	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	39	translate	P1	Waterside Exploration Venture (Fishing)	!Venture=探險#Addon:2322:0;Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	探索委託：水岸（釣魚考察）	
-d8b71b1cf0	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	40	translate	P1	Can the item be returned by retainers from fishing exploration ventures?	Venture=探索委託#RetainerTaskRandom:30001:0	此道具能否由僱員從釣魚考察的探索委託帶回？	
+d8b71b1cf0	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	40	translate	P1	Can the item be returned by retainers from fishing exploration ventures?	Venture=探索委託#RetainerTaskRandom:30001:0	此道具能否由僱員透過水岸探索委託帶回？	
 ffe963adb1	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	50	translate	P1	Highland Exploration Venture (Mining)	!Venture=探險#Addon:2322:0;Mining=採掘考察#Addon:2340:0;Mining=採掘#Addon:4844:0	探索委託：山岳（採掘考察）	
-4e9e5152ce	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	51	translate	P1	Can the item be returned by retainers from mining exploration ventures?	Venture=探索委託#RetainerTaskRandom:30001:0	此道具能否由僱員從採掘考察的探索委託帶回？	
+4e9e5152ce	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	51	translate	P1	Can the item be returned by retainers from mining exploration ventures?	Venture=探索委託#RetainerTaskRandom:30001:0	此道具能否由僱員透過山岳探索委託帶回？	
 445c2ebdd4	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	62	translate	P1	Field Exploration Venture (Combat)	!Venture=探險#Addon:2322:0	探索委託：平地（戰鬥）	
-f5586cd975	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	63	translate	P1	Can the item be returned by retainers from combat exploration ventures?	Venture=探索委託#RetainerTaskRandom:30001:0	此道具能否由僱員從戰鬥的探索委託帶回？	
+f5586cd975	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	63	translate	P1	Can the item be returned by retainers from combat exploration ventures?	Venture=探索委託#RetainerTaskRandom:30001:0	此道具能否由僱員透過平地探索委託帶回？	
 43c24eb8d4	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	73	translate	P1	Venture (Botany)	Venture=探險#Addon:2322:0;Botany=採集考察#Addon:2341:0	探險（採集考察）	
-1ddde38468	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	74	translate	P1	Can the item be returned by retainers from botany ventures?		此道具能否由僱員從採集考察的探險帶回？	
+1ddde38468	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	74	translate	P1	Can the item be returned by retainers from botany ventures?		此道具能否由僱員透過採伐籌集委託帶回？	
 eeededf639	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	83	translate	P1	Venture (Fishing)	Venture=探險#Addon:2322:0;Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	探險（釣魚考察）	
-f2f8399dea	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	84	translate	P1	Can the item be returned by retainers from fishing ventures?		此道具能否由僱員從釣魚考察的探險帶回？	
+f2f8399dea	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	84	translate	P1	Can the item be returned by retainers from fishing ventures?		此道具能否由僱員透過捕魚籌集委託帶回？	
 88d595b2a9	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	93	translate	P1	Venture (Mining)	Venture=探險#Addon:2322:0;Mining=採掘考察#Addon:2340:0;Mining=採掘#Addon:4844:0	探險（採掘考察）	
-27da18d1af	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	94	translate	P1	Can the item be returned by retainers from mining ventures?		此道具能否由僱員從採掘考察的探險帶回？	
+27da18d1af	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	94	translate	P1	Can the item be returned by retainers from mining ventures?		此道具能否由僱員透過採礦籌集委託帶回？	
 924d9bf13c	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	104	translate	P1	Venture (Combat)	Venture=探險#Addon:2322:0	探險（戰鬥）	
-4688ab8028	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	105	translate	P1	Can the item be returned by retainers from combat ventures?		此道具能否由僱員從戰鬥的探險帶回？	
+4688ab8028	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	105	translate	P1	Can the item be returned by retainers from combat ventures?		此道具能否由僱員透過狩獵籌集委託帶回？	
 7fb4f9e63b	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	125	preserve	-	{0}			
 6a363bc00a	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	128	translate	P1	Venture Cost: {0}	Venture=探險#Addon:2322:0;!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0	探險幣花費：{0}	
 8559cdadf8	InventoryTools/Logic/ItemRenderers/ItemVentureSourceRenderer.cs	129	translate	P1	Required Level: {0}	!Required Level=裝備等級#Addon:7872:0	所需等級：{0}	
@@ -3378,7 +3378,7 @@ a6509ffea4	InventoryTools/Logic/SampleFilters/SampleFilter100GillOrLess.cs	46	tr
 ba12ab00cc	InventoryTools/Logic/SampleFilters/SampleFilter100GillOrLess.cs	64	preserve	-	<=100			
 955bc97cab	InventoryTools/Logic/SampleFilters/SampleFilterDuplicateItems.cs	45	internal-id	-	sample2			
 2a8fc3b093	InventoryTools/Logic/SampleFilters/SampleFilterDuplicateItems.cs	46	translate	P1	Duplicate Items	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	重複道具	wrapped at use (sample list Name stays English as the created list name; Setting base draw, PopupMenu draw, FiltersWindow add menu)
-d664a4c970	InventoryTools/Logic/SampleFilters/SampleFilterDuplicateItems.cs	47	translate	P1	Finds any items where there are 2 seperate stacks in retainers & characters and attempts to sort them into a single stack. This is great for making sure your retainers are as compacted as possible.		找出在僱員與角色中分成 2 堆的道具，並嘗試將它們整理為一堆。很適合用來讓僱員的物品盡量緊湊。	
+d664a4c970	InventoryTools/Logic/SampleFilters/SampleFilterDuplicateItems.cs	47	translate	P1	Finds any items where there are 2 seperate stacks in retainers & characters and attempts to sort them into a single stack. This is great for making sure your retainers are as compacted as possible.		找出分成兩疊放在僱員和角色物品欄的道具，並嘗試合併成一疊。這有助於節省僱員的物品欄空間。	
 0f19864398	InventoryTools/Logic/SampleFilters/SampleFilterDuplicateItems.cs	48	preserve	-	Duplicated items			default list name saved to config
 32fa91632c	InventoryTools/Logic/SampleFilters/SampleFilterDuplicateItems.cs	50	translate	P1	This will add a list that will provide a list of all the distinct stacks that appear in 2 sets of inventories. You can use this to make sure only one retainer has a specific type of item.		新增一個列表，列出出現在 2 組物品欄中的所有不同堆疊。可用來確保只有一名僱員持有特定類型的道具。	
 2cf76403e8	InventoryTools/Logic/SampleFilters/SampleFilterDuplicateItems.cs	54	preserve	-	1.7.0.0			
@@ -3600,7 +3600,7 @@ fcc1b33527	InventoryTools/Logic/Settings/ContextMenuOpenGatheringLogSetting.cs	3
 88d4bc591a	InventoryTools/Logic/Settings/ContextMenuOpenGatheringLogSetting.cs	34	preserve	-	1.11.0.2			
 da3c9c9f9c	InventoryTools/Logic/Settings/CraftOverlayHideSetting.cs	22	preserve	-	CraftOverlayHide			
 de02b2f94c	InventoryTools/Logic/Settings/CraftOverlayHideSetting.cs	22	translate	P1	Hide during duties?		任務中隱藏？	wrapped at use (Setting/Filter base draw)
-97a541a06f	InventoryTools/Logic/Settings/CraftOverlayHideSetting.cs	22	translate	P1	Should the craft overlay be hidden during duties/cutscenes/chocobo racing/etc?	overlay=覆蓋層#glossary	在任務／過場動畫／陸行鳥競賽等期間是否隱藏製作覆蓋層？	wrapped at use (Setting/Filter base draw)
+97a541a06f	InventoryTools/Logic/Settings/CraftOverlayHideSetting.cs	22	translate	P1	Should the craft overlay be hidden during duties/cutscenes/chocobo racing/etc?	overlay=覆蓋層#glossary	進行副本任務、觀看過場動畫或參加陸行鳥競賽等活動時，是否隱藏製作覆蓋層？	wrapped at use (Setting/Filter base draw)
 443efffca7	InventoryTools/Logic/Settings/CraftOverlayHideSetting.cs	24	translate	P1	Always show		總是顯示	wrapped at use (ChoiceSetting draw)
 26630d4ac8	InventoryTools/Logic/Settings/CraftOverlayHideSetting.cs	25	translate	P1	Hide during duties		任務中隱藏	wrapped at use (ChoiceSetting draw)
 7b5a56856e	InventoryTools/Logic/Settings/CraftOverlayHideSetting.cs	26	preserve	-	1.11.0.9			
@@ -3757,7 +3757,7 @@ c3eec66911	InventoryTools/Logic/Settings/MarketBoardExtraWorldsSetting.cs	33	tra
 00b34e1611	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	31	preserve	-	MBSaleCountLimit			
 a5e76b66d4	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	32	translate	P1	Marketboard Sale History Days	Sale History=出售記錄#Addon:4810:0;!Days=天內#Addon:12861:0;!Days=探索日數#Addon:14346:0	市場佈告板出售記錄天數	wrapped at use (Setting/Filter/Column base draw)
 7a7e1508d4	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	34	translate	P1	Sale History Limit	Sale History=出售記錄#Addon:4810:0	出售記錄上限	wrapped at use (Setting/Filter/Column base draw)
-f7e268ea78	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	37	translate	P1	When calculating the total number of sales for an item, this is how many days back should be examined for sales data to calculate that number. If you change this, the existing data will not be wiped, you will need to either manually request a refresh of MB prices OR wait for the marketboard refresh to happen automatically.		計算道具的總銷售數時，要往回檢查多少天的銷售資料。變更此值不會清除既有資料，你需要手動要求重新整理市場佈告板價格，或等待市場佈告板自動重新整理。	wrapped at use (Setting/Filter/Column base draw)
+f7e268ea78	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	37	translate	P1	When calculating the total number of sales for an item, this is how many days back should be examined for sales data to calculate that number. If you change this, the existing data will not be wiped, you will need to either manually request a refresh of MB prices OR wait for the marketboard refresh to happen automatically.		計算道具的總成交筆數時，要往回查看多少天的成交紀錄。變更此值不會清除既有資料，你需要手動要求重新整理市場佈告板價格，或等待市場佈告板自動重新整理。	wrapped at use (Setting/Filter/Column base draw)
 de33f00bcf	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	41	preserve	-	1.7.0.0			
 7395d382f3	InventoryTools/Logic/Settings/MarketBoardUseActiveWorldSetting.cs	20	preserve	-	MarketBoardUseActiveWorld			
 e0e63e62a2	InventoryTools/Logic/Settings/MarketBoardUseActiveWorldSetting.cs	21	translate	P1	Price Active World?	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	查詢目前 World 價格？	wrapped at use (Setting/Filter/Column base draw)
@@ -3790,7 +3790,7 @@ cb4a046265	InventoryTools/Logic/Settings/ShowFiltersTabSetting.cs	21	translate	P
 c02e2501d2	InventoryTools/Logic/Settings/ShowFiltersTabSetting.cs	28	preserve	-	1.7.0.0			
 483975ac26	InventoryTools/Logic/Settings/ShowItemNumberRetainerListSetting.cs	21	preserve	-	ShowItemNumberRetainerList			
 2080fab8a1	InventoryTools/Logic/Settings/ShowItemNumberRetainerListSetting.cs	22	translate	P1	Show item number in retainer list?		在僱員列表中顯示道具數量？	wrapped at use (Setting/Filter/Column base draw)
-ae4f985518	InventoryTools/Logic/Settings/ShowItemNumberRetainerListSetting.cs	25	translate	P1	Should the name of the retainer in the summoning bell list have the number of items to be sorted or are available in their inventory?	summoning bell=傳喚鈴#glossary	傳喚鈴列表中的僱員名稱是否顯示要整理或在其物品欄中的道具數量？	wrapped at use (Setting/Filter/Column base draw)
+ae4f985518	InventoryTools/Logic/Settings/ShowItemNumberRetainerListSetting.cs	25	translate	P1	Should the name of the retainer in the summoning bell list have the number of items to be sorted or are available in their inventory?	summoning bell=傳喚鈴#glossary	傳喚鈴的僱員列表中，是否在僱員名稱旁顯示要整理的道具數量，或該僱員持有的道具數量？	wrapped at use (Setting/Filter/Column base draw)
 282fb5028a	InventoryTools/Logic/Settings/ShowItemNumberRetainerListSetting.cs	29	preserve	-	1.7.0.0			
 09214b6ba8	InventoryTools/Logic/Settings/ShowTooltipsSetting.cs	20	preserve	-	ShowTooltips			
 9bffe44167	InventoryTools/Logic/Settings/ShowTooltipsSetting.cs	21	translate	P1	Enable Tooltip Tweaks?		啟用提示調整？	wrapped at use (Setting/Filter/Column base draw)
@@ -3829,7 +3829,7 @@ f87ce51d91	InventoryTools/Logic/Settings/ToolTipLocationLimitSetting.cs	22	trans
 7bed8d3dd4	InventoryTools/Logic/Settings/ToolTipLocationLimitSetting.cs	25	preserve	-	1.7.0.0			
 43ee6c72fa	InventoryTools/Logic/Settings/TooltipAddCharacterNameSetting.cs	21	preserve	-	TooltipCharacterName			
 1595f90bd3	InventoryTools/Logic/Settings/TooltipAddCharacterNameSetting.cs	22	translate	P1	Add Item Locations (Affix with Character Name)	Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0;Character Name=角色名#Addon:14055:0;Character Name=姓名#Lobby:2038:3	加入道具位置（附加角色名稱）	wrapped at use (Setting/Filter/Column base draw)
-ea9e3307fc	InventoryTools/Logic/Settings/TooltipAddCharacterNameSetting.cs	25	translate	P1	When hovering an item and you have an amount owned by a retainer, should the owner of that retainer be affixed to that item?		滑鼠移到道具上且有僱員持有的數量時，是否在該道具附加該僱員的擁有者？	wrapped at use (Setting/Filter/Column base draw)
+ea9e3307fc	InventoryTools/Logic/Settings/TooltipAddCharacterNameSetting.cs	25	translate	P1	When hovering an item and you have an amount owned by a retainer, should the owner of that retainer be affixed to that item?		滑鼠移到道具上時，若有僱員持有該道具，是否在提示中加註該僱員所屬的角色？	wrapped at use (Setting/Filter/Column base draw)
 9fc302d6d4	InventoryTools/Logic/Settings/TooltipAddCharacterNameSetting.cs	29	preserve	-	1.7.0.0			
 4d778127cb	InventoryTools/Logic/Settings/TooltipAmountOwnedColorSetting.cs	15	preserve	-	TooltipAmountOwnedColor			
 87b4e35264	InventoryTools/Logic/Settings/TooltipAmountOwnedColorSetting.cs	15	translate	P1	Text Colour		文字顏色	wrapped at use (Setting/Filter base draw)
@@ -4045,7 +4045,7 @@ aa6ede06df	InventoryTools/Logic/Settings/UseIconGroupingSetting.cs	78	parser	-
 5e8b189151	InventoryTools/Logic/Settings/UseIconGroupingSetting.cs	109	translate	P1	Reset		重設	
 978f30744f	InventoryTools/Logic/Settings/UseIconGroupingSetting.cs	125	preserve	-	UseIconGrouping			
 a063456e4e	InventoryTools/Logic/Settings/UseIconGroupingSetting.cs	126	translate	P1	Use Acquisition Icon Grouping	!Acquisition=主要取得方式#Addon:9814:0	用途取得圖示分組	wrapped at use (Setting/Filter/Column base draw)
-d83628b766	InventoryTools/Logic/Settings/UseIconGroupingSetting.cs	127	translate	P1	When use acquisition icons are displayed, how should they be grouped?		顯示用途取得圖示時，應如何分組？	wrapped at use (Setting/Filter/Column base draw)
+d83628b766	InventoryTools/Logic/Settings/UseIconGroupingSetting.cs	127	translate	P1	When use acquisition icons are displayed, how should they be grouped?		顯示道具用途圖示時，應如何分組？	wrapped at use (Setting/Filter/Column base draw)
 a99c24697a	InventoryTools/Logic/Settings/UseIconGroupingSetting.cs	130	preserve	-	1.11.0.10			
 f85ad3d532	InventoryTools/Logic/Settings/UseOldCraftTrackerSetting.cs	10	preserve	-	UseOldCraftTracker			
 8053104176	InventoryTools/Logic/Settings/UseOldCraftTrackerSetting.cs	10	translate	P1	Use Old Craft Tracker?	!Craft=開始製作#Addon:14304:0	使用舊版製作追蹤器？	wrapped at use (Setting/Filter base draw)
@@ -4555,13 +4555,13 @@ ce9ed492e0	InventoryTools/Tooltips/LocationDisplayTooltip.cs	96	translate	P1	Buy
 bacd0d903a	InventoryTools/Tooltips/LocationDisplayTooltip.cs	123	preserve	-	\n			
 eebff19908	InventoryTools/Tooltips/LocationDisplayTooltip.cs	130	parser	-				
 3fd1408727	InventoryTools/Tooltips/SourceInformationTooltip.cs	110	preserve	-	 (			
-8d32bd4b9f	InventoryTools/Tooltips/SourceInformationTooltip.cs	110	translate	P1	 more)		 更多）	
+8d32bd4b9f	InventoryTools/Tooltips/SourceInformationTooltip.cs	110	translate	P1	 more)		 個其他項目)	
 5135ef20ff	InventoryTools/Tooltips/SourceInformationTooltip.cs	119	preserve	-				
 65d619031a	InventoryTools/Tooltips/SourceInformationTooltip.cs	122	translate	P1	\nSources: 		\n來源：	
 cede98f9c8	InventoryTools/Tooltips/SourceInformationTooltip.cs	122	preserve	-	, 			
 97805f9bdf	InventoryTools/Tooltips/SourceInformationTooltip.cs	126	parser	-				
 b448ab1b94	InventoryTools/Tooltips/UseInformationTooltip.cs	110	preserve	-	 (			
-9dd1d65c58	InventoryTools/Tooltips/UseInformationTooltip.cs	110	translate	P1	 more)		 更多）	
+9dd1d65c58	InventoryTools/Tooltips/UseInformationTooltip.cs	110	translate	P1	 more)		 個其他項目)	
 3b046c0ce4	InventoryTools/Tooltips/UseInformationTooltip.cs	119	preserve	-				
 e754ab650e	InventoryTools/Tooltips/UseInformationTooltip.cs	122	translate	P1	\nUses: 		\n用途：	
 3869517879	InventoryTools/Tooltips/UseInformationTooltip.cs	122	preserve	-	, 			
@@ -4615,7 +4615,7 @@ db90a499a9	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	151	translate	P1	\n\
 11fc14a0ec	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	213	internal-id	-	cm_			
 8980237231	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	220	preserve	-	\n			
 9c1d1c178e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	223	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
-f710bfc4ec	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	237	translate	P1	Orphaned Retainers:		孤立的僱員：	
+f710bfc4ec	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	237	translate	P1	Orphaned Retainers:		未對應至角色的僱員：	
 4e1e3a62fe	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	249	internal-id	-	cm_			
 b5b6012ae9	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	256	preserve	-	\n			
 7810816c7c	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	259	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
@@ -5503,7 +5503,7 @@ d0a4ec6ecd	InventoryTools/Ui/Windows/CraftsWindow.cs	2897	preserve	-	copyFilterB
 4911d9d033	InventoryTools/Ui/Windows/CraftsWindow.cs	2899	internal-id	-	copyFilter			
 d0f5e92613	InventoryTools/Ui/Windows/CraftsWindow.cs	2901	translate	P1	Copy existing filter's settings		複製現有篩選的設定	
 64e7129773	InventoryTools/Ui/Windows/CraftsWindow.cs	2903	preserve	-	copyFilter			
-4e0d261d49	InventoryTools/Ui/Windows/CraftsWindow.cs	2910	translate	P1	Copy configuration from '		從此處複製設定：'	
+4e0d261d49	InventoryTools/Ui/Windows/CraftsWindow.cs	2910	translate	P1	Copy configuration from '		複製設定，來源：'	
 c5e12babb1	InventoryTools/Ui/Windows/CraftsWindow.cs	2910	preserve	-	'			
 9d0d91d30f	InventoryTools/Ui/Windows/CraftsWindow.cs	2918	translate	P1	No other configurations available to copy from.		沒有其他可複製的設定。	
 e65da7a757	InventoryTools/Ui/Windows/CraftsWindow.cs	2934	internal-id	-	RightClick			
@@ -5528,7 +5528,7 @@ efb9a2ec24	InventoryTools/Ui/Windows/DutiesWindow.cs	116	parser	-
 fc705379d1	InventoryTools/Ui/Windows/DutiesWindow.cs	164	parser	-				
 27732c457c	InventoryTools/Ui/Windows/DutiesWindow.cs	171	translate	P1	Item Level Sync	Item Level=等級#Addon:5433:0;Item Level=物品品級#Addon:7873:0	物品品級同步	wrapped at use (TableColumn name, GenericTabbedTable header)
 a545ebf863	InventoryTools/Ui/Windows/DutiesWindow.cs	188	parser	-				
-dd625f94fc	InventoryTools/Ui/Windows/DutiesWindow.cs	195	translate	P1	Allows Undersized		允許人數不足	wrapped at use (TableColumn name, GenericTabbedTable header)
+dd625f94fc	InventoryTools/Ui/Windows/DutiesWindow.cs	195	translate	P1	Allows Undersized		可使用解除限制	wrapped at use (TableColumn name, GenericTabbedTable header)
 ce79805e40	InventoryTools/Ui/Windows/DutiesWindow.cs	220	translate	P1	Allows Explorer Mode	Explorer Mode=自由探索#Addon:13038:0	允許自由探索	wrapped at use (TableColumn name, GenericTabbedTable header)
 2a3d101028	InventoryTools/Ui/Windows/DutiesWindow.cs	245	translate	P1	PVP		PVP	wrapped at use (TableColumn name, GenericTabbedTable header)
 2f4edb759b	InventoryTools/Ui/Windows/DutiesWindow.cs	270	translate	P1	Accepted Classes		可參加職業	wrapped at use (TableColumn name, GenericTabbedTable header)
@@ -6257,9 +6257,9 @@ ebd793730c	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	29	internal-id	-	Reta
 e7107aa869	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	45	translate	P0	 - Venture	Venture=探險#Addon:2322:0	 - 探險	
 ec2d2b27a6	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	50	preserve	-	rt_invalid			
 f9bf501b14	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	51	preserve	-	Allagan Tools - 	Tools=其他#Addon:14286:0		plugin name
-736884ff01	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	51	translate	P1	Invalid Retainer Task	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	無效的僱員任務	
+736884ff01	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	51	translate	P1	Invalid Retainer Task	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	無效的僱員探險委託	
 9121566c67	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	61	internal-id	-	retainertask			
-ef0ec70092	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	62	translate	P1	Retainer Task	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員任務	wrapped at use (GenericName: window menu items in ConfigurationWindow/CraftsWindow/FiltersWindow/EquipmentSuggestWindow, WindowIgnoreEscapeSetting)
+ef0ec70092	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	62	translate	P1	Retainer Task	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員探險委託	wrapped at use (GenericName: window menu items in ConfigurationWindow/CraftsWindow/FiltersWindow/EquipmentSuggestWindow, WindowIgnoreEscapeSetting)
 5e07dcf369	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	68	translate	P1	Submarine Exploration Point with the ID {0} could not be found.	ID=編號#Addon:1897:0	找不到編號為 {0} 的潛水艇探索點。	
 b13b7ed254	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	73	translate	P1	Level: 		等級：	
 ae8b232889	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	74	translate	P1	Duration: 	Duration=委託時間#Addon:2334:0	委託時間：	
@@ -6279,7 +6279,7 @@ b41d62ec08	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	33	preserve	-	retain
 a880be378c	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	36	translate	P1	Icon		圖示	wrapped at use (TableColumn name, GenericTabbedTable header)
 1a788f3307	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	48	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	wrapped at use (TableColumn name, GenericTabbedTable header)
 2e517ba869	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	65	parser	-				
-876f7461f8	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	72	translate	P1	Task Type		任務類型	wrapped at use (TableColumn name, GenericTabbedTable header)
+876f7461f8	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	72	translate	P1	Task Type		委託類型	wrapped at use (TableColumn name, GenericTabbedTable header)
 b834507d57	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	89	parser	-				
 078eab4d47	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	97	translate	P1	Level		等級	wrapped at use (TableColumn name, GenericTabbedTable header)
 bd64901958	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	114	parser	-				
@@ -6296,7 +6296,7 @@ dd1e01a44f	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	235	translate	P1	Dro
 c8e7086153	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	248	internal-id	-	RightClick			
 826e9466f1	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	261	preserve	-	RightClickUse			
 f275ef74b9	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	287	preserve	-	retainerTasks			
-8d64b9cee1	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	288	translate	P1	Retainer Tasks	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員任務	wrapped at use (GenericName: window menu items in ConfigurationWindow/CraftsWindow/FiltersWindow/EquipmentSuggestWindow, WindowIgnoreEscapeSetting)
+8d64b9cee1	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	288	translate	P1	Retainer Tasks	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員探險委託	wrapped at use (GenericName: window menu items in ConfigurationWindow/CraftsWindow/FiltersWindow/EquipmentSuggestWindow, WindowIgnoreEscapeSetting)
 8a7f86db9c	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	342	parser	-				
 a13151cfa0	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	357	parser	-				
 49ef489397	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	378	preserve	-	retainerTasks			
