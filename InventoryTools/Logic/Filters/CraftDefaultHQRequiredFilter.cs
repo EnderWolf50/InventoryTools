@@ -27,7 +27,7 @@ public class CraftDefaultHQRequiredFilter : BooleanFilter
 
     public override string[] GetChoices()
     {
-        return ["Yes", "No"];
+        return [Loc.T("Yes"), Loc.T("No")];
     }
 
     public override void UpdateFilterConfiguration(FilterConfiguration configuration, bool? newValue)

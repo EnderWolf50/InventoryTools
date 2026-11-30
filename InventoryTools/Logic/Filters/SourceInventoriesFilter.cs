@@ -47,13 +47,13 @@ namespace InventoryTools.Logic.Filters
             {
                 case FilterType.SearchFilter:
                     return
-                        "Define which inventories you want to be searched, these will show up in the list. You can see which inventories have been found based on the scope configuration below.";
+                        Loc.T("Define which inventories you want to be searched, these will show up in the list. You can see which inventories have been found based on the scope configuration below.");
                 case FilterType.HistoryFilter:
                     return
-                        "Define the scope of inventories you want to see in the historical list of inventory changes.";
+                        Loc.T("Define the scope of inventories you want to see in the historical list of inventory changes.");
                 case FilterType.SortingFilter:
                     return
-                        "Define which inventories you want to be searched, the plugin will then attempt to show you where to put them in the destinations you have selected. You can see which inventories have been found based on the scope configuration below.";
+                        Loc.T("Define which inventories you want to be searched, the plugin will then attempt to show you where to put them in the destinations you have selected. You can see which inventories have been found based on the scope configuration below.");
             }
 
             return Loc.T(HelpText);

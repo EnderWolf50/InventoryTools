@@ -70,11 +70,11 @@ public abstract class ItemInfoRenderer<T> : IItemInfoRenderer where T : ItemSour
                     ImGui.SameLine();
                     if (itemInfo.Min == itemInfo.Max)
                     {
-                        ImGui.Text("(Drops 1)");
+                        ImGui.Text(Loc.T("(Drops 1)"));
                     }
                     else
                     {
-                        ImGui.Text("(Drops " + itemInfo.Min.Value + " - " + itemInfo.Max.Value + ")");
+                        ImGui.Text(Loc.T("(Drops ") + itemInfo.Min.Value + " - " + itemInfo.Max.Value + ")");
                     }
                 }
             }

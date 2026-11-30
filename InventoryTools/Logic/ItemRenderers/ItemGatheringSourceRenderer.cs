@@ -17,7 +17,7 @@ namespace InventoryTools.Logic.ItemRenderers;
 public class ItemMiningSourceRenderer : ItemGatheringSourceRenderer<ItemMiningSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining];
-    public override string HelpText => "Can the item be gathered from a regular mining node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a regular mining node?");
     public ItemMiningSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.Mining, textureProvider, dalamudPluginInterface)
     {
@@ -29,7 +29,7 @@ public class ItemMiningSourceRenderer : ItemGatheringSourceRenderer<ItemMiningSo
 public class ItemQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemQuarryingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining];
-    public override string HelpText => "Can the item be gathered from a regular quarrying node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a regular quarrying node?");
     public ItemQuarryingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.Quarrying, textureProvider, dalamudPluginInterface)
     {
@@ -41,7 +41,7 @@ public class ItemQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemQuarr
 public class ItemLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemLoggingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany];
-    public override string HelpText => "Can the item be gathered from a regular logging node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a regular logging node?");
     public ItemLoggingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet,mapSheet, seTime, ItemInfoType.Logging, textureProvider, dalamudPluginInterface)
     {
@@ -53,7 +53,7 @@ public class ItemLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemLogging
 public class ItemHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemHarvestingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany];
-    public override string HelpText => "Can the item be gathered from a regular harvesting node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a regular harvesting node?");
 
     public ItemHarvestingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.Harvesting, textureProvider, dalamudPluginInterface)
@@ -66,7 +66,7 @@ public class ItemHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemHarv
 public class ItemHiddenMiningSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenMiningSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.HiddenGathering];
-    public override string HelpText => "Can the item be gathered from a hidden mining node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a hidden mining node?");
 
     public ItemHiddenMiningSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.HiddenMining, textureProvider, dalamudPluginInterface)
@@ -79,7 +79,7 @@ public class ItemHiddenMiningSourceRenderer : ItemGatheringSourceRenderer<ItemHi
 public class ItemHiddenQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenQuarryingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.HiddenGathering];
-    public override string HelpText => "Can the item be gathered from a hidden quarrying node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a hidden quarrying node?");
 
     public ItemHiddenQuarryingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.HiddenQuarrying, textureProvider, dalamudPluginInterface)
@@ -92,7 +92,7 @@ public class ItemHiddenQuarryingSourceRenderer : ItemGatheringSourceRenderer<Ite
 public class ItemHiddenLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenLoggingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.HiddenGathering];
-    public override string HelpText => "Can the item be gathered from a hidden logging node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a hidden logging node?");
 
     public ItemHiddenLoggingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.HiddenLogging, textureProvider, dalamudPluginInterface)
@@ -105,7 +105,7 @@ public class ItemHiddenLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemH
 public class ItemHiddenHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenHarvestingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.HiddenGathering];
-    public override string HelpText => "Can the item be gathered from a hidden harvesting node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a hidden harvesting node?");
 
     public ItemHiddenHarvestingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.HiddenHarvesting, textureProvider, dalamudPluginInterface)
@@ -118,7 +118,7 @@ public class ItemHiddenHarvestingSourceRenderer : ItemGatheringSourceRenderer<It
 public class ItemTimedMiningSourceRenderer : ItemGatheringSourceRenderer<ItemTimedMiningSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.TimedGathering];
-    public override string HelpText => "Can the item be gathered from a timed mining node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a timed mining node?");
 
     public ItemTimedMiningSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.TimedMining, textureProvider, dalamudPluginInterface)
@@ -131,7 +131,7 @@ public class ItemTimedMiningSourceRenderer : ItemGatheringSourceRenderer<ItemTim
 public class ItemTimedQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedQuarryingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.TimedGathering];
-    public override string HelpText => "Can the item be gathered from a timed quarrying node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a timed quarrying node?");
 
     public ItemTimedQuarryingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.TimedQuarrying, textureProvider, dalamudPluginInterface)
@@ -144,7 +144,7 @@ public class ItemTimedQuarryingSourceRenderer : ItemGatheringSourceRenderer<Item
 public class ItemTimedLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedLoggingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.TimedGathering];
-    public override string HelpText => "Can the item be gathered from a timed logging node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a timed logging node?");
 
     public ItemTimedLoggingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.TimedLogging, textureProvider, dalamudPluginInterface)
@@ -157,7 +157,7 @@ public class ItemTimedLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemTi
 public class ItemTimedHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedHarvestingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.TimedGathering];
-    public override string HelpText => "Can the item be gathered from a timed harvesting node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a timed harvesting node?");
 
     public ItemTimedHarvestingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.TimedHarvesting, textureProvider, dalamudPluginInterface)
@@ -170,7 +170,7 @@ public class ItemTimedHarvestingSourceRenderer : ItemGatheringSourceRenderer<Ite
 public class ItemEphemeralMiningSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralMiningSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.EphemeralGathering];
-    public override string HelpText => "Can the item be gathered from a ephemeral mining node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a ephemeral mining node?");
 
     public ItemEphemeralMiningSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.EphemeralMining, textureProvider, dalamudPluginInterface)
@@ -183,7 +183,7 @@ public class ItemEphemeralMiningSourceRenderer : ItemGatheringSourceRenderer<Ite
 public class ItemEphemeralQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralQuarryingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Mining, ItemInfoRenderCategory.EphemeralGathering];
-    public override string HelpText => "Can the item be gathered from a ephemeral quarrying node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a ephemeral quarrying node?");
     public ItemEphemeralQuarryingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.EphemeralQuarrying, textureProvider, dalamudPluginInterface)
     {
@@ -195,7 +195,7 @@ public class ItemEphemeralQuarryingSourceRenderer : ItemGatheringSourceRenderer<
 public class ItemEphemeralLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralLoggingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Botany, ItemInfoRenderCategory.EphemeralGathering];
-    public override string HelpText => "Can the item be gathered from a ephemeral logging node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a ephemeral logging node?");
     public ItemEphemeralLoggingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.EphemeralLogging, textureProvider, dalamudPluginInterface)
     {
@@ -207,7 +207,7 @@ public class ItemEphemeralLoggingSourceRenderer : ItemGatheringSourceRenderer<It
 public class ItemEphemeralHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralHarvestingSource>
 {
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.EphemeralGathering];
-    public override string HelpText => "Can the item be gathered from a ephemeral harvesting node?";
+    public override string HelpText => Loc.T("Can the item be gathered from a ephemeral harvesting node?");
 
     public ItemEphemeralHarvestingSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet, ISeTime seTime,
         ITextureProvider textureProvider, IDalamudPluginInterface dalamudPluginInterface) : base(itemSheet, mapSheet, seTime, ItemInfoType.EphemeralHarvesting, textureProvider, dalamudPluginInterface)
@@ -267,7 +267,7 @@ public abstract class ItemGatheringSourceRenderer<T> : ItemInfoRenderer<T> where
                      {
                          using (ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.DalamudRed))
                          {
-                             ImGui.Text(mapName + ": up in " +
+                             ImGui.Text(mapName + Loc.T(": up in ") +
                                                TimeInterval.DurationString(nextUptime.Value.Start, TimeStamp.UtcNow,
                                                    true));
                          }
@@ -276,7 +276,7 @@ public abstract class ItemGatheringSourceRenderer<T> : ItemInfoRenderer<T> where
                      {
                          using (ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.HealerGreen))
                          {
-                             ImGui.Text(mapName + " up for " +
+                             ImGui.Text(mapName + Loc.T(" up for ") +
                                                TimeInterval.DurationString(nextUptime.Value.End, TimeStamp.UtcNow,
                                                    true));
                          }

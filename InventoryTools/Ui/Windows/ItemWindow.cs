@@ -282,7 +282,7 @@ namespace InventoryTools.Ui
             else
             {
                 ImGui.TextUnformatted(Loc.T("Item Level ") + Item.Base.LevelItem.RowId.ToString());
-                ImGui.TextUnformatted("Patch " + Item.Patch);
+                ImGui.TextUnformatted(Loc.T("Patch ") + Item.Patch);
                 if (Item.CanBeDesynthed && Item.Base.ClassJobRepair.RowId != 0)
                 {
                     ImGui.TextUnformatted(Loc.T("Desynth with ") + (Item.Base.ClassJobRepair.ValueNullable?.Name.ToString().ToTitleCase() ?? Loc.T("Unknown")));
@@ -535,7 +535,7 @@ namespace InventoryTools.Ui
             {
                 return;
             }
-            if (ImGui.CollapsingHeader("Sources (" + Item.Sources.Count + ")", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
+            if (ImGui.CollapsingHeader(Loc.T("Sources (") + Item.Sources.Count + ")", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
             {
                 var messages = _itemInfoRenderService.DrawItemSourceIcons("Sources", new Vector2(32, 32) * ImGui.GetIO().FontGlobalScale, Item.Sources.ToList());
                 MediatorService.Publish(messages);
@@ -698,7 +698,7 @@ namespace InventoryTools.Ui
             if (SharedModels.Count != 0)
             {
                 hasInformation = true;
-                if (ImGui.CollapsingHeader("Shared Models (" + SharedModels.Count + ")"))
+                if (ImGui.CollapsingHeader(Loc.T("Shared Models (") + SharedModels.Count + ")"))
                 {
                     ImGuiStylePtr style = ImGui.GetStyle();
                     float windowVisibleX2 = ImGui.GetWindowPos().X + ImGui.GetWindowContentRegionMax().X;
@@ -754,7 +754,7 @@ namespace InventoryTools.Ui
             if (RecipesAsRequirement.Length != 0)
             {
                 hasInformation = true;
-                if (ImGui.CollapsingHeader("Recipes - Item is a requirement (" + RecipesAsRequirement.Length + ")"))
+                if (ImGui.CollapsingHeader(Loc.T("Recipes - Item is a requirement (") + RecipesAsRequirement.Length + ")"))
                 {
                     ImGuiStylePtr style = ImGui.GetStyle();
                     float windowVisibleX2 = ImGui.GetWindowPos().X + ImGui.GetWindowContentRegionMax().X;
@@ -818,7 +818,7 @@ namespace InventoryTools.Ui
             if (GatheringSources.Count != 0)
             {
                 hasInformation = true;
-                if (ImGui.CollapsingHeader("Gathering (" + GatheringSources.Count + ")"))
+                if (ImGui.CollapsingHeader(Loc.T("Gathering (") + GatheringSources.Count + ")"))
                 {
                     ImGuiTable.DrawTable(Loc.T("Gathering"), GatheringSources, DrawGatheringRow,
                         ImGuiTableFlags.None, new[] { "", Loc.T("Level"), Loc.T("Location"), "" });
@@ -834,7 +834,7 @@ namespace InventoryTools.Ui
             if (RetainerTasks.Length != 0)
             {
                 hasInformation = true;
-                if (ImGui.CollapsingHeader("Ventures (" + RetainerTasks.Count() + ")"))
+                if (ImGui.CollapsingHeader(Loc.T("Ventures (") + RetainerTasks.Count() + ")"))
                 {
                     ImGuiTable.DrawTable(Loc.T("Ventures"), RetainerTasks, DrawRetainerRow, ImGuiTableFlags.SizingStretchProp,
                         new[] { Loc.T("Name"), Loc.T("Time"), Loc.T("Quantities") });
@@ -850,7 +850,7 @@ namespace InventoryTools.Ui
             if (Vendors.Count != 0)
             {
                 hasInformation = true;
-                if (ImGui.CollapsingHeader("Shops (" + Vendors.Count + ")"))
+                if (ImGui.CollapsingHeader(Loc.T("Shops (") + Vendors.Count + ")"))
                 {
                     ImGui.TextUnformatted(Loc.T("Shops: "));
                     ImGuiTable.DrawTable("VendorsText", Vendors, DrawSupplierRow, ImGuiTableFlags.None,
@@ -863,7 +863,7 @@ namespace InventoryTools.Ui
 
         private void DrawOwned()
         {
-            if (ImGui.CollapsingHeader("Owned (" + OwnedItems.Count + ")"))
+            if (ImGui.CollapsingHeader(Loc.T("Owned (") + OwnedItems.Count + ")"))
             {
                 ImGuiTable.DrawTable("OwnedItems", OwnedItems, DrawOwnedItem, ImGuiTableFlags.None,
                     new[] { Loc.T("Character"),Loc.T("Location"), Loc.T("Qty"), Loc.T("Is HQ?") });
@@ -1106,7 +1106,7 @@ namespace InventoryTools.Ui
         {
             if (MobDrops.Length != 0)
             {
-                if (ImGui.CollapsingHeader("Mob Drops (" + MobDrops.Length + ")", ImGuiTreeNodeFlags.CollapsingHeader))
+                if (ImGui.CollapsingHeader(Loc.T("Mob Drops (") + MobDrops.Length + ")", ImGuiTreeNodeFlags.CollapsingHeader))
                 {
                      var mobDrops = MobDrops;
                      for (var index = 0; index < mobDrops.Length; index++)
@@ -1148,7 +1148,7 @@ namespace InventoryTools.Ui
                 return;
             }
 
-            if (ImGui.CollapsingHeader("Uses (" + Item.Uses.Count + ")", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
+            if (ImGui.CollapsingHeader(Loc.T("Uses (") + Item.Uses.Count + ")", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
             {
                 var messages = _itemInfoRenderService.DrawItemUseIcons("Uses", new Vector2(32, 32) * ImGui.GetIO().FontGlobalScale, Item.Uses.ToList());
                 MediatorService.Publish(messages);

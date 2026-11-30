@@ -23,8 +23,8 @@ public sealed class EquipmentSuggestSourceTypeField : MultipleChoiceFormField<It
         ItemInfoType.CraftRecipe,
     };
     public override string Key { get; set; } = "SourceType";
-    public override string Name { get; set; } = "Include Sources";
-    public override string HelpText { get; set; } = "When recommending an item, what sources should be used?";
+    public override string Name { get; set; } = Loc.T("Include Sources");
+    public override string HelpText { get; set; } = Loc.T("When recommending an item, what sources should be used?");
     public override string Version { get; } = "1.12.0.10";
     public override Dictionary<ItemInfoType, string> GetChoices(EquipmentSuggestConfig configuration)
     {

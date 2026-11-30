@@ -43,7 +43,7 @@ public class DefaultFilterRetainers : ISampleFilter
     public string SampleDefaultName => "Retainers";
 
     public string SampleDescription =>
-        "This will add a list that will be preconfigured to show items across all retainer inventories.";
+        Loc.T("This will add a list that will be preconfigured to show items across all retainer inventories.");
 
     public SampleFilterType SampleFilterType => SampleFilterType.Default;
 }

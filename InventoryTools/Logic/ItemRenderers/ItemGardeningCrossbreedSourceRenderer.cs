@@ -20,7 +20,7 @@ public class ItemGardeningCrossbreedSourceRenderer : ItemInfoRenderer<ItemGarden
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.GardeningCrossbreed;
     public override string SingularName => Loc.T("Gardening Crossbreed");
-    public override string HelpText => "Is this item created by crossbreeding 2 seeds?";
+    public override string HelpText => Loc.T("Is this item created by crossbreeding 2 seeds?");
     public override bool ShouldGroup => true;
 
     public ItemGardeningCrossbreedSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet,
@@ -113,7 +113,7 @@ public class ItemGardeningCrossbreedSourceUseRenderer : ItemGardeningCrossbreedS
 
     public override RendererType RendererType => RendererType.Use;
     public override string SingularName => Loc.T("Gardening Crossbreed Seed");
-    public override string HelpText => "Is this item part of a crossbreed when gardening?";
+    public override string HelpText => Loc.T("Is this item part of a crossbreed when gardening?");
 
     public override Func<ItemSource, string> GetDescription => source =>
     {

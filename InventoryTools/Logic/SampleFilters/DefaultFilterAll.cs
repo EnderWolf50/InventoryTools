@@ -43,7 +43,7 @@ public class DefaultFilterAll : ISampleFilter
     public string SampleDefaultName => "All";
 
     public string SampleDescription =>
-        "This will add a list that will be preconfigured to show all the items in bags related to your character. This includes owned retainers, free company, saddle bags, etc";
+        Loc.T("This will add a list that will be preconfigured to show all the items in bags related to your character. This includes owned retainers, free company, saddle bags, etc");
 
     public SampleFilterType SampleFilterType => SampleFilterType.Default;
 }

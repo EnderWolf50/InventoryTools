@@ -16,7 +16,7 @@ namespace InventoryTools.Logic.Columns.ColumnSettings;
 public class UseTypeSelectorSetting : MultiChoiceColumnSetting<(ItemInfoType,string)>
 {
     private readonly ItemInfoRenderService _itemInfoRenderService;
-    public override string EmptyText => "All";
+    public override string EmptyText => Loc.T("All");
 
     public UseTypeSelectorSetting(ILogger<UseTypeSelectorSetting> logger, ImGuiService imGuiService, ItemInfoRenderService itemInfoRenderService) : base(logger, imGuiService)
     {

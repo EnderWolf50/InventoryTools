@@ -20,7 +20,7 @@ public class ItemZodiacWeaponSourceRenderer : ItemInfoRenderer<ItemZodiacWeaponS
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.ZodiacWeapon;
     public override string SingularName => Loc.T("Zodiac Weapon");
-    public override string HelpText => "Is this a Zodiac Weapon?";
+    public override string HelpText => Loc.T("Is this a Zodiac Weapon?");
     public override bool ShouldGroup => false;
 
     public override Action<ItemSource> DrawTooltip => source =>

@@ -105,7 +105,7 @@ public class CraftSettingsColumn : IColumn
         {
             if (popup.Success)
             {
-                ImGui.Text("Configure Sourcing:");
+                ImGui.Text(Loc.T("Configure Sourcing:"));
                 ImGui.Separator();
 
                 DrawRecipeSelector(configuration, searchResult.CraftItem, rowIndex);
@@ -122,7 +122,7 @@ public class CraftSettingsColumn : IColumn
         {
             if (popup.Success)
             {
-                ImGui.Text("Configure Recipe:");
+                ImGui.Text(Loc.T("Configure Recipe:"));
                 ImGui.Separator();
                 if (DrawRecipeSelector(configuration, searchResult.CraftItem, rowIndex))
                 {
@@ -135,7 +135,7 @@ public class CraftSettingsColumn : IColumn
         {
             if (popup.Success)
             {
-                ImGui.Text("Configure HQ Required:");
+                ImGui.Text(Loc.T("Configure HQ Required:"));
                 ImGui.Separator();
                 if (DrawHqSelector(configuration, searchResult.CraftItem, rowIndex))
                 {
@@ -148,7 +148,7 @@ public class CraftSettingsColumn : IColumn
         {
             if (popup.Success)
             {
-                ImGui.Text("Retrieve from Retainer:");
+                ImGui.Text(Loc.T("Retrieve from Retainer:"));
                 ImGui.Separator();
                 if (DrawRetainerRetrievalSelector(configuration, searchResult.CraftItem, rowIndex))
                 {
@@ -161,7 +161,7 @@ public class CraftSettingsColumn : IColumn
         {
             if (popup.Success)
             {
-                ImGui.Text("Prefer Market World:");
+                ImGui.Text(Loc.T("Prefer Market World:"));
                 ImGui.Separator();
             }
         }
@@ -170,7 +170,7 @@ public class CraftSettingsColumn : IColumn
         {
             if (popup.Success)
             {
-                ImGui.Text("Market Price:");
+                ImGui.Text(Loc.T("Market Price:"));
                 ImGui.Separator();
             }
         }
@@ -202,13 +202,13 @@ public class CraftSettingsColumn : IColumn
                 if (tooltip.Success)
                 {
 
-                    ImGui.TextUnformatted("Sourcing: " + (ingredientPreferenceDefault != null ? _ingredientPreferenceLocalizer.FormattedName(ingredientPreferenceDefault) : "Use Default"));
-                    ImGui.TextUnformatted("Retainer: " + (perItemRetainerRetrieval?.FormattedName() ?? "Use Default"));
-                    ImGui.TextUnformatted("Zone: " + (zonePreference != null ? _mapSheet.GetRowOrDefault(zonePreference.Value)?.FormattedName ?? "Use Default" : "Use Default"));
+                    ImGui.TextUnformatted(Loc.T("Sourcing: ") + (ingredientPreferenceDefault != null ? _ingredientPreferenceLocalizer.FormattedName(ingredientPreferenceDefault) : Loc.T("Use Default")));
+                    ImGui.TextUnformatted(Loc.T("Retainer: ") + (perItemRetainerRetrieval?.FormattedName() ?? Loc.T("Use Default")));
+                    ImGui.TextUnformatted(Loc.T("Zone: ") + (zonePreference != null ? _mapSheet.GetRowOrDefault(zonePreference.Value)?.FormattedName ?? Loc.T("Use Default") : Loc.T("Use Default")));
                     if (searchResult.Item.CanBePlacedOnMarket)
                     {
-                        ImGui.TextUnformatted("Market World Preference: " + (worldPreference != null ? _worldSheet.GetRowOrDefault(worldPreference.Value)?.Name.ExtractText() ?? "Use Default" : "Use Default"));
-                        ImGui.TextUnformatted("Market Price Override: " + (priceOverride != null ? priceOverride.Value.ToString("N0") : "Use Default"));
+                        ImGui.TextUnformatted(Loc.T("Market World Preference: ") + (worldPreference != null ? _worldSheet.GetRowOrDefault(worldPreference.Value)?.Name.ExtractText() ?? Loc.T("Use Default") : Loc.T("Use Default")));
+                        ImGui.TextUnformatted(Loc.T("Market Price Override: ") + (priceOverride != null ? priceOverride.Value.ToString("N0") : Loc.T("Use Default")));
                     }
                 }
             }
@@ -234,9 +234,9 @@ public class CraftSettingsColumn : IColumn
                 {
                     if (tt)
                     {
-                        ImGui.Text("Retainer Retrieval: ");
+                        ImGui.Text(Loc.T("Retainer Retrieval: "));
                         ImGui.Separator();
-                        ImGui.Text(retainerRetrieval.FormattedName() + (perItemRetainerRetrieval == null ? " (Default)" : ""));
+                        ImGui.Text(retainerRetrieval.FormattedName() + (perItemRetainerRetrieval == null ? Loc.T(" (Default)") : ""));
                     }
                 }
             }
@@ -253,9 +253,9 @@ public class CraftSettingsColumn : IColumn
                 {
                     if (tt)
                     {
-                        ImGui.Text("Retainer Retrieval: ");
+                        ImGui.Text(Loc.T("Retainer Retrieval: "));
                         ImGui.Separator();
-                        ImGui.Text(retainerRetrieval.FormattedName() + " (Default)");
+                        ImGui.Text(retainerRetrieval.FormattedName() + Loc.T(" (Default)"));
                     }
                 }
             }
@@ -383,31 +383,31 @@ public class CraftSettingsColumn : IColumn
             {
                 if (tt)
                 {
-                    ImGui.Text("Item Quality: ");
+                    ImGui.Text(Loc.T("Item Quality: "));
                     ImGui.Separator();
                     if (isCollectable)
                     {
-                        ImGui.Text("Collectable");
+                        ImGui.Text(Loc.T("Collectable"));
                     }
                     else if (hqRequired == true)
                     {
-                        ImGui.Text("HQ Only (Overridden)");
+                        ImGui.Text(Loc.T("HQ Only (Overridden)"));
                     }
                     else if (hqRequired == false)
                     {
-                        ImGui.Text("NQ Only (Overridden)");
+                        ImGui.Text(Loc.T("NQ Only (Overridden)"));
                     }
                     else if(canBeHq)
                     {
-                        ImGui.Text(configuration.CraftList.HQRequired ? "HQ Only (List Default)" : "HQ/NQ (List Default)");
+                        ImGui.Text(configuration.CraftList.HQRequired ? Loc.T("HQ Only (List Default)") : Loc.T("HQ/NQ (List Default)"));
                     }
                     else
                     {
-                        ImGui.Text("NQ Only (List Default)");
+                        ImGui.Text(Loc.T("NQ Only (List Default)"));
                     }
 
-                    ImGui.Text(canBeHq ? "Can be HQ" : "Can't be HQ");
-                    ImGui.Text(isCollectable ? "Always Collectable" : "Can't be Collectable");
+                    ImGui.Text(canBeHq ? Loc.T("Can be HQ") : Loc.T("Can't be HQ"));
+                    ImGui.Text(isCollectable ? Loc.T("Always Collectable") : Loc.T("Can't be Collectable"));
                 }
             }
         }
@@ -460,7 +460,7 @@ public class CraftSettingsColumn : IColumn
                 }
 
                 using var tt = ImRaii.Tooltip();
-                ImGui.Text($"Recipe ({itemRecipe.CraftType?.FormattedName ?? "Unknown"}): ");
+                ImGui.Text(Loc.F("Recipe ({0}): ", itemRecipe.CraftType?.FormattedName ?? Loc.T("Unknown")));
                 ImGui.Separator();
                 foreach (var ingredient in itemRecipe.IngredientCounts)
                 {
@@ -476,8 +476,8 @@ public class CraftSettingsColumn : IColumn
                 if (itemRecipes.Count > 1)
                 {
                     ImGui.NewLine();
-                    ImGui.Text("Left Click: Next Recipe");
-                    ImGui.Text("Right Click: Select Recipe");
+                    ImGui.Text(Loc.T("Left Click: Next Recipe"));
+                    ImGui.Text(Loc.T("Right Click: Select Recipe"));
                 }
             }
         }
@@ -486,7 +486,7 @@ public class CraftSettingsColumn : IColumn
             if (ImGui.IsItemHovered(ImGuiHoveredFlags.None))
             {
                 using var tt = ImRaii.Tooltip();
-                ImGui.Text($"Recipe (Company Craft): ");
+                ImGui.Text(Loc.T("Recipe (Company Craft): "));
                 foreach (var ingredient in item.Item.CompanyCraftSequence.MaterialsRequired(item.Phase))
                 {
                     var itemId = ingredient.ItemId;
@@ -504,20 +504,20 @@ public class CraftSettingsColumn : IColumn
             if (ImGui.IsItemHovered(ImGuiHoveredFlags.None))
             {
                 using var tt = ImRaii.Tooltip();
-                ImGui.Text($"Items: ");
+                ImGui.Text(Loc.T("Items: "));
                 ImGui.Separator();
                 if (item.IngredientPreference.LinkedItemId != null && item.IngredientPreference.LinkedItemQuantity != null)
                 {
                     var itemName =
                         _itemSheet.GetRowOrDefault(item.IngredientPreference.LinkedItemId.Value)
-                            ?.NameString ?? "Unknown Item" + " : " + item.IngredientPreference.LinkedItemQuantity.Value;
+                            ?.NameString ?? Loc.T("Unknown Item") + " : " + item.IngredientPreference.LinkedItemQuantity.Value;
                     ImGui.Text(itemName);
                     if (item.IngredientPreference.LinkedItem2Id != null &&
                         item.IngredientPreference.LinkedItem2Quantity != null)
                     {
                         var itemName2 =
                             (_itemSheet.GetRowOrDefault(item.IngredientPreference.LinkedItem2Id.Value)
-                                ?.NameString ?? "Unknown Item") + " : " +
+                                ?.NameString ?? Loc.T("Unknown Item")) + " : " +
                             item.IngredientPreference.LinkedItem2Quantity.Value;
                         ImGui.Text(itemName2);
                     }
@@ -527,7 +527,7 @@ public class CraftSettingsColumn : IColumn
                     {
                         var itemName3 =
                             (_itemSheet.GetRowOrDefault(item.IngredientPreference.LinkedItem3Id.Value)
-                                ?.NameString ?? "Unknown Item") + " : " +
+                                ?.NameString ?? Loc.T("Unknown Item")) + " : " +
                             item.IngredientPreference.LinkedItem3Quantity.Value;
                         ImGui.Text(itemName3);
                     }
@@ -549,15 +549,15 @@ public class CraftSettingsColumn : IColumn
         {
             var currentIngredientPreference =
                 configuration.CraftList.GetIngredientPreference(item);
-            var previewValue = currentIngredientPreference != null ? _ingredientPreferenceLocalizer.FormattedName(currentIngredientPreference) : "Use Default";
-            ImGui.Text("Source Preference:");
+            var previewValue = currentIngredientPreference != null ? _ingredientPreferenceLocalizer.FormattedName(currentIngredientPreference) : Loc.T("Use Default");
+            ImGui.Text(Loc.T("Source Preference:"));
             ImGui.SameLine();
-            ImGuiService.HelpMarker("How should the item be sourced? As there are multiple ways to source an item, you can either rely on your list's ingredient sourcing (tab inside the craft list's settings) or you can override the source here.");
+            ImGuiService.HelpMarker(Loc.T("How should the item be sourced? As there are multiple ways to source an item, you can either rely on your list's ingredient sourcing (tab inside the craft list's settings) or you can override the source here."));
             using (var combo = ImRaii.Combo("##SetIngredients" + rowIndex, previewValue))
             {
                 if (combo.Success)
                 {
-                    if (ImGui.Selectable("Use Default"))
+                    if (ImGui.Selectable(Loc.T("Use Default")))
                     {
                         configuration.CraftList.UpdateIngredientPreference(item.ItemId, null);
                         configuration.NeedsRefresh = true;
@@ -588,9 +588,9 @@ public class CraftSettingsColumn : IColumn
         {
             var priceOverride = configuration.CraftList.GetMarketItemPriceOverride(item.ItemId);
             var priceString = priceOverride?.ToString() ?? "";
-            ImGui.Text("Market Price Override:");
+            ImGui.Text(Loc.T("Market Price Override:"));
             ImGui.SameLine();
-            ImGuiService.HelpMarker("Override the price for this item. This is only used when no pricing is available. Use this to give you a rough estimate of the gil cost of your item.");
+            ImGuiService.HelpMarker(Loc.T("Override the price for this item. This is only used when no pricing is available. Use this to give you a rough estimate of the gil cost of your item."));
             if (ImGui.InputText("##MarketPricePreference" + rowIndex, ref priceString, 50))
             {
                 if (priceString == "")
@@ -615,15 +615,15 @@ public class CraftSettingsColumn : IColumn
         {
             var worldId = configuration.CraftList.GetMarketItemWorldPreference(item.ItemId);
             var currentWorld = worldId != null ? _worldSheet.GetRowOrDefault(worldId.Value) : null;
-            var previewValue = currentWorld?.Name.ExtractText() ?? "Use Default";
-            ImGui.Text("Market World Preference:");
+            var previewValue = currentWorld?.Name.ExtractText() ?? Loc.T("Use Default");
+            ImGui.Text(Loc.T("Market World Preference:"));
             ImGui.SameLine();
-            ImGuiService.HelpMarker("Override the market world preferences for this item. If you select a world here, the craft pricer will attempt to take prices from this world first then follow the normal rules for craft pricing.");
+            ImGuiService.HelpMarker(Loc.T("Override the market world preferences for this item. If you select a world here, the craft pricer will attempt to take prices from this world first then follow the normal rules for craft pricing."));
             using (var combo = ImRaii.Combo("##MarketWorldPreference" + rowIndex, previewValue))
             {
                 if (combo.Success)
                 {
-                    if (ImGui.Selectable("Use Default"))
+                    if (ImGui.Selectable(Loc.T("Use Default")))
                     {
                         configuration.CraftList.UpdateItemWorldPreference(item.ItemId, null);
                         configuration.NeedsRefresh = true;
@@ -657,15 +657,15 @@ public class CraftSettingsColumn : IColumn
             {
                 var mapId = configuration.CraftList.GetZonePreference(item.IngredientPreference.Type,item.ItemId);
                 var currentMap = mapId != null ? _mapSheet.GetRow(mapId.Value) : null;
-                var previewValue = currentMap?.FormattedName ?? "Use Default";
-                ImGui.Text("Zone Preference:");
+                var previewValue = currentMap?.FormattedName ?? Loc.T("Use Default");
+                ImGui.Text(Loc.T("Zone Preference:"));
                 ImGui.SameLine();
-                ImGuiService.HelpMarker("Where should the item be sourced from? As there are sometimes multiple locations to source an item from, you can either rely on your list's zone preferences (tab inside the craft list's settings) or you can override the zone here.");
+                ImGuiService.HelpMarker(Loc.T("Where should the item be sourced from? As there are sometimes multiple locations to source an item from, you can either rely on your list's zone preferences (tab inside the craft list's settings) or you can override the zone here."));
                 using (var combo = ImRaii.Combo("##ZonePreference" + rowIndex, previewValue))
                 {
                     if (combo.Success)
                     {
-                        if (ImGui.Selectable("Use Default"))
+                        if (ImGui.Selectable(Loc.T("Use Default")))
                         {
                             configuration.CraftList.UpdateZonePreference(item.IngredientPreference.Type, item.ItemId, null);
                             configuration.NeedsRefresh = true;
@@ -697,37 +697,37 @@ public class CraftSettingsColumn : IColumn
     {
         //Retrieve from retainer combo
         var craftRetainerRetrieval = configuration.CraftList.GetCraftRetainerRetrieval(item.ItemId);
-        var previewValue = "Use Default";
+        var previewValue = Loc.T("Use Default");
         if (craftRetainerRetrieval != null)
         {
             switch (craftRetainerRetrieval.Value)
             {
                 case CraftRetainerRetrieval.Yes:
-                    previewValue = "Yes";
+                    previewValue = Loc.T("Yes");
                     break;
                 case CraftRetainerRetrieval.No:
-                    previewValue = "No";
+                    previewValue = Loc.T("No");
                     break;
                 case CraftRetainerRetrieval.HqOnly:
-                    previewValue = "HQ Only";
+                    previewValue = Loc.T("HQ Only");
                     break;
                 case CraftRetainerRetrieval.NqOnly:
-                    previewValue = "NQ Only";
+                    previewValue = Loc.T("NQ Only");
                     break;
                 case CraftRetainerRetrieval.CollectableOnly:
-                    previewValue = "Collectable Only";
+                    previewValue = Loc.T("Collectable Only");
                     break;
             }
         }
 
-        ImGui.Text("Retrieve from Retainer:");
+        ImGui.Text(Loc.T("Retrieve from Retainer:"));
         ImGui.SameLine();
-        ImGuiService.HelpMarker("Should we source the item from your retainers? If there is a quantity available of the correct quality it will show up in the Items in Retainers/Bags section.");
+        ImGuiService.HelpMarker(Loc.T("Should we source the item from your retainers? If there is a quantity available of the correct quality it will show up in the Items in Retainers/Bags section."));
         using (var combo = ImRaii.Combo("##SetRetrieveRetainer" + rowIndex, previewValue))
         {
             if (combo.Success)
             {
-                if (ImGui.Selectable("Use Default"))
+                if (ImGui.Selectable(Loc.T("Use Default")))
                 {
                     configuration.CraftList.UpdateCraftRetainerRetrieval(item.ItemId, null);
                     configuration.NeedsRefresh = true;
@@ -735,7 +735,7 @@ public class CraftSettingsColumn : IColumn
                     return true;
                 }
 
-                if (ImGui.Selectable("Yes"))
+                if (ImGui.Selectable(Loc.T("Yes")))
                 {
                     configuration.CraftList.UpdateCraftRetainerRetrieval(item.ItemId, CraftRetainerRetrieval.Yes);
                     configuration.NeedsRefresh = true;
@@ -743,7 +743,7 @@ public class CraftSettingsColumn : IColumn
                     return true;
                 }
 
-                if (ImGui.Selectable("No"))
+                if (ImGui.Selectable(Loc.T("No")))
                 {
                     configuration.CraftList.UpdateCraftRetainerRetrieval(item.ItemId, CraftRetainerRetrieval.No);
                     configuration.NeedsRefresh = true;
@@ -751,7 +751,7 @@ public class CraftSettingsColumn : IColumn
                     return true;
                 }
 
-                if (!item.Item.IsCollectable && item.Item.Base.CanBeHq && ImGui.Selectable("HQ Only"))
+                if (!item.Item.IsCollectable && item.Item.Base.CanBeHq && ImGui.Selectable(Loc.T("HQ Only")))
                 {
                     configuration.CraftList.UpdateCraftRetainerRetrieval(item.ItemId, CraftRetainerRetrieval.HqOnly);
                     configuration.NeedsRefresh = true;
@@ -759,7 +759,7 @@ public class CraftSettingsColumn : IColumn
                     return true;
                 }
 
-                if (!item.Item.IsCollectable && ImGui.Selectable("NQ Only"))
+                if (!item.Item.IsCollectable && ImGui.Selectable(Loc.T("NQ Only")))
                 {
                     configuration.CraftList.UpdateCraftRetainerRetrieval(item.ItemId, CraftRetainerRetrieval.NqOnly);
                     configuration.NeedsRefresh = true;
@@ -767,7 +767,7 @@ public class CraftSettingsColumn : IColumn
                     return true;
                 }
 
-                if (item.Item.IsCollectable && ImGui.Selectable("Collectable Only"))
+                if (item.Item.IsCollectable && ImGui.Selectable(Loc.T("Collectable Only")))
                 {
                     configuration.CraftList.UpdateCraftRetainerRetrieval(item.ItemId, CraftRetainerRetrieval.CollectableOnly);
                     configuration.NeedsRefresh = true;
@@ -785,20 +785,20 @@ public class CraftSettingsColumn : IColumn
         if (item.Item.Base.CanBeHq)
         {
             var currentHQRequired = configuration.CraftList.GetHQRequired(item.ItemId);
-            var previewValue = "Use Default";
+            var previewValue = Loc.T("Use Default");
             if (currentHQRequired != null)
             {
-                previewValue = currentHQRequired.Value ? "Yes" : "No";
+                previewValue = currentHQRequired.Value ? Loc.T("Yes") : Loc.T("No");
             }
 
-            ImGui.Text("HQ Required:");
+            ImGui.Text(Loc.T("HQ Required:"));
             ImGui.SameLine();
-            ImGuiService.HelpMarker("Should the item be HQ or NQ? For output items, the quantity needed will only reduce if you craft an item of the correct quality. For other materials this will dictate what is listed to retrieve and what counts towards the amount you need.");
+            ImGuiService.HelpMarker(Loc.T("Should the item be HQ or NQ? For output items, the quantity needed will only reduce if you craft an item of the correct quality. For other materials this will dictate what is listed to retrieve and what counts towards the amount you need."));
             using (var combo = ImRaii.Combo("##SetHQRequired" + rowIndex, previewValue))
             {
                 if (combo.Success)
                 {
-                    if (ImGui.Selectable("Use Default"))
+                    if (ImGui.Selectable(Loc.T("Use Default")))
                     {
                         configuration.CraftList.UpdateHQRequired(item.ItemId, null);
                         configuration.NeedsRefresh = true;
@@ -806,7 +806,7 @@ public class CraftSettingsColumn : IColumn
                         return true;
                     }
 
-                    if (ImGui.Selectable("Yes"))
+                    if (ImGui.Selectable(Loc.T("Yes")))
                     {
                         configuration.CraftList.UpdateHQRequired(item.ItemId, true);
                         configuration.NeedsRefresh = true;
@@ -814,7 +814,7 @@ public class CraftSettingsColumn : IColumn
                         return true;
                     }
 
-                    if (ImGui.Selectable("No"))
+                    if (ImGui.Selectable(Loc.T("No")))
                     {
                         configuration.CraftList.UpdateHQRequired(item.ItemId, false);
                         configuration.NeedsRefresh = true;
@@ -833,9 +833,9 @@ public class CraftSettingsColumn : IColumn
         if (itemRecipes.Count > 1)
         {
             var recipeName = item.Recipe?.CraftType?.FormattedName ?? "";
-            ImGui.Text("Recipe:");
+            ImGui.Text(Loc.T("Recipe:"));
             ImGui.SameLine();
-            ImGuiService.HelpMarker("Select which recipe you wish to use for this item. Some items can be crafted by multiple classes.");
+            ImGuiService.HelpMarker(Loc.T("Select which recipe you wish to use for this item. Some items can be crafted by multiple classes."));
             using (var combo = ImRaii.Combo("##SetRecipe" + rowIndex, recipeName))
             {
                 if (combo.Success)

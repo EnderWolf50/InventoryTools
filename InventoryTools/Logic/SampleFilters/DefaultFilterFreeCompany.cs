@@ -43,7 +43,7 @@ public class DefaultFilterFreeCompany : ISampleFilter
     public string SampleDefaultName => "Free Company";
 
     public string SampleDescription =>
-        "This will add a list that will be preconfigured to show all the items in your free company chest for your active character.";
+        Loc.T("This will add a list that will be preconfigured to show all the items in your free company chest for your active character.");
 
     public SampleFilterType SampleFilterType => SampleFilterType.Default;
 }

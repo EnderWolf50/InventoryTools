@@ -212,7 +212,7 @@ public class AirshipsWindow : GenericTabbedTable<AirshipExplorationPointRow>, IM
                 Draw = (ex, contentTypeId) =>
                 {
                     var drops = _airshipExplorationPointSheet.GetItemsByAirshipExplorationPoint(ex.RowId);
-                    ImGuiService.WrapTableColumnElements("Drops" + ex.RowId, drops,
+                    ImGuiService.WrapTableColumnElements(Loc.T("Drops") + ex.RowId, drops,
                     RowSize * ImGui.GetIO().FontGlobalScale - ImGui.GetStyle().FramePadding.X,
                     itemId =>
                     {
@@ -256,7 +256,7 @@ public class AirshipsWindow : GenericTabbedTable<AirshipExplorationPointRow>, IM
         };
         _tabs = new Dictionary<uint, string>()
         {
-            {0, "All"}
+            {0, Loc.T("All")}
         };
         _items = new Dictionary<uint, List<AirshipExplorationPointRow>>();
         _filteredItems = new Dictionary<uint, List<AirshipExplorationPointRow>>();

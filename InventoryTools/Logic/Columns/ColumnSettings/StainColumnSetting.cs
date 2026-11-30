@@ -57,10 +57,10 @@ public class StainColumnSetting : ChoiceColumnSetting<StainColumnSettingEnum?>
     {
         return choice switch
         {
-            StainColumnSettingEnum.FirstStain => "First Dye Only",
-            StainColumnSettingEnum.SecondStain => "Second Dye Only",
-            StainColumnSettingEnum.Both => "Both Dyes",
-            _ => "Not Set"
+            StainColumnSettingEnum.FirstStain => Loc.T("First Dye Only"),
+            StainColumnSettingEnum.SecondStain => Loc.T("Second Dye Only"),
+            StainColumnSettingEnum.Both => Loc.T("Both Dyes"),
+            _ => Loc.T("Not Set")
         };
     }
 }

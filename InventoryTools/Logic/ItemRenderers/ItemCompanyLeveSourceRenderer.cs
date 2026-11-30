@@ -21,7 +21,7 @@ public class ItemCompanyLeveSourceRenderer : ItemInfoRenderer<ItemCompanyLeveSou
     public override ItemInfoType Type => ItemInfoType.CompanyLeve;
     public override string SingularName => Loc.T("Company Leve");
     public override string PluralName => Loc.T("Company Leves");
-    public override string HelpText => "Is this item obtained from a company leve?";
+    public override string HelpText => Loc.T("Is this item obtained from a company leve?");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Leve];
     public override Action<ItemSource> DrawTooltip => source =>

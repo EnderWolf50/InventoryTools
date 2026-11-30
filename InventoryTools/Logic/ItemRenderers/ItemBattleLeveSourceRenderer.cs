@@ -34,7 +34,7 @@ public class ItemBattleLeveSourceRenderer : ItemInfoRenderer<ItemBattleLeveSourc
     public override ItemInfoType Type => ItemInfoType.BattleLeve;
     public override string SingularName => Loc.T("Battle Leve");
     public override string PluralName => Loc.T("Battle Leves");
-    public override string HelpText => "Is this item obtained from a battle leve?";
+    public override string HelpText => Loc.T("Is this item obtained from a battle leve?");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Leve];
     public override Action<ItemSource> DrawTooltip => source =>

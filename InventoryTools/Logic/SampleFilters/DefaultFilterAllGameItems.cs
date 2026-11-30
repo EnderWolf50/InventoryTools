@@ -35,7 +35,7 @@ public class DefaultFilterAllGameItems : ISampleFilter
     public string SampleDefaultName => "Full Item Catalog";
 
     public string SampleDescription =>
-        "This will add a list that will be preconfigured to show all of the game's items.";
+        Loc.T("This will add a list that will be preconfigured to show all of the game's items.");
 
     public SampleFilterType SampleFilterType => SampleFilterType.Default;
 }

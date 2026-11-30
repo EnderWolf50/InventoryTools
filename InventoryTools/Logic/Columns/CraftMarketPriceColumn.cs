@@ -64,14 +64,14 @@ public class CraftMarketPriceColumn : GilColumn
                         ImGui.SameLine();
                         ImGui.Image(ImGuiService.GetIconTexture(Icons.QuestionMarkIcon).Handle, new Vector2(16, 16));
                         ImGuiUtil.HoverTooltip(
-                            "The market price of this item is cheaper than buying it from a vendor and you prefer vendors over the current ingredient preference.");
+                            Loc.T("The market price of this item is cheaper than buying it from a vendor and you prefer vendors over the current ingredient preference."));
                     }
                 }
             }
         }
         else
         {
-            ImGui.Text("N/A");
+            ImGui.Text(Loc.T("N/A"));
         }
 
         var craftPrices = searchResult.CraftItem.CraftPrices;
@@ -91,18 +91,18 @@ public class CraftMarketPriceColumn : GilColumn
                             var world = _worldSheet.GetRowOrDefault(price.WorldId);
                             if (world != null)
                             {
-                                ImGui.Text(price.Left + " available at " + price.UnitPrice +
-                                           (price.IsHq ? " (HQ)" : "") + " (" + world.Value.Name.ExtractText() + ")");
+                                ImGui.Text(price.Left + Loc.T(" available at ") + price.UnitPrice +
+                                           (price.IsHq ? Loc.T(" (HQ)") : "") + " (" + world.Value.Name.ExtractText() + ")");
                             }
 
                             totalAvailable += price.Left;
                         }
 
-                        ImGui.Text("Available: " + totalAvailable);
+                        ImGui.Text(Loc.T("Available: ") + totalAvailable);
 
                         if (searchResult.CraftItem.MarketAvailable != searchResult.CraftItem.QuantityNeeded)
                         {
-                            ImGui.Text("Missing: " + (searchResult.CraftItem.QuantityNeeded - searchResult.CraftItem.MarketAvailable));
+                            ImGui.Text(Loc.T("Missing: ") + (searchResult.CraftItem.QuantityNeeded - searchResult.CraftItem.MarketAvailable));
                         }
                     }
                 }

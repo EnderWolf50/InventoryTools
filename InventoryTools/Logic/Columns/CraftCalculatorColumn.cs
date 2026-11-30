@@ -58,10 +58,10 @@ public class CraftCalculatorColumn : IntegerColumn, IDisposable
         ImGui.NewLine();
         ImGui.Separator();
         ImGui.SetNextItemWidth(220);
-        ImGui.LabelText("##" + configuration.Key + "Search", "Inventories to search in:");
+        ImGui.LabelText("##" + configuration.Key + Loc.T("Search"), Loc.T("Inventories to search in:"));
         ImGui.SetNextItemWidth(250);
         ImGui.SameLine();
-        _scopePickerColumnSetting.Draw(columnConfiguration, "Please make sure you include at least one inventory that contains crystals otherwise the craft calculator will not work. If no scopes are picked, the craft calculator will look in your active characters inventories and their retainers.");
+        _scopePickerColumnSetting.Draw(columnConfiguration, Loc.T("Please make sure you include at least one inventory that contains crystals otherwise the craft calculator will not work. If no scopes are picked, the craft calculator will look in your active characters inventories and their retainers."));
         base.DrawEditor(columnConfiguration, configuration);
         return null;
     }
@@ -73,7 +73,7 @@ public class CraftCalculatorColumn : IntegerColumn, IDisposable
 
         if (_craftCalculator == null || !_craftCalculator.IsRunning)
         {
-            if (ImGui.Button("Calculate Crafts"))
+            if (ImGui.Button(Loc.T("Calculate Crafts")))
             {
                 if (_craftCalculator == null)
                 {
@@ -146,7 +146,7 @@ public class CraftCalculatorColumn : IntegerColumn, IDisposable
         }
         else if (_craftCalculator.IsRunning)
         {
-            if (ImGui.Button("Stop Calculating Crafts"))
+            if (ImGui.Button(Loc.T("Stop Calculating Crafts")))
             {
                 _craftCalculator.CancelProcessing();
             }

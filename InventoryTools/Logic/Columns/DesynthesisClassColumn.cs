@@ -18,7 +18,7 @@ public class DesynthesisClassColumn : TextColumn
             return null;
         }
 
-        return searchResult.Item.Base.ClassJobRepair.ValueNullable?.Name.ToString().ToTitleCase() ?? "Unknown";
+        return searchResult.Item.Base.ClassJobRepair.ValueNullable?.Name.ToString().ToTitleCase() ?? Loc.T("Unknown");
     }
     public override string Name { get; set; } = "Desynthesis Class";
     public override string RenderName  => "Desynth Class";

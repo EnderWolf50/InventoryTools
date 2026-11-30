@@ -27,8 +27,8 @@ public class EquipmentSuggestToolModeCategorySetting : EnumFormField<EquipmentSu
 
     public override Enum DefaultValue { get; set; } = EquipmentSuggestToolModeCategory.Crafting;
     public override string Key { get; set; } = "ToolModeCategory";
-    public override string Name { get; set; } = "Category";
-    public override string HelpText { get; set; } = "The category to use when in tool mode";
+    public override string Name { get; set; } = Loc.T("Category");
+    public override string HelpText { get; set; } = Loc.T("The category to use when in tool mode");
     public override string Version { get; } = "12.0.10";
 
     public override Dictionary<Enum, string> Choices { get; } = new()

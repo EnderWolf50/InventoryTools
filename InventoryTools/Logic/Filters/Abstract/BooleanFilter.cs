@@ -51,7 +51,7 @@ namespace InventoryTools.Logic.Filters.Abstract
             return false;
         }
 
-        private readonly string[] Choices = new []{"N/A", "Yes", "No"};
+        private readonly string[] Choices = new []{Loc.T("N/A"), Loc.T("Yes"), Loc.T("No")};
 
         public virtual string[] GetChoices()
         {

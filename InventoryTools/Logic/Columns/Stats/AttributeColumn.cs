@@ -59,7 +59,7 @@ public class AttributeColumn : IntegerColumn
         List<MessageBase>? results = new List<MessageBase>();
         ImGui.NewLine();
         ImGui.Separator();
-        if (_attributeColumnSetting.Draw(columnConfiguration, "The attribute to show in the column"))
+        if (_attributeColumnSetting.Draw(columnConfiguration, Loc.T("The attribute to show in the column")))
         {
             var newValue = _attributeColumnSetting.CurrentValue(columnConfiguration);
             if (newValue != null)

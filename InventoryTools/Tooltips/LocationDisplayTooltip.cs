@@ -105,7 +105,7 @@ public class LocationDisplayTooltip : BaseTooltip
                                             var sortedItem = sortedItems.First();
                                             if (sortedItem.InventoryItem!.Quantity != 0)
                                             {
-                                                needText += " / (" + Math.Min(willRetrieve,sortedItem.InventoryItem!.Quantity) + " should be retrieved)";
+                                                needText += " / (" + Math.Min(willRetrieve,sortedItem.InventoryItem!.Quantity) + Loc.T(" should be retrieved)");
                                             }
                                         }
                                     }

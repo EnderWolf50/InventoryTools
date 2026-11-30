@@ -20,7 +20,7 @@ public class ItemArmoireSourceRenderer : ItemInfoRenderer<ItemArmoireSource>
     public override ItemInfoType Type => ItemInfoType.Armoire;
     public override string SingularName => Loc.T("Stored in Armoire");
     public override bool ShouldGroup => true;
-    public override string HelpText => "Can the item be placed in the armoire?";
+    public override string HelpText => Loc.T("Can the item be placed in the armoire?");
 
     public override Action<ItemSource> DrawTooltip => source =>
     {

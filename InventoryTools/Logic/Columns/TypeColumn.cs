@@ -29,7 +29,7 @@ namespace InventoryTools.Logic.Columns
                 var value = searchResult.CuratedItem.ItemFlags.FormattedName();
                 ImGuiUtil.VerticalAlignButton(configuration.TableHeight);
                 ImGui.SetNextItemWidth(ImGui.GetContentRegionAvail().X);
-                using (var combo = ImRaii.Combo("##"+rowIndex+"Type", value))
+                using (var combo = ImRaii.Combo("##"+rowIndex+Loc.T("Type"), value))
                 {
                     if (combo)
                     {

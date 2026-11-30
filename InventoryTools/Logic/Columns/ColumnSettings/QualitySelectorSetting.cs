@@ -16,7 +16,7 @@ namespace InventoryTools.Logic.Columns.ColumnSettings;
 
 public class QualitySelectorSetting : MultiChoiceColumnSetting<(FFXIVClientStructs.FFXIV.Client.Game.InventoryItem.ItemFlags,string)>
 {
-    public override string EmptyText => "All";
+    public override string EmptyText => Loc.T("All");
 
     public QualitySelectorSetting(ILogger<QualitySelectorSetting> logger, ImGuiService imGuiService) : base(logger, imGuiService)
     {

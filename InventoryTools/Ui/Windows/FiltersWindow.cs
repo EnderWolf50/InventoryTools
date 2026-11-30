@@ -941,7 +941,7 @@ namespace InventoryTools.Ui
                                     {
                                         if (defaultFilter.SampleFilterType == SampleFilterType.Default)
                                         {
-                                            if (ImGui.MenuItem(defaultFilter.Name))
+                                            if (ImGui.MenuItem(Loc.T(defaultFilter.Name)))
                                             {
                                                 _popupService.AddPopup(new NamePopup(GetType(), "addDefault" + defaultFilter.Name, defaultFilter.SampleDefaultName, result =>
                                                 {
@@ -957,7 +957,7 @@ namespace InventoryTools.Ui
                                                 }));
                                             }
 
-                                            ImGuiUtil.HoverTooltip(defaultFilter.SampleDescription);
+                                            ImGuiUtil.HoverTooltip(Loc.T(defaultFilter.SampleDescription));
                                         }
                                     }
                                 }
@@ -1078,7 +1078,7 @@ namespace InventoryTools.Ui
                             {
                                 foreach (var window in _menuWindows)
                                 {
-                                    if (ImGui.MenuItem(window.GenericName))
+                                    if (ImGui.MenuItem(Loc.T(window.GenericName)))
                                     {
                                         this.MediatorService.Publish(new OpenGenericWindowMessage(window.GetType()));
                                     }

@@ -21,8 +21,8 @@ public class ContextMenuFeature : Feature
     {
     }
 
-    public override string Name { get; } = "Context Menus";
+    public override string Name { get; } = Loc.T("Context Menus");
 
     public override string Description { get; } =
-        "Adds new items to the right click/context menu for items in the game. ";
+        Loc.T("Adds new items to the right click/context menu for items in the game. ");
 }

@@ -16,8 +16,8 @@ public class EquipmentSuggestLevelFormField : IntegerFormField<EquipmentSuggestC
 
     public override int DefaultValue { get; set; } = 1;
     public override string Key { get; set; } = "Level";
-    public override string Name { get; set; } = "Level";
-    public override string HelpText { get; set; } = "The start level of items";
+    public override string Name { get; set; } = Loc.T("Level");
+    public override string HelpText { get; set; } = Loc.T("The start level of items");
     public override string Version { get; } = "1.12.0.10";
 
     public int GetCenteredValue(EquipmentSuggestConfig config, int index)

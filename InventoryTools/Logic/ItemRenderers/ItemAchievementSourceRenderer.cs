@@ -21,7 +21,7 @@ public class ItemAchievementSourceRenderer : ItemInfoRenderer<ItemAchievementSou
     public override string SingularName => Loc.T("Achievement");
 
     public override string? PluralName => Loc.T("Achievements");
-    public override string HelpText => "Can the item be earned via an achievement?";
+    public override string HelpText => Loc.T("Can the item be earned via an achievement?");
     public override bool ShouldGroup => true;
 
     public override Action<ItemSource> DrawTooltip => source =>

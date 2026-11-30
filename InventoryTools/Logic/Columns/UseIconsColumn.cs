@@ -43,11 +43,11 @@ namespace InventoryTools.Logic.Columns
             _itemInfoRenderService = itemInfoRenderService;
             _stringColumnFactory = stringColumnFactory;
             _useCategorySelectorSetting = useCategorySelectorSetting;
-            this.requirementSetting = _stringColumnFactory.Invoke("requirement", "Requires", "Search for a source that requires a specific item.",
+            this.requirementSetting = _stringColumnFactory.Invoke("requirement", Loc.T("Requires"), Loc.T("Search for a source that requires a specific item."),
                 null);
-            this.rewardsSetting = _stringColumnFactory.Invoke("rewards", "Rewards", "Search for a source that rewards a specific item. While this might seem redundant, certain sources provide more than one item.",
+            this.rewardsSetting = _stringColumnFactory.Invoke("rewards", Loc.T("Rewards"), Loc.T("Search for a source that rewards a specific item. While this might seem redundant, certain sources provide more than one item."),
                 null);
-            this.mapSetting = _stringColumnFactory.Invoke("maps", "Maps", "Search for a source in a specific map.",
+            this.mapSetting = _stringColumnFactory.Invoke("maps", Loc.T("Maps"), Loc.T("Search for a source in a specific map."),
                 null);
             _mapSheet = mapSheet;
 

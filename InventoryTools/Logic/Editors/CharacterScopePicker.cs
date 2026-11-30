@@ -393,7 +393,7 @@ public class CharacterScopePicker
     {
 
         var changed = false;
-        var fakeRef = searchScopes.Count + " items selected.";
+        var fakeRef = searchScopes.Count + Loc.T(" items selected.");
         using (var disabled = ImRaii.Disabled())
         {
             if (disabled)

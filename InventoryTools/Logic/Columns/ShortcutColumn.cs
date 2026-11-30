@@ -40,7 +40,7 @@ namespace InventoryTools.Logic.Columns
             ImGui.TableNextColumn();
             if (ImGui.TableGetColumnFlags().HasFlag(ImGuiTableColumnFlags.IsEnabled))
             {
-                if (ImGui.SmallButton("GT##GT" + rowIndex))
+                if (ImGui.SmallButton(Loc.T("GT##GT") + rowIndex))
                 {
                     $"https://www.garlandtools.org/db/#item/{searchResult.Item.GarlandToolsId}".OpenBrowser();
                 }
@@ -48,7 +48,7 @@ namespace InventoryTools.Logic.Columns
                 if (searchResult.Item.CanTryOn)
                 {
                     ImGui.SameLine();
-                    if (ImGui.SmallButton("Try On##TO" + rowIndex))
+                    if (ImGui.SmallButton(Loc.T("Try On##TO") + rowIndex))
                     {
                         if (_tryOn.CanUseTryOn)
                         {

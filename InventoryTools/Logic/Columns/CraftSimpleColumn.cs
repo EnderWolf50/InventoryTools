@@ -63,7 +63,7 @@ namespace InventoryTools.Logic.Columns
                     configuration.CraftList.RemoveCraftItem(searchResult.CraftItem.ItemId);
                     configuration.NeedsRefresh = true;
                 }
-                OtterGui.ImGuiUtil.HoverTooltip("Delete item");
+                OtterGui.ImGuiUtil.HoverTooltip(Loc.T("Delete item"));
 
             }
 
@@ -88,14 +88,14 @@ namespace InventoryTools.Logic.Columns
                                 ImGui.SameLine();
                                 ImGui.Image(ImGuiService.GetIconTexture(Icons.QuestionMarkIcon).Handle, new Vector2(16, 16));
                                 OtterGui.ImGuiUtil.HoverTooltip(
-                                    "The market price of this item is cheaper than buying it from a vendor and you prefer vendors over the current ingredient preference.");
+                                    Loc.T("The market price of this item is cheaper than buying it from a vendor and you prefer vendors over the current ingredient preference."));
                             }
                         }
                     }
                 }
                 else
                 {
-                    ImGui.Text("N/A");
+                    ImGui.Text(Loc.T("N/A"));
                 }
 
                 var craftPrices = searchResult.CraftItem.CraftPrices;
@@ -115,18 +115,18 @@ namespace InventoryTools.Logic.Columns
                                     var world = _worldSheet.GetRowOrDefault(price.WorldId);
                                     if (world != null)
                                     {
-                                        ImGui.Text(price.Left + " available at " + price.UnitPrice +
-                                                   (price.IsHq ? " (HQ)" : "") + " (" + world.Value.Name.ExtractText() + ")");
+                                        ImGui.Text(price.Left + Loc.T(" available at ") + price.UnitPrice +
+                                                   (price.IsHq ? Loc.T(" (HQ)") : "") + " (" + world.Value.Name.ExtractText() + ")");
                                     }
 
                                     totalAvailable += price.Left;
                                 }
 
-                                ImGui.Text("Available: " + totalAvailable);
+                                ImGui.Text(Loc.T("Available: ") + totalAvailable);
 
                                 if (searchResult.CraftItem.MarketAvailable != searchResult.CraftItem.QuantityNeeded)
                                 {
-                                    ImGui.Text("Missing: " + (searchResult.CraftItem.QuantityNeeded - searchResult.CraftItem.MarketAvailable));
+                                    ImGui.Text(Loc.T("Missing: ") + (searchResult.CraftItem.QuantityNeeded - searchResult.CraftItem.MarketAvailable));
                                 }
                             }
                         }
@@ -144,7 +144,7 @@ namespace InventoryTools.Logic.Columns
                 if (ImGui.IsItemHovered(ImGuiHoveredFlags.None))
                 {
                     using var tt = ImRaii.Tooltip();
-                    ImGui.Text("Missing Ingredients: ");
+                    ImGui.Text(Loc.T("Missing Ingredients: "));
                     foreach (var missingIngredient in searchResult.CraftItem.MissingIngredients)
                     {
                         var itemId = missingIngredient.Key.Item1;

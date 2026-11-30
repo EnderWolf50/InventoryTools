@@ -153,7 +153,7 @@ public class BNpcsWindow : GenericTabbedTable<BNpcNameRow>, IMenuWindow
                 Draw = (ex, contentTypeId) =>
                 {
                     var positions = GetPositions(ex.RowId).Where(c => c.TerritoryType.IsValid && c.TerritoryType.Value.PlaceName.IsValid && (c.TerritoryTypeId == contentTypeId || contentTypeId == 0));
-                    ImGuiService.WrapTableColumnElements("Scroll" + ex.RowId,positions, RowSize * ImGui.GetIO().FontGlobalScale - ImGui.GetStyle().FramePadding.X, position =>
+                    ImGuiService.WrapTableColumnElements(Loc.T("Scroll") + ex.RowId,positions, RowSize * ImGui.GetIO().FontGlobalScale - ImGui.GetStyle().FramePadding.X, position =>
                     {
                         var territory = _territoryTypeSheet
                             .GetRowOrDefault(position.TerritoryTypeId);
@@ -174,7 +174,7 @@ public class BNpcsWindow : GenericTabbedTable<BNpcNameRow>, IMenuWindow
                             if (ImGui.IsItemHovered())
                             {
                                 using var tt = ImRaii.Tooltip();
-                                ImGui.TextUnformatted((territory.Base.PlaceName.ValueNullable?.Name.ExtractText() ?? "Unknown") + " - " +
+                                ImGui.TextUnformatted((territory.Base.PlaceName.ValueNullable?.Name.ExtractText() ?? Loc.T("Unknown")) + " - " +
                                                       position.Position.X +
                                                       " : " + position.Position.Y);
                             }
@@ -244,7 +244,7 @@ public class BNpcsWindow : GenericTabbedTable<BNpcNameRow>, IMenuWindow
                 }
             },
         };
-        _tabs = _territoryTypeSheet.Where(c => availableTerritories.Contains(c.RowId)).OrderBy(c => c.Base.PlaceName.ValueNullable?.Name.ExtractText() ?? "Unknown").ToDictionary(c => c.RowId, c =>c.Base.PlaceName.ValueNullable?.Name.ExtractText() ?? "Unknown");
+        _tabs = _territoryTypeSheet.Where(c => availableTerritories.Contains(c.RowId)).OrderBy(c => c.Base.PlaceName.ValueNullable?.Name.ExtractText() ?? Loc.T("Unknown")).ToDictionary(c => c.RowId, c =>c.Base.PlaceName.ValueNullable?.Name.ExtractText() ?? Loc.T("Unknown"));
         _items = new Dictionary<uint, List<BNpcNameRow>>();
         _filteredItems = new Dictionary<uint, List<BNpcNameRow>>();
     }

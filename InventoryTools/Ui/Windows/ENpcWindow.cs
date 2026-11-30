@@ -76,7 +76,7 @@ namespace InventoryTools.Ui
 
             if (ENpcResidentRow == null)
             {
-                ImGui.TextUnformatted("eNpc with the ID " + _eNpcId + " could not be found.");
+                ImGui.TextUnformatted(Loc.F("eNpc with the ID {0} could not be found.", _eNpcId));
             }
             else
             {
@@ -85,18 +85,18 @@ namespace InventoryTools.Ui
                 {
                     $"https://www.garlandtools.org/db/#eNpc/{_eNpcId}".OpenBrowser();
                 }
-                ImGuiUtil.HoverTooltip("Open in Garland Tools");
+                ImGuiUtil.HoverTooltip(Loc.T("Open in Garland Tools"));
                 ImGui.SameLine();
                 if (ImGui.ImageButton(ImGuiService.GetImageTexture("teamcraft").Handle,
                         new Vector2(32, 32) * ImGui.GetIO().FontGlobalScale))
                 {
                     $"https://ffxivteamcraft.com/db/en/eNpc/{_eNpcId}".OpenBrowser();
                 }
-                ImGuiUtil.HoverTooltip("Open in Teamcraft");
+                ImGuiUtil.HoverTooltip(Loc.T("Open in Teamcraft"));
 
                 ImGui.Separator();
 
-                if (Shops != null && ImGui.CollapsingHeader("Shops (" + Shops.Count + ")", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
+                if (Shops != null && ImGui.CollapsingHeader(Loc.T("Shops (") + Shops.Count + ")", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
                 {
                     ImGuiStylePtr style = ImGui.GetStyle();
                     float windowVisibleX2 = ImGui.GetWindowPos().X + ImGui.GetWindowContentRegionMax().X;
@@ -165,14 +165,14 @@ namespace InventoryTools.Ui
                 var hasInformation = false;
                 if (!hasInformation)
                 {
-                    ImGui.TextUnformatted("No information available.");
+                    ImGui.TextUnformatted(Loc.T("No information available."));
                 }
 
                 #if DEBUG
-                if (ImGui.CollapsingHeader("Debug"))
+                if (ImGui.CollapsingHeader(Loc.T("Debug")))
                 {
-                    ImGui.TextUnformatted("eNpc ID: " + _eNpcId);
-                    if (ImGui.Button("Copy"))
+                    ImGui.TextUnformatted(Loc.T("eNpc ID: ") + _eNpcId);
+                    if (ImGui.Button(Loc.T("Copy")))
                     {
                         _clipboardService.CopyToClipboard(_eNpcId.ToString());
                     }

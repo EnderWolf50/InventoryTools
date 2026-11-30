@@ -34,8 +34,8 @@ public class StainColumn : TextColumn
             case StainColumnSettingEnum.SecondStain:
                 return item.Stain2Entry?.Name.ExtractText() ?? "";
             case StainColumnSettingEnum.Both:
-                var firstStain = item.StainEntry?.Name.ExtractText() ?? "No Dye";
-                var secondStain = item.Stain2Entry?.Name.ExtractText() ?? "No Dye";
+                var firstStain = item.StainEntry?.Name.ExtractText() ?? Loc.T("No Dye");
+                var secondStain = item.Stain2Entry?.Name.ExtractText() ?? Loc.T("No Dye");
                 return firstStain + " / " + secondStain;
         }
 

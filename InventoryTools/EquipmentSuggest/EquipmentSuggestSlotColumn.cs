@@ -26,11 +26,11 @@ public class EquipmentSuggestSlotColumn : AllaganLib.Interface.Grid.StringColumn
 
     public override string Name
     {
-        get { return _modeSetting.CurrentValue(_configuration) == EquipmentSuggestMode.Class ? "Slot" : "Class/Job"; }
+        get { return _modeSetting.CurrentValue(_configuration) == EquipmentSuggestMode.Class ? Loc.T("Slot") : Loc.T("Class/Job"); }
         set { }
     }
 
-    public override string HelpText { get; set; } = "The slot to fill";
+    public override string HelpText { get; set; } = Loc.T("The slot to fill");
     public override string Version { get; } = "1.12.0.10";
     public override string? CurrentValue(EquipmentSuggestItem item)
     {
@@ -39,31 +39,31 @@ public class EquipmentSuggestSlotColumn : AllaganLib.Interface.Grid.StringColumn
             switch (item.EquipmentSlot)
             {
                 case EquipSlot.MainHand:
-                    return "Main Hand";
+                    return Loc.T("Main Hand");
                 case EquipSlot.OffHand:
-                    return "Off Hand";
+                    return Loc.T("Off Hand");
                 case EquipSlot.Head:
-                    return "Head";
+                    return Loc.T("Head");
                 case EquipSlot.Body:
-                    return "Body";
+                    return Loc.T("Body");
                 case EquipSlot.Gloves:
-                    return "Gloves";
+                    return Loc.T("Gloves");
                 case EquipSlot.Legs:
-                    return "Legs";
+                    return Loc.T("Legs");
                 case EquipSlot.Feet:
-                    return "Feet";
+                    return Loc.T("Feet");
                 case EquipSlot.Ears:
-                    return "Ears";
+                    return Loc.T("Ears");
                 case EquipSlot.Neck:
-                    return "Neck";
+                    return Loc.T("Neck");
                 case EquipSlot.Wrists:
-                    return "Wrists";
+                    return Loc.T("Wrists");
                 case EquipSlot.FingerR:
-                    return "Right Finger";
+                    return Loc.T("Right Finger");
                 case EquipSlot.FingerL:
-                    return "Left Finger";
+                    return Loc.T("Left Finger");
                 case EquipSlot.SoulCrystal:
-                    return "Soul Crystal";
+                    return Loc.T("Soul Crystal");
             }
 
             return item.EquipmentSlot?.Humanize();
@@ -74,7 +74,7 @@ public class EquipmentSuggestSlotColumn : AllaganLib.Interface.Grid.StringColumn
             return item.ClassJobRow.Base.Name.ToImGuiString().Humanize();
         }
 
-        return "Unknown";
+        return Loc.T("Unknown");
     }
 
     public override string? RenderName { get; set; } = null;

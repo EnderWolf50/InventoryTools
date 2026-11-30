@@ -28,7 +28,7 @@ public class ItemDungeonBossDropSourceRenderer : ItemInfoRenderer<ItemDungeonBos
     public override ItemInfoType Type => ItemInfoType.DungeonBossDrop;
     public override string SingularName => Loc.T("Dungeon Boss Drop");
     public override string PluralName => Loc.T("Dungeon Boss Drops");
-    public override string HelpText => "Can the item be drop from a dungeon boss?";
+    public override string HelpText => Loc.T("Can the item be drop from a dungeon boss?");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Duty];
 
@@ -38,7 +38,7 @@ public class ItemDungeonBossDropSourceRenderer : ItemInfoRenderer<ItemDungeonBos
         ImGui.Text(Loc.T("Dungeon: ") + asSource.ContentFinderCondition.FormattedName);
         using (ImRaii.PushIndent())
         {
-            ImGui.Text(asSource.BNpcName.Base.Singular.ExtractText().ToTitleCase() + " (Boss " + (asSource.DungeonBoss.FightNo + 1) + ")");
+            ImGui.Text(asSource.BNpcName.Base.Singular.ExtractText().ToTitleCase() + Loc.T(" (Boss ") + (asSource.DungeonBoss.FightNo + 1) + ")");
         }
     };
 
@@ -60,7 +60,7 @@ public class ItemDungeonBossDropSourceRenderer : ItemInfoRenderer<ItemDungeonBos
             {
                 foreach (var itemSource in dungeon.DistinctBy(c => c.DungeonBoss.BNpcName.RowId))
                 {
-                    ImGui.Text(itemSource.BNpcName.Base.Singular.ExtractText().ToTitleCase() + " (Boss " + (itemSource.DungeonBoss.FightNo + 1) + ")");
+                    ImGui.Text(itemSource.BNpcName.Base.Singular.ExtractText().ToTitleCase() + Loc.T(" (Boss ") + (itemSource.DungeonBoss.FightNo + 1) + ")");
                 }
             }
         }

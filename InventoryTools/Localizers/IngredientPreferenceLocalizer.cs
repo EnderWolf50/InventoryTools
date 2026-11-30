@@ -64,7 +64,7 @@ public class IngredientPreferenceLocalizer
                     var itemName =
                         _itemSheet.GetRow(ingredientPreference.LinkedItemId.Value)?.NameString ??
                         Loc.T("Unknown Item");
-                    return "Reduction (" + itemName + " - " + ingredientPreference.LinkedItemQuantity.Value + ")";
+                    return Loc.T("Reduction (") + itemName + " - " + ingredientPreference.LinkedItemQuantity.Value + ")";
                 }
 
                 return Loc.T("No item selected");
@@ -74,7 +74,7 @@ public class IngredientPreferenceLocalizer
                     var itemName =
                         _itemSheet.GetRow(ingredientPreference.LinkedItemId.Value)?.NameString ??
                         Loc.T("Unknown Item");
-                    return "Desynthesis (" + itemName + " - " + ingredientPreference.LinkedItemQuantity.Value + ")";
+                    return Loc.T("Desynthesis (") + itemName + " - " + ingredientPreference.LinkedItemQuantity.Value + ")";
                 }
 
                 return Loc.T("No item selected");

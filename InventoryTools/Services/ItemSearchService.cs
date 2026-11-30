@@ -54,7 +54,7 @@ public class ItemSearchService(MediatorService mediatorService, IClientState cli
 
 
 
-        stringBuilder.Append("Searching for ");
+        stringBuilder.Append(Loc.T("Searching for "));
 
         stringBuilder.AddUiForeground(0x0225)
             .AddUiGlow(0x0226)
@@ -93,7 +93,7 @@ public class ItemSearchService(MediatorService mediatorService, IClientState cli
 
                 normalTotal = (uint)(normalTotal + normalQuantity);
                 hqTotal = (uint)(hqTotal + hqQuantity);
-                searchResults.Add($"    {(normalQuantity != 0 ? normalQuantity.ToString() :  "")}{(hqQuantity != 0 ? (normalQuantity != 0 ? "," : "") + hqQuantity + "\uE03c" : "")} found in {itemByCategory.Key.FormattedName()}");
+                searchResults.Add(Loc.F("    {0}{1} found in {2}", normalQuantity != 0 ? normalQuantity.ToString() :  "", hqQuantity != 0 ? (normalQuantity != 0 ? "," : "") + hqQuantity + "\uE03c" : "", itemByCategory.Key.FormattedName()));
             }
         }
 

@@ -23,7 +23,7 @@ public class SeparatorPageItem : IConfigPage
 
     }
 
-    public string Name => "Separator";
+    public string Name => Loc.T("Separator");
 
     public List<MessageBase>? Draw()
     {

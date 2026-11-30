@@ -51,13 +51,13 @@ public class ButtonColumnSetting : MultiChoiceColumnSetting<ButtonType?>
         switch (choice)
         {
             case ButtonType.CraftLog:
-                return "Craft Log";
+                return Loc.T("Craft Log");
             case ButtonType.Buy:
-                return "Buy";
+                return Loc.T("Buy");
             case ButtonType.Gather:
-                return "Gather Log";
+                return Loc.T("Gather Log");
             case ButtonType.Action:
-                return "Action Button";
+                return Loc.T("Action Button");
         }
 
         return choice.ToString() ?? "";

@@ -1680,7 +1680,7 @@ namespace InventoryTools.Ui
                             {
                                 foreach (var window in _menuWindows)
                                 {
-                                    if (ImGui.MenuItem(window.GenericName))
+                                    if (ImGui.MenuItem(Loc.T(window.GenericName)))
                                     {
                                         this.MediatorService.Publish(new OpenGenericWindowMessage(window.GetType()));
                                     }
@@ -2907,7 +2907,7 @@ namespace InventoryTools.Ui
                             var filterConfigurations = Filters.Where(c => c != SelectedConfiguration).ToList();
                             foreach (var filter in filterConfigurations)
                             {
-                                if (ImGui.Selectable("Copy configuration from '" + filter.Name + "'"))
+                                if (ImGui.Selectable(Loc.T("Copy configuration from '") + filter.Name + "'"))
                                 {
                                     _listService.ResetFilter(_filterService.AvailableFilters, filterConfiguration, filter);
                                 }

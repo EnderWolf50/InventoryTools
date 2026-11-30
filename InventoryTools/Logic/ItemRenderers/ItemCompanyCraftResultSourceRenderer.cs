@@ -31,7 +31,7 @@ public class ItemCompanyCraftResultSourceRenderer : ItemInfoRenderer<ItemCompany
     public override string SingularName => Loc.T("Company Craft");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Crafting];
-    public override string HelpText => "Is the item crafted at the company workshop as a company craft recipe?";
+    public override string HelpText => Loc.T("Is the item crafted at the company workshop as a company craft recipe?");
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = AsSource(source);

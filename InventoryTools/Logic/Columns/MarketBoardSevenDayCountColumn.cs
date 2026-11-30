@@ -28,7 +28,7 @@ namespace InventoryTools.Logic.Columns
         }
         public override ColumnCategory ColumnCategory => ColumnCategory.Market;
         protected readonly string LoadingString = "loading...";
-        protected readonly string UntradableString = "untradable";
+        protected readonly string UntradableString = Loc.T("untradable");
         protected readonly int Loading = -1;
         protected readonly int Untradable = -2;
         public override bool IsConfigurable => true;
@@ -104,12 +104,11 @@ namespace InventoryTools.Logic.Columns
             set { }
         }
 
-        public override string RenderName => "MB " + _configuration.MarketSaleHistoryLimit + " Day Sales";
+        public override string RenderName => Loc.F("MB {0} Day Sales", _configuration.MarketSaleHistoryLimit);
         public override string HelpText
         {
             get =>
-                "Shows the number of sales over a " + +_configuration.MarketSaleHistoryLimit +
-                " day period for the item. If no world is selected, your home world is used. This data is sourced from universalis.";
+                Loc.F("Shows the number of sales over a {0} day period for the item. If no world is selected, your home world is used. This data is sourced from universalis.", +_configuration.MarketSaleHistoryLimit);
             set { }
         }
 

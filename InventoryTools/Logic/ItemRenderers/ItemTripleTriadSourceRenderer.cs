@@ -23,7 +23,7 @@ public class ItemTripleTriadSourceRenderer : ItemInfoRenderer<ItemTripleTriadSou
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.TripleTriad;
     public override string SingularName => Loc.T("Triple Triad Card");
-    public override string HelpText => "Is this item acquired from playing triple triad?";
+    public override string HelpText => Loc.T("Is this item acquired from playing triple triad?");
     public override bool ShouldGroup => true;
 
     public override Action<ItemSource> DrawTooltip => (source) =>

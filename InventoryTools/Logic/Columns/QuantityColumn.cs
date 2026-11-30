@@ -93,11 +93,11 @@ namespace InventoryTools.Logic.Columns
                 ImGui.NewLine();
                 ImGui.Separator();
                 ImGui.SetNextItemWidth(220);
-                ImGui.LabelText("##" + configuration.Key + "Search", "Characters to search in:");
+                ImGui.LabelText("##" + configuration.Key + Loc.T("Search"), Loc.T("Characters to search in:"));
                 ImGui.SetNextItemWidth(250);
                 ImGui.SameLine();
                 _scopePickerColumnSetting.Draw(columnConfiguration,
-                    "This lets you set which characters you want to generate a total based off.");
+                    Loc.T("This lets you set which characters you want to generate a total based off."));
                 base.DrawEditor(columnConfiguration, configuration);
             }
             return null;

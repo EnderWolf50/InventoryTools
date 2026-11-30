@@ -221,7 +221,7 @@ public class ItemInfoRenderService : IDisposable
             return renderer.HelpText;
         }
 
-        return "Can this item be sourced via " + type.ToString();
+        return Loc.T("Can this item be sourced via ") + type.ToString();
     }
 
     public (string Singular, string? Plural) GetSourceTypeName(Type type)
@@ -251,7 +251,7 @@ public class ItemInfoRenderService : IDisposable
             return renderer.HelpText;
         }
 
-        return "Can this item be used for " + type.ToString();
+        return Loc.T("Can this item be used for ") + type.ToString();
     }
 
 
@@ -543,7 +543,7 @@ public class ItemInfoRenderService : IDisposable
                 if (popup.Success)
                 {
                     var typeName = (rendererType == RendererType.Source ? this.GetSourceTypeName(firstItem.GetType()) : this.GetUseTypeName(firstItem.GetType()));
-                    ImGui.Text("Pick a " + (typeName.Plural ?? typeName.Singular));
+                    ImGui.Text(Loc.T("Pick a ") + (typeName.Plural ?? typeName.Singular));
                     ImGui.Separator();
                     for (var index = 0; index < itemSources.Count; index++)
                     {
@@ -834,9 +834,9 @@ public class ItemInfoRenderService : IDisposable
             using var tt = ImRaii.Tooltip();
             if (tt.Success)
             {
-                ImGui.Text("No tooltip configured for " + (rendererType == RendererType.Source
+                ImGui.Text(Loc.T("No tooltip configured for ") + (rendererType == RendererType.Source
                     ? this.GetSourceTypeName(firstItem.GetType())
-                    : this.GetUseTypeName(firstItem.GetType())).Singular + ", please report this!");
+                    : this.GetUseTypeName(firstItem.GetType())).Singular + Loc.T(", please report this!"));
             }
         }
     }

@@ -41,7 +41,7 @@ public class GenericHasUseCategoryFilter : BooleanFilter, IGenericFilter
         }
     }
     public override string HelpText {
-        get => "Can the item be used for " +  _infoRenderService.GetCategoryName(_renderCategory).ToLower() + "?\n\nIt includes these uses: " + string.Join(",", _infoRenderService.GetUsesByCategory(_renderCategory).Select(c => c.SingularName));
+        get => Loc.T("Can the item be used for ") +  _infoRenderService.GetCategoryName(_renderCategory).ToLower() + Loc.T("?\n\nIt includes these uses: ") + string.Join(",", _infoRenderService.GetUsesByCategory(_renderCategory).Select(c => c.SingularName));
         set
         {
 

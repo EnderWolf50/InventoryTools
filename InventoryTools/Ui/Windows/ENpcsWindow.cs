@@ -94,7 +94,7 @@ public class ENpcsWindow : GenericTabbedTable<ENpcResidentRow>, IMenuWindow
                 Draw = (ex, contentTypeId) =>
                 {
                     var positions = ex.ENpcBase.Locations;
-                    ImGuiService.WrapTableColumnElements("Scroll" + ex.RowId,positions, RowSize * ImGui.GetIO().FontGlobalScale - ImGui.GetStyle().FramePadding.X, position =>
+                    ImGuiService.WrapTableColumnElements(Loc.T("Scroll") + ex.RowId,positions, RowSize * ImGui.GetIO().FontGlobalScale - ImGui.GetStyle().FramePadding.X, position =>
                     {
                         if (ImGui.ImageButton(ImGuiService.GetIconTexture(60561).Handle,
                                 new Vector2(RowSize * ImGui.GetIO().FontGlobalScale,
@@ -107,7 +107,7 @@ public class ENpcsWindow : GenericTabbedTable<ENpcResidentRow>, IMenuWindow
                         if (ImGui.IsItemHovered())
                         {
                             using var tt = ImRaii.Tooltip();
-                            ImGui.TextUnformatted((position.PlaceName.ValueNullable?.Name.ExtractText() ?? "Unknown") + " - " +
+                            ImGui.TextUnformatted((position.PlaceName.ValueNullable?.Name.ExtractText() ?? Loc.T("Unknown")) + " - " +
                                                   position.MapX +
                                                   " : " + position.MapY);
                         }
@@ -133,11 +133,11 @@ public class ENpcsWindow : GenericTabbedTable<ENpcResidentRow>, IMenuWindow
                 {
                     if (ex.ENpcBase.IsVendor)
                     {
-                        ImGui.Text("Yes");
+                        ImGui.Text(Loc.T("Yes"));
                     }
                     else
                     {
-                        ImGui.Text("No");
+                        ImGui.Text(Loc.T("No"));
                     }
                 }
             },

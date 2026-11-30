@@ -20,7 +20,7 @@ public class ItemAnimaWeaponSourceRenderer : ItemInfoRenderer<ItemAnimaWeaponSou
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.AnimaWeapon;
     public override string SingularName => Loc.T("Anima Weapon");
-    public override string HelpText => "Is this a Anima Weapon?";
+    public override string HelpText => Loc.T("Is this a Anima Weapon?");
     public override bool ShouldGroup => false;
 
     public override Action<ItemSource> DrawTooltip => source =>

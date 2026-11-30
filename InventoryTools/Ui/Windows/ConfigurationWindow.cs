@@ -506,7 +506,7 @@ namespace InventoryTools.Ui
                             {
                                 foreach (var window in _menuWindows)
                                 {
-                                    if (ImGui.MenuItem(window.GenericName))
+                                    if (ImGui.MenuItem(Loc.T(window.GenericName)))
                                     {
                                         MediatorService.Publish(new OpenGenericWindowMessage(window.GetType()));
                                     }

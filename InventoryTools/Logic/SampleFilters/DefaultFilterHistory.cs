@@ -43,7 +43,7 @@ public class DefaultFilterHistory : ISampleFilter
     public string SampleDefaultName => "History";
 
     public string SampleDescription =>
-        "This will add a list that shows you the movement of items in your inventories. History tracking must be enabled for this to function.";
+        Loc.T("This will add a list that shows you the movement of items in your inventories. History tracking must be enabled for this to function.");
 
     public SampleFilterType SampleFilterType => SampleFilterType.Default;
 }

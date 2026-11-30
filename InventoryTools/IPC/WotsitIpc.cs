@@ -132,8 +132,8 @@ namespace InventoryTools.IPC
                 {
                     try
                     {
-                        var guid = _wotsitRegister.InvokeFunc(IpcDisplayName, $"Toggle Filter - {filter.Name}",
-                            $"Toggle the filter on/off {filter.Name} as a background filter. ", WotsitIconId);
+                        var guid = _wotsitRegister.InvokeFunc(IpcDisplayName, Loc.F("Toggle Filter - {0}", filter.Name),
+                            Loc.F("Toggle the filter on/off {0} as a background filter. ", filter.Name), WotsitIconId);
                         _wotsitToggleFilterGuids.Add(guid, filter.Key);
                         _wotsitFilterNames.Add(filter.Key, filter.Name);
                     }

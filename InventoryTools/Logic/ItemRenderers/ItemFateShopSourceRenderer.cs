@@ -23,7 +23,7 @@ public class ItemFateShopUseRenderer : ItemFateShopSourceRenderer
     {
     }
 
-    public override string HelpText => "Can the item be spent at a bicolor gemstone shop?";
+    public override string HelpText => Loc.T("Can the item be spent at a bicolor gemstone shop?");
 
     public override RendererType RendererType => RendererType.Use;
 
@@ -51,7 +51,7 @@ public class ItemFateShopSourceRenderer : ItemInfoRenderer<ItemFateShopSource>
     public override ItemInfoType Type => ItemInfoType.FateShop;
     public override string SingularName => Loc.T("Bicolor Gemstone Shop");
     public override string PluralName => Loc.T("Bicolor Gemstone Shops");
-    public override string HelpText => "Can the item be purchased from a bicolour gem shop?";
+    public override string HelpText => Loc.T("Can the item be purchased from a bicolour gem shop?");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Shop];
 

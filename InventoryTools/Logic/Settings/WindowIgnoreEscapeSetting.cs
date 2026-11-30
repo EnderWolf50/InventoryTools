@@ -20,8 +20,8 @@ public class WindowIgnoreEscapeSetting<T> : BooleanSetting where T : Window
     {
         _mediatorService = mediatorService;
         _key = window.Key + "Escape";
-        _window = window.GenericName + Loc.T(" Window");
-        _helpText = "Should the escape key be ignored for the " + window.GenericName + " window?";
+        _window = Loc.T(window.GenericName) + Loc.T(" Window");
+        _helpText = Loc.F("Should the escape key be ignored for the {0} window?", Loc.T(window.GenericName));
     }
     public override bool DefaultValue { get; set; } = false;
     public override bool CurrentValue(InventoryToolsConfiguration configuration)

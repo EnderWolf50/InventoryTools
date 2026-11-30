@@ -20,8 +20,8 @@ public class EquipmentSuggestClassJobFormField : ChoiceFormField<uint, Equipment
 
     public override uint DefaultValue { get; set; } = 0;
     public override string Key { get; set; } = "ClassJob";
-    public override string Name { get; set; } = "Job";
-    public override string HelpText { get; set; } = "The job to recommend items for";
+    public override string Name { get; set; } = Loc.T("Job");
+    public override string HelpText { get; set; } = Loc.T("The job to recommend items for");
     public override string Version { get; } = "1.12.0.10";
     public override Dictionary<uint, string> Choices => _choices;
     public override bool Equal(uint item1, uint item2)

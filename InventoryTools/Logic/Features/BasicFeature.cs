@@ -17,6 +17,6 @@ public class BasicFeature : Feature
     {
     }
     
-    public override string Name { get; } = "Basic";
-    public override string Description { get; } = "Configure the basic settings of Allagan Tools";
+    public override string Name { get; } = Loc.T("Basic");
+    public override string Description { get; } = Loc.T("Configure the basic settings of Allagan Tools");
 }

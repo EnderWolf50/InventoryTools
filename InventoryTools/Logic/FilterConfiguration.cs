@@ -342,7 +342,7 @@ namespace InventoryTools.Logic
         {
             get
             {
-                var actualName = Name == "" ? "Untitled" : Name;
+                var actualName = Name == "" ? Loc.T("Untitled") : Name;
                 if (IsEphemeralCraftList)
                 {
                     actualName += " (*)";
@@ -1070,27 +1070,27 @@ namespace InventoryTools.Logic
             {
                 if (FilterType.HasFlag(FilterType.SearchFilter))
                 {
-                    return "Search Filter";
+                    return Loc.T("Search Filter");
                 }
                 else if (FilterType.HasFlag(FilterType.SortingFilter))
                 {
-                    return "Sort Filter";
+                    return Loc.T("Sort Filter");
                 }
                 else if (FilterType.HasFlag(FilterType.GameItemFilter))
                 {
-                    return "Game Item Filter";
+                    return Loc.T("Game Item Filter");
                 }
                 else if (FilterType.HasFlag(FilterType.CraftFilter))
                 {
-                    return "Craft List";
+                    return Loc.T("Craft List");
                 }
                 else if (FilterType.HasFlag(FilterType.HistoryFilter))
                 {
-                    return "History List";
+                    return Loc.T("History List");
                 }
                 else if (FilterType.HasFlag(FilterType.CuratedList))
                 {
-                    return "Curated List";
+                    return Loc.T("Curated List");
                 }
                 return "";
             }

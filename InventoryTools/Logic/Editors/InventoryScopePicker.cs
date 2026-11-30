@@ -97,7 +97,7 @@ public class InventoryScopePicker
     {
 
         var changed = false;
-        var fakeRef = searchScopes.Count + " scopes defined.";
+        var fakeRef = searchScopes.Count + Loc.T(" scopes defined.");
         using (var disabled = ImRaii.Disabled())
         {
             if (disabled)

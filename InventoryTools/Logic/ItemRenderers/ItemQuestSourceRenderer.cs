@@ -24,7 +24,7 @@ public class ItemQuestUseRenderer : ItemQuestSourceRenderer
     {
     }
 
-    public override string HelpText { get; } = "Is this item required for a quest?";
+    public override string HelpText { get; } = Loc.T("Is this item required for a quest?");
 
     public override RendererType RendererType { get; } = RendererType.Use;
 }
@@ -37,7 +37,7 @@ public class ItemQuestSourceRenderer : ItemInfoRenderer<ItemQuestSource>
     public override RendererType RendererType { get; } = RendererType.Source;
     public override ItemInfoType Type { get; } = ItemInfoType.Quest;
     public override string SingularName { get; } = Loc.T("Quest");
-    public override string HelpText { get; } = "Does this item come from a quest?";
+    public override string HelpText { get; } = Loc.T("Does this item come from a quest?");
     public override bool ShouldGroup { get; } = true;
 
     public ItemQuestSourceRenderer(ITextureProvider textureProvider, ItemSheet itemSheet, MapSheet mapSheet,
@@ -63,7 +63,7 @@ public class ItemQuestSourceRenderer : ItemInfoRenderer<ItemQuestSource>
         if (quest.Festival.RowId != 0 && _festivalNames.ContainsKey(quest.Festival.RowId))
         {
             ImGui.PushTextWrapPos();
-            ImGui.Text("Only available from " + _festivalNames[quest.Festival.RowId]);
+            ImGui.Text(Loc.T("Only available from ") + _festivalNames[quest.Festival.RowId]);
             ImGui.PopTextWrapPos();
         }
 

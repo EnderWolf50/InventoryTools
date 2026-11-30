@@ -51,7 +51,7 @@ public class CharacterOwnerColumn : TextColumn
 
         if (character == null)
         {
-            characterOwners[item.RetainerId] = "Unknown";
+            characterOwners[item.RetainerId] = Loc.T("Unknown");
             return null;
         }
 

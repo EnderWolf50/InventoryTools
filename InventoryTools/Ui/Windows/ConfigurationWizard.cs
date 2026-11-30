@@ -90,7 +90,7 @@ public class ConfigurationWizard : GenericWindow
                             using (ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.HealerGreen,
                                        index + 1 == _currentFeature))
                             {
-                                ImGui.Text((index + 1) + ". " + feature.Name);
+                                ImGui.Text((index + 1) + ". " + Loc.T(feature.Name));
                             }
                         }
                     }
@@ -150,7 +150,7 @@ public class ConfigurationWizard : GenericWindow
                                 var feature = _availableFeatures[index];
                                 if (_currentFeature - 1 == index)
                                 {
-                                    ImGui.Text(feature.Name);
+                                    ImGui.Text(Loc.T(feature.Name));
                                     ImGui.Separator();
                                     ImGui.PushTextWrapPos();
                                     ImGui.Text(feature.Description);

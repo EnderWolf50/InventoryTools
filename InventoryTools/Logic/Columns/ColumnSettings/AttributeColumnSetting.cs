@@ -48,6 +48,6 @@ public class AttributeColumnSetting : ChoiceColumnSetting<uint?>
     {
         baseParamNames ??= _paramSheet.ToDictionary(c => c.RowId, c => c.Name.ExtractText());
         baseParamNames.TryGetValue(choice.Value, out string? value);
-        return value ?? "Unknown";
+        return value ?? Loc.T("Unknown");
     }
 }

@@ -11,7 +11,7 @@ namespace InventoryTools.Logic.Settings.Abstract
         {
         }
 
-        private readonly string[] Choices = new []{"N/A", "Yes", "No"};
+        private readonly string[] Choices = new []{Loc.T("N/A"), Loc.T("Yes"), Loc.T("No")};
 
         public override void Draw(InventoryToolsConfiguration configuration, string? customName, bool? disableReset,
             bool? disableColouring)

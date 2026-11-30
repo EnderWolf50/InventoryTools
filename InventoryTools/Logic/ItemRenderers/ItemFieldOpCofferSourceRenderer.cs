@@ -28,17 +28,17 @@ public abstract class ItemFieldOpCofferSourceRenderer<T> : ItemInfoRenderer<T> w
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = AsSource(source);
-        ImGui.Text("Drops from " + asSource.CofferType + " coffer");
+        ImGui.Text(Loc.T("Drops from ") + asSource.CofferType + Loc.T(" coffer"));
         if (asSource.Min != null && asSource.Max != null)
         {
             ImGui.SameLine();
             if (asSource.Min == asSource.Max)
             {
-                ImGui.Text("(Drops 1)");
+                ImGui.Text(Loc.T("(Drops 1)"));
             }
             else
             {
-                ImGui.Text("(Drops " + asSource.Min.Value + " - " + asSource.Max.Value + ")");
+                ImGui.Text(Loc.T("(Drops ") + asSource.Min.Value + " - " + asSource.Max.Value + ")");
             }
         }
 
@@ -56,7 +56,7 @@ public abstract class ItemFieldOpCofferSourceRenderer<T> : ItemInfoRenderer<T> w
     public override Func<ItemSource, string> GetDescription => source =>
     {
         var asSource = AsSource(source);
-        return asSource.CofferType + " coffer";
+        return asSource.CofferType + Loc.T(" coffer");
     };
 }
 
@@ -70,7 +70,7 @@ public class ItemPagosTreasureSourceRenderer : ItemFieldOpCofferSourceRenderer<I
     }
 
     public override string SingularName => Loc.T("Eureka Pagos (Treasure Coffer)");
-    public override string HelpText => "Does this item drop from a pagos treasure coffer?";
+    public override string HelpText => Loc.T("Does this item drop from a pagos treasure coffer?");
 }
 
 public class ItemPyrosTreasureSourceRenderer : ItemFieldOpCofferSourceRenderer<ItemPyrosTreasureCofferSource>
@@ -83,7 +83,7 @@ public class ItemPyrosTreasureSourceRenderer : ItemFieldOpCofferSourceRenderer<I
     }
 
     public override string SingularName => Loc.T("Eureka Pyros (Treasure Coffer)");
-    public override string HelpText => "Does this item drop from a pyros treasure coffer?";
+    public override string HelpText => Loc.T("Does this item drop from a pyros treasure coffer?");
 }
 
 public class ItemHydatosTreasureSourceRenderer : ItemFieldOpCofferSourceRenderer<ItemHydatosTreasureCofferSource>
@@ -96,7 +96,7 @@ public class ItemHydatosTreasureSourceRenderer : ItemFieldOpCofferSourceRenderer
     }
 
     public override string SingularName => Loc.T("Eureka Hydatos (Treasure Coffer)");
-    public override string HelpText => "Does this item drop from a hydatos treasure coffer?";
+    public override string HelpText => Loc.T("Does this item drop from a hydatos treasure coffer?");
 }
 
 public class ItemOccultTreasureSourceRenderer : ItemFieldOpCofferSourceRenderer<ItemOccultTreasureCofferSource>
@@ -109,7 +109,7 @@ public class ItemOccultTreasureSourceRenderer : ItemFieldOpCofferSourceRenderer<
     }
 
     public override string SingularName => Loc.T("Occult Crescent (Treasure Coffer)");
-    public override string HelpText => "Does this item drop from a occult crescent treasure coffer?";
+    public override string HelpText => Loc.T("Does this item drop from a occult crescent treasure coffer?");
 }
 
 public class ItemOccultPotSourceRenderer : ItemFieldOpCofferSourceRenderer<ItemOccultPotSource>
@@ -122,7 +122,7 @@ public class ItemOccultPotSourceRenderer : ItemFieldOpCofferSourceRenderer<ItemO
     }
 
     public override string SingularName => Loc.T("Occult Crescent (Pot)");
-    public override string HelpText => "Does this item drop from a occult crescent pot?";
+    public override string HelpText => Loc.T("Does this item drop from a occult crescent pot?");
 }
 
 public class ItemOccultGoldenCofferSourceRenderer : ItemFieldOpCofferSourceRenderer<ItemOccultGoldenCofferSource>
@@ -135,5 +135,5 @@ public class ItemOccultGoldenCofferSourceRenderer : ItemFieldOpCofferSourceRende
     }
 
     public override string SingularName => Loc.T("Occult Crescent (Golden Coffer)");
-    public override string HelpText => "Does this item drop from a occult crescent golden coffer?";
+    public override string HelpText => Loc.T("Does this item drop from a occult crescent golden coffer?");
 }

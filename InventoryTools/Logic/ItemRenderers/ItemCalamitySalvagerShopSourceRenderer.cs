@@ -23,7 +23,7 @@ public class ItemCalamitySalvagerShopUseRenderer : ItemCalamitySalvagerShopSourc
     private readonly ItemSheet _itemSheet;
     private readonly ITextureProvider _textureProvider;
 
-    public override string HelpText => "Can the item be spent at the calamity salvager?";
+    public override string HelpText => Loc.T("Can the item be spent at the calamity salvager?");
 
     public ItemCalamitySalvagerShopUseRenderer(MapSheet mapSheet, ItemSheet itemSheet, ITextureProvider textureProvider,
         IDalamudPluginInterface dalamudPluginInterface) : base(mapSheet, itemSheet, textureProvider, dalamudPluginInterface)
@@ -61,7 +61,7 @@ public class ItemCalamitySalvagerShopSourceRenderer : ItemInfoRenderer<ItemCalam
     public override string SingularName => Loc.T("Calamity Salvager");
     public override string PluralName => Loc.T("Calamity Salvagers");
     public override bool ShouldGroup => true;
-    public override string HelpText => "Can the item be purchased from the Calamity Salvager?";
+    public override string HelpText => Loc.T("Can the item be purchased from the Calamity Salvager?");
 
     public override byte MaxColumns => 1;
 

@@ -20,7 +20,7 @@ public class ItemFateSourceRenderer : ItemInfoRenderer<ItemFateSource>
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.Fate;
-    public override string HelpText => "Can the item be obtained by completing a fate?";
+    public override string HelpText => Loc.T("Can the item be obtained by completing a fate?");
     public override string SingularName => Loc.T("Fate");
     public override bool ShouldGroup => true;
 

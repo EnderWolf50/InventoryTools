@@ -26,7 +26,7 @@ namespace InventoryTools.Logic.Columns
                 var toItem = searchResult.InventoryChange.ToItem;
                 var destination = toItem != null
                     ? _characterMonitor.Characters.ContainsKey(toItem.RetainerId) ? _characterMonitor.Characters[toItem.RetainerId].FormattedName : ""
-                    : "Unknown";
+                    : Loc.T("Unknown");
                 var destinationBag = toItem != null ? _itemLocalizer.FormattedBagLocation(toItem) : "";
                 return destination + " - " + destinationBag;
             }
@@ -39,7 +39,7 @@ namespace InventoryTools.Logic.Columns
                         .Value)
                         ? _characterMonitor.Characters[searchResult.SortingResult.DestinationRetainerId.Value].FormattedName
                         : ""
-                    : "Unknown";
+                    : Loc.T("Unknown");
                 var destinationBag = searchResult.SortingResult.DestinationBag?.ToInventoryCategory().FormattedName() ??
                                      "";
                 return destination + " - " + destinationBag;

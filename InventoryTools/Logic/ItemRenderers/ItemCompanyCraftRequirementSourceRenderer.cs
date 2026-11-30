@@ -25,7 +25,7 @@ public class ItemCompanyCraftRequirementSourceRenderer : ItemInfoRenderer<ItemCo
     public override ItemInfoType Type => ItemInfoType.FreeCompanyCraftRecipe;
     public override string SingularName => Loc.T("Company Craft Ingredient");
     public override bool ShouldGroup => true;
-    public override string HelpText => "Is the item a material in a company craft recipe?";
+    public override string HelpText => Loc.T("Is the item a material in a company craft recipe?");
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Crafting];
 
     public ItemCompanyCraftRequirementSourceRenderer(ItemSheet itemSheet, MapSheet mapSheet,

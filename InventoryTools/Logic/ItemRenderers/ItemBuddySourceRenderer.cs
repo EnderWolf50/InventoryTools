@@ -21,7 +21,7 @@ public class ItemBuddySourceRenderer : ItemInfoRenderer<ItemBuddySource>
     public override ItemInfoType Type => ItemInfoType.BuddyItem;
     public override string SingularName => Loc.T("Used on Chocobo Companion");
     public override bool ShouldGroup => false;
-    public override string HelpText => "Can the item be used on your chocobo companion?";
+    public override string HelpText => Loc.T("Can the item be used on your chocobo companion?");
 
     public override Action<ItemSource> DrawTooltip => source =>
     {
@@ -56,20 +56,20 @@ public class ItemBuddySourceRenderer : ItemInfoRenderer<ItemBuddySource>
 
         if (usedField)
         {
-            name.Add("battle");
+            name.Add(Loc.T("battle"));
         }
 
         if (usedTraining)
         {
-            name.Add("training");
+            name.Add(Loc.T("training"));
         }
 
         if (usedDyeing)
         {
-            name.Add("dyeing");
+            name.Add(Loc.T("dyeing"));
         }
 
-        return "chocobo " + string.Join(", ", name);
+        return Loc.T("chocobo ") + string.Join(", ", name);
     };
 
     public override Func<ItemSource, int> GetIcon => _ => Icons.ChocoboIcon;
@@ -84,19 +84,19 @@ public class ItemBuddySourceRenderer : ItemInfoRenderer<ItemBuddySource>
 
         if (usedField)
         {
-            name.Add("battle");
+            name.Add(Loc.T("battle"));
         }
 
         if (usedTraining)
         {
-            name.Add("training");
+            name.Add(Loc.T("training"));
         }
 
         if (usedDyeing)
         {
-            name.Add("dyeing");
+            name.Add(Loc.T("dyeing"));
         }
 
-        return "Used for " + string.Join(", ", name);
+        return Loc.T("Used for ") + string.Join(", ", name);
     };
 }

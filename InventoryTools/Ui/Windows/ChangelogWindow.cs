@@ -81,10 +81,10 @@ public class ChangelogWindow : GenericWindow, IMenuWindow
                             ImGui.SetScrollHereY(0);
                             scrollTo = null;
                         }
-                        DrawSection("Added", changelog.Item3.Added);
-                        DrawSection("Fixed", changelog.Item3.Fixed);
-                        DrawSection("Changed", changelog.Item3.Changed);
-                        DrawSection("Removed", changelog.Item3.Removed);
+                        DrawSection(Loc.T("Added"), changelog.Item3.Added);
+                        DrawSection(Loc.T("Fixed"), changelog.Item3.Fixed);
+                        DrawSection(Loc.T("Changed"), changelog.Item3.Changed);
+                        DrawSection(Loc.T("Removed"), changelog.Item3.Removed);
                     }
                 }
             }

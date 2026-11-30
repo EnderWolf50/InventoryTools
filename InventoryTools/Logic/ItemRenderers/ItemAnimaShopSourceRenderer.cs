@@ -25,7 +25,7 @@ public class ItemAnimaShopUseRenderer : ItemAnimaShopSourceRenderer
 
     public override RendererType RendererType => RendererType.Use;
 
-    public override string HelpText => "Can the item be spent at an anima shop?";
+    public override string HelpText => Loc.T("Can the item be spent at an anima shop?");
 
     public override Func<ItemSource, int> GetIcon => source =>
     {
@@ -51,7 +51,7 @@ public class ItemAnimaShopSourceRenderer : ItemInfoRenderer<ItemAnimaShopSource>
     public override ItemInfoType Type => ItemInfoType.AnimaShop;
     public override string SingularName => Loc.T("Anima Shop");
     public override string PluralName => Loc.T("Anima Shops");
-    public override string HelpText => "Can the item be purchased from a anima currency shop?";
+    public override string HelpText => Loc.T("Can the item be purchased from a anima currency shop?");
     public override bool ShouldGroup => true;
 
     public override byte MaxColumns => 3;

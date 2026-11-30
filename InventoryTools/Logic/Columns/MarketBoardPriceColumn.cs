@@ -29,7 +29,7 @@ namespace InventoryTools.Logic.Columns
         }
         public override ColumnCategory ColumnCategory => ColumnCategory.Market;
         protected readonly string LoadingString = "loading...";
-        protected readonly string UntradableString = "untradable";
+        protected readonly string UntradableString = Loc.T("untradable");
         protected readonly int Loading = -1;
         protected readonly int Untradable = -2;
         public MarketboardWorldSetting MarketboardWorldSetting { get; }
@@ -99,30 +99,30 @@ namespace InventoryTools.Logic.Columns
                                 var pricing = _marketCache.GetPricing(searchResult.Item.RowId, selectedWorldId, false);
                                 if (pricing is { recentHistory: null, listings: null })
                                 {
-                                    ImGui.Text("No data available");
+                                    ImGui.Text(Loc.T("No data available"));
                                 }
 
                                 if (pricing is { listings: not null })
                                 {
-                                    ImGui.Text("Listings: ");
+                                    ImGui.Text(Loc.T("Listings: "));
                                     ImGui.Separator();
 
                                     foreach (var price in pricing.listings)
                                     {
-                                        ImGui.Text(price.quantity + " available at " + price.pricePerUnit +
-                                                   (price.hq ? " (HQ)" : ""));
+                                        ImGui.Text(price.quantity + Loc.T(" available at ") + price.pricePerUnit +
+                                                   (price.hq ? Loc.T(" (HQ)") : ""));
                                     }
                                 }
 
                                 if (pricing is { recentHistory: not null })
                                 {
-                                    ImGui.Text("History: ");
+                                    ImGui.Text(Loc.T("History: "));
                                     ImGui.Separator();
 
                                     foreach (var price in pricing.recentHistory)
                                     {
-                                        ImGui.Text(price.quantity + " available at " + price.pricePerUnit +
-                                                   (price.hq ? " (HQ)" : ""));
+                                        ImGui.Text(price.quantity + Loc.T(" available at ") + price.pricePerUnit +
+                                                   (price.hq ? Loc.T(" (HQ)") : ""));
                                     }
                                 }
                             }

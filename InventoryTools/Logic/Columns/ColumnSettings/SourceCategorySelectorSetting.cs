@@ -17,7 +17,7 @@ namespace InventoryTools.Logic.Columns.ColumnSettings;
 public class SourceCategorySelectorSetting : MultiChoiceColumnSetting<(ItemInfoRenderCategory,string)>
 {
     private readonly ItemInfoRenderService _itemInfoRenderService;
-    public override string EmptyText => "All";
+    public override string EmptyText => Loc.T("All");
 
     public SourceCategorySelectorSetting(ILogger<SourceCategorySelectorSetting> logger, ImGuiService imGuiService, ItemInfoRenderService itemInfoRenderService) : base(logger, imGuiService)
     {

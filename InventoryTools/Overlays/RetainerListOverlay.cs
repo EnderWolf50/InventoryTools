@@ -189,7 +189,7 @@ namespace InventoryTools.Overlays
             {
                 return _characterMonitor.Characters[c.Key].FormattedName + " (" + c.Count() + ")";
             }
-            return "Unknown "  + "(" + c.Count() + ")";
+            return Loc.T("Unknown ")  + "(" + c.Count() + ")";
         }
 
         private string GenerateNewName(KeyValuePair<ulong, int> c)
@@ -198,7 +198,7 @@ namespace InventoryTools.Overlays
             {
                 return _characterMonitor.Characters[c.Key].FormattedName + " (" + c.Value + ")";
             }
-            return "Unknown "  + "(" + c.Value + ")";
+            return Loc.T("Unknown ")  + "(" + c.Value + ")";
         }
         
     }

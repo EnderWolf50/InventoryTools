@@ -23,7 +23,7 @@ public class ItemAquariumUseRenderer : ItemInfoRenderer<ItemAquariumSource>
     public override ItemInfoType Type => ItemInfoType.Aquarium;
     public override string SingularName => Loc.T("Aquarium");
     public override string PluralName => Loc.T("Aquariums");
-    public override string HelpText => "Can the item be placed in aquariums?";
+    public override string HelpText => Loc.T("Can the item be placed in aquariums?");
     public override bool ShouldGroup => false;
 
     public override Action<ItemSource> DrawTooltip => source =>

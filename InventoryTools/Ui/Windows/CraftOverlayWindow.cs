@@ -462,9 +462,9 @@ public class CraftOverlayWindow : OverlayWindow
 
                                     var color = active ? ImGuiColors.HealerGreen : ImGuiColors.DalamudRed;
                                     var tooltip = active
-                                        ? " Up for " + TimeInterval.DurationString(currentUptimes.Value.End,
+                                        ? Loc.T(" Up for ") + TimeInterval.DurationString(currentUptimes.Value.End,
                                             TimeStamp.UtcNow, true)
-                                        : " Up in " + TimeInterval.DurationString(currentUptimes.Value.Start,
+                                        : Loc.T(" Up in ") + TimeInterval.DurationString(currentUptimes.Value.Start,
                                             TimeStamp.UtcNow, true);
 
                                     ImGuiService.DrawIconButton(

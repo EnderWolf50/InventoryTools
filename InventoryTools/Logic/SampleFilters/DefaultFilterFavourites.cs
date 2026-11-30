@@ -36,7 +36,7 @@ public class DefaultFilterFavourites : ISampleFilter
     public string SampleDefaultName => "Favourites";
 
     public string SampleDescription =>
-        "This will show all the items you have favourited.";
+        Loc.T("This will show all the items you have favourited.");
 
     public SampleFilterType SampleFilterType => SampleFilterType.Default;
 }

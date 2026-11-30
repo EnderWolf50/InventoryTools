@@ -19,7 +19,7 @@ public class GatheredByColumn : TextColumn
         var currentValue = searchResult.Item.GatheringTypes.Select(c => c.Base.Name.ExtractText()).ToList();
         if (searchResult.Item.ObtainedFishing)
         {
-            currentValue.Add("Fishing");
+            currentValue.Add(Loc.T("Fishing"));
         }
 
         return string.Join(",", currentValue);

@@ -52,7 +52,7 @@ public sealed class CharacterColumnSetting : ChoiceColumnSetting<ulong?>
     {
         if (choice == null)
         {
-            return "None";
+            return Loc.T("None");
         }
 
         return _characterMonitor.GetCharacterNameById(choice.Value);

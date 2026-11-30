@@ -13,7 +13,7 @@ namespace InventoryTools.Logic.Columns.ColumnSettings;
 public class MarketboardWorldSetting : ChoiceColumnSetting<(uint,string)?>
 {
     private readonly ExcelSheet<World> _worldSheet;
-    public override string EmptyText => "Home World";
+    public override string EmptyText => Loc.T("Home World");
 
     public MarketboardWorldSetting(ILogger<MarketboardWorldSetting> logger, ImGuiService imGuiService, ExcelSheet<World> worldSheet) : base(logger, imGuiService)
     {
@@ -29,7 +29,7 @@ public class MarketboardWorldSetting : ChoiceColumnSetting<(uint,string)?>
 
         if (value.Value == 0)
         {
-            return (0, "Active World");
+            return (0, Loc.T("Active World"));
         }
 
         var world = _worldSheet.GetRowOrDefault(value.Value);
@@ -76,12 +76,12 @@ public class MarketboardWorldSetting : ChoiceColumnSetting<(uint,string)?>
     public override List<(uint,string)?> GetChoices(ColumnConfiguration configuration)
     {
         List<(uint RowId, string FormattedName)?> worlds = _worldSheet.Where(c => c.IsPublic).Select(c =>((uint, string)?)(c.RowId, c.Name.ExtractText())).ToList();
-        worlds.Insert(0,(0,"Active World"));
+        worlds.Insert(0,(0,Loc.T("Active World")));
         return worlds;
     }
 
     public override string GetFormattedChoice(ColumnConfiguration filterConfiguration, (uint,string)? choice)
     {
-        return choice?.Item2 ?? "Active World";
+        return choice?.Item2 ?? Loc.T("Active World");
     }
 }

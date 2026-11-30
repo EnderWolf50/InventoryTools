@@ -189,7 +189,7 @@ namespace InventoryTools.Logic.Columns.Buttons
                     {
                         using (ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.DalamudRed))
                         {
-                            ImGui.Text(" (Up in " +
+                            ImGui.Text(Loc.T(" (Up in ") +
                                        TimeInterval.DurationString(firstUptime.Value.Start, TimeStamp.UtcNow,
                                            true) + ")");
                         }
@@ -198,7 +198,7 @@ namespace InventoryTools.Logic.Columns.Buttons
                     {
                         using (ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.HealerGreen))
                         {
-                            ImGui.Text(" (Up for " +
+                            ImGui.Text(Loc.T(" (Up for ") +
                                        TimeInterval.DurationString(firstUptime.Value.End, TimeStamp.UtcNow,
                                            true) + ")");
                         }
@@ -224,7 +224,7 @@ namespace InventoryTools.Logic.Columns.Buttons
                                     {
                                         using (ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.DalamudRed))
                                         {
-                                            ImGui.Text( " (Up in " +
+                                            ImGui.Text( Loc.T(" (Up in ") +
                                                         TimeInterval.DurationString(nextUptime.Item2.Start, TimeStamp.UtcNow,
                                                             true) + ")");
                                         }
@@ -233,7 +233,7 @@ namespace InventoryTools.Logic.Columns.Buttons
                                     {
                                         using (ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.HealerGreen))
                                         {
-                                            ImGui.Text(" (Up for " +
+                                            ImGui.Text(Loc.T(" (Up for ") +
                                                        TimeInterval.DurationString(nextUptime.Item2.End, TimeStamp.UtcNow,
                                                            true) + ")");
                                         }
@@ -306,10 +306,10 @@ namespace InventoryTools.Logic.Columns.Buttons
 
                         List<string?> stringParts = new()
                         {
-                            vendor.location + " - Buy ",
+                            vendor.location + Loc.T(" - Buy "),
                             item.CraftItem?.QuantityMissingOverall.ToString() ?? null,
                             item.Item.NameString,
-                            npcName != null ? $" from {npcName}" : null
+                            npcName != null ? Loc.F(" from {0}", npcName) : null
                         };
 
                         var mapLinkText = String.Join("", stringParts.Where(c => c != null).Select(c => c!).ToList());
