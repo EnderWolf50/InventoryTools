@@ -8,12 +8,12 @@ public static class ItemFlagsExtensions
     {
         return flags switch
         {
-            InventoryItem.ItemFlags.None => "Normal Quality",
-            InventoryItem.ItemFlags.HighQuality => "High Quality",
-            InventoryItem.ItemFlags.CompanyCrestApplied => "Company Crest Applied",
-            InventoryItem.ItemFlags.Relic => "Relic",
-            InventoryItem.ItemFlags.Collectable => "Collectable",
-            _ => "None"
+            InventoryItem.ItemFlags.None => Loc.T("Normal Quality"),
+            InventoryItem.ItemFlags.HighQuality => Loc.T("High Quality"),
+            InventoryItem.ItemFlags.CompanyCrestApplied => Loc.T("Company Crest Applied"),
+            InventoryItem.ItemFlags.Relic => Loc.T("Relic"),
+            InventoryItem.ItemFlags.Collectable => Loc.T("Collectable"),
+            _ => Loc.T("None")
         };
     }
 }

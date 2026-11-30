@@ -40,7 +40,7 @@ namespace InventoryTools.Ui
             else
             {
                 Key = "aepid_unknown";
-                WindowName = "Unknown Airship Point";
+                WindowName = Loc.T("Unknown Airship Point");
                 _drops = new List<ItemRow>();
             }
         }

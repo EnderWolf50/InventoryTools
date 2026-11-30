@@ -18,21 +18,21 @@ public class ItemArmoireSourceRenderer : ItemInfoRenderer<ItemArmoireSource>
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.Armoire;
-    public override string SingularName => "Stored in Armoire";
+    public override string SingularName => Loc.T("Stored in Armoire");
     public override bool ShouldGroup => true;
     public override string HelpText => "Can the item be placed in the armoire?";
 
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = AsSource(source);
-        ImGui.Text("Category: " +
-                   (asSource.Cabinet.CabinetCategory?.Base.Category.Value.Text.ExtractText() ?? "Unknown"));
+        ImGui.Text(Loc.T("Category: ") +
+                   (asSource.Cabinet.CabinetCategory?.Base.Category.Value.Text.ExtractText() ?? Loc.T("Unknown")));
     };
     public override Func<ItemSource, string> GetName => source =>
     {
         var asSource = AsSource(source);
 
-        return "Category: " + asSource.Cabinet.CabinetCategory?.Base.Category.Value.Text.ExtractText();
+        return Loc.T("Category: ") + asSource.Cabinet.CabinetCategory?.Base.Category.Value.Text.ExtractText();
     };
 
     public override Func<ItemSource, int> GetIcon => _ => Icons.ArmoireIcon;
@@ -40,6 +40,6 @@ public class ItemArmoireSourceRenderer : ItemInfoRenderer<ItemArmoireSource>
     public override Func<ItemSource, string> GetDescription => source =>
     {
         var asSource = AsSource(source);
-        return $"Can be placed in the {asSource.Cabinet.CabinetCategory?.Base.Category.Value.Text}";
+        return Loc.F("Can be placed in the {0}", asSource.Cabinet.CabinetCategory?.Base.Category.Value.Text);
     };
 }

@@ -127,33 +127,33 @@ public class ItemInfoRenderService : IDisposable
         switch (renderCategory)
         {
             case ItemInfoRenderCategory.Gathering:
-                return "Gathering";
+                return Loc.T("Gathering");
             case ItemInfoRenderCategory.Mining:
-                return "Mining";
+                return Loc.T("Mining");
             case ItemInfoRenderCategory.Botany:
-                return "Botany";
+                return Loc.T("Botany");
             case ItemInfoRenderCategory.EphemeralGathering:
-                return "Gathering (Ephemeral)";
+                return Loc.T("Gathering (Ephemeral)");
             case ItemInfoRenderCategory.TimedGathering:
-                return "Gathering (Timed)";
+                return Loc.T("Gathering (Timed)");
             case ItemInfoRenderCategory.HiddenGathering:
-                return "Gathering (Hidden)";
+                return Loc.T("Gathering (Hidden)");
             case ItemInfoRenderCategory.Fishing:
-                return "Fishing";
+                return Loc.T("Fishing");
             case ItemInfoRenderCategory.Venture:
-                return "Venture";
+                return Loc.T("Venture");
             case ItemInfoRenderCategory.ExplorationVenture:
-                return "Venture (Exploration)";
+                return Loc.T("Venture (Exploration)");
             case ItemInfoRenderCategory.Crafting:
-                return "Crafting";
+                return Loc.T("Crafting");
             case ItemInfoRenderCategory.Leve:
-                return "Leves";
+                return Loc.T("Leves");
             case ItemInfoRenderCategory.Duty:
-                return "Duties";
+                return Loc.T("Duties");
             case ItemInfoRenderCategory.Shop:
-                return "Shops";
+                return Loc.T("Shops");
             case ItemInfoRenderCategory.House:
-                return "Housing";
+                return Loc.T("Housing");
         }
 
         return renderCategory.ToString().Titleize();
@@ -452,7 +452,7 @@ public class ItemInfoRenderService : IDisposable
 
                 if (rendererType == RendererType.Source)
                 {
-                    ImGui.Text("Item");
+                    ImGui.Text(Loc.T("Item"));
                     ImGui.Separator();
                     foreach (var item in items)
                     {
@@ -472,7 +472,7 @@ public class ItemInfoRenderService : IDisposable
                     if (costItems.Count > 0)
                     {
                         ImGui.NewLine();
-                        ImGui.Text("Related Items:");
+                        ImGui.Text(Loc.T("Related Items:"));
                         ImGui.Separator();
                         foreach (var item in costItems)
                         {
@@ -494,7 +494,7 @@ public class ItemInfoRenderService : IDisposable
                 {
                     if (costItems.Count > 0)
                     {
-                        ImGui.Text("Items:");
+                        ImGui.Text(Loc.T("Items:"));
                         ImGui.Separator();
                         foreach (var item in costItems)
                         {
@@ -515,7 +515,7 @@ public class ItemInfoRenderService : IDisposable
                     if (items.Count > 0)
                     {
                         ImGui.NewLine();
-                        ImGui.Text("Related Items");
+                        ImGui.Text(Loc.T("Related Items"));
                         ImGui.Separator();
                         foreach (var item in items)
                         {
@@ -550,7 +550,7 @@ public class ItemInfoRenderService : IDisposable
                         var source = itemSources[index];
                         using (ImRaii.PushId(index))
                         {
-                            if (ImGui.Selectable(sourceRenderer?.GetName(source) ?? "No Name"))
+                            if (ImGui.Selectable(sourceRenderer?.GetName(source) ?? Loc.T("No Name")))
                             {
                                 var newMessages = sourceRenderer?.OnClick?.Invoke(source);
                                 if (newMessages != null)
@@ -605,7 +605,7 @@ public class ItemInfoRenderService : IDisposable
                     {
                         if (rendererType == RendererType.Source)
                         {
-                            ImGui.Text(items.Count == 1 ? "Item" : "Items");
+                            ImGui.Text(items.Count == 1 ? Loc.T("Item") : Loc.T("Items"));
                             ImGui.Separator();
                             foreach (var item in items)
                             {
@@ -626,7 +626,7 @@ public class ItemInfoRenderService : IDisposable
                             if (costItems.Count > 0)
                             {
                                 ImGui.NewLine();
-                                ImGui.Text("Related Items");
+                                ImGui.Text(Loc.T("Related Items"));
                                 ImGui.Separator();
                                 foreach (var item in costItems)
                                 {
@@ -649,7 +649,7 @@ public class ItemInfoRenderService : IDisposable
                         {
                             if (costItems.Count > 0)
                             {
-                                ImGui.Text("Items:");
+                                ImGui.Text(Loc.T("Items:"));
                                 ImGui.Separator();
                                 foreach (var item in costItems)
                                 {
@@ -675,7 +675,7 @@ public class ItemInfoRenderService : IDisposable
                                     ImGui.NewLine();
                                 }
 
-                                ImGui.Text("Related Items");
+                                ImGui.Text(Loc.T("Related Items"));
                                 ImGui.Separator();
                                 foreach (var item in items)
                                 {
@@ -701,8 +701,8 @@ public class ItemInfoRenderService : IDisposable
                 {
                     ImGui.Separator();
                     if (ImGui.Selectable(rendererType == RendererType.Source
-                            ? "Copy Source Information"
-                            : "Copy Use Information"))
+                            ? Loc.T("Copy Source Information")
+                            : Loc.T("Copy Use Information")))
                     {
                         var typeName = rendererType == RendererType.Source
                             ? this.GetSourceTypeName(firstItem.GetType())
@@ -771,7 +771,7 @@ public class ItemInfoRenderService : IDisposable
 
                             float windowWidth = ImGui.GetContentRegionAvail().X;
                             string leftText = FontAwesomeIcon.ArrowLeft.ToIconString();
-                            string centerText = $"Source {currentIndex + 1} of {totalSources}";
+                            string centerText = Loc.F("Source {0} of {1}", currentIndex + 1, totalSources);
                             string rightText =  FontAwesomeIcon.ArrowRight.ToIconString();
                             string keyboardIcon = FontAwesomeIcon.Keyboard.ToIconString();
 

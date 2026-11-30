@@ -7,16 +7,16 @@ namespace InventoryTools.Extensions
         public static string ToHumanReadableString (this TimeSpan t)
         {
             if (t.TotalMinutes <= 1) {
-                return $@"{t.TotalSeconds} seconds";
+                return Loc.F("{0} seconds", t.TotalSeconds);
             }
             if (t.TotalHours <= 1) {
-                return $@"{t.TotalMinutes} minutes";
+                return Loc.F("{0} minutes", t.TotalMinutes);
             }
             if (t.TotalDays <= 1) {
-                return $@"{t.TotalHours} hours";
+                return Loc.F("{0} hours", t.TotalHours);
             }
 
-            return $@"{t.TotalDays} days";
+            return Loc.F("{0} days", t.TotalDays);
         }
     }
 }

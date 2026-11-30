@@ -33,7 +33,7 @@ public class ItemCraftResultSourceRenderer : ItemInfoRenderer<ItemCraftResultSou
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.CraftRecipe;
-    public override string SingularName => "Craft Recipe";
+    public override string SingularName => Loc.T("Craft Recipe");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Crafting];
     public override string HelpText => "Can the item be crafted via a craft recipe?";
@@ -52,12 +52,12 @@ public class ItemCraftResultSourceRenderer : ItemInfoRenderer<ItemCraftResultSou
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = AsSource(source);
-        ImGui.Text($"Craft Type: {asSource.Recipe.Base.CraftType.Value.Name}");
-        ImGui.Text($"Yield: {asSource.Recipe.Base.AmountResult}");
-        ImGui.Text($"Difficulty: {asSource.Recipe.Base.DifficultyFactor}");
-        ImGui.Text($"Required Craftsmanship: {asSource.Recipe.Base.RequiredCraftsmanship}");
+        ImGui.Text(Loc.F("Craft Type: {0}", asSource.Recipe.Base.CraftType.Value.Name));
+        ImGui.Text(Loc.F("Yield: {0}", asSource.Recipe.Base.AmountResult));
+        ImGui.Text(Loc.F("Difficulty: {0}", asSource.Recipe.Base.DifficultyFactor));
+        ImGui.Text(Loc.F("Required Craftsmanship: {0}", asSource.Recipe.Base.RequiredCraftsmanship));
 
-        ImGui.Text("Ingredients:");
+        ImGui.Text(Loc.T("Ingredients:"));
         using (ImRaii.PushIndent())
         {
             foreach (var ingredient in asSource.Recipe.IngredientCounts)
@@ -72,7 +72,7 @@ public class ItemCraftResultSourceRenderer : ItemInfoRenderer<ItemCraftResultSou
     public override Func<ItemSource, string> GetName => source =>
     {
         var asSource = AsSource(source);
-        return asSource.Item.NameString + " (" + (asSource.Recipe.CraftType?.FormattedName ?? "Unknown") + ")";
+        return asSource.Item.NameString + " (" + (asSource.Recipe.CraftType?.FormattedName ?? Loc.T("Unknown")) + ")";
     };
 
     public override Func<ItemSource, int> GetIcon => source =>
@@ -89,6 +89,6 @@ public class ItemCraftResultSourceRenderer : ItemInfoRenderer<ItemCraftResultSou
     public override Func<ItemSource, string> GetDescription => source =>
     {
         var asSource = AsSource(source);
-        return $"{asSource.Recipe.Base.CraftType.Value.Name} ({asSource.Recipe.Base.AmountResult} yield) ({string.Join(", ", asSource.Recipe.IngredientCounts.Select(c => _itemSheet.GetRow(c.Key).NameString + " x " + c.Value))})";
+        return Loc.F("{0} ({1} yield) ({2})", asSource.Recipe.Base.CraftType.Value.Name, asSource.Recipe.Base.AmountResult, string.Join(", ", asSource.Recipe.IngredientCounts.Select(c => _itemSheet.GetRow(c.Key).NameString + " x " + c.Value)));
     };
 }

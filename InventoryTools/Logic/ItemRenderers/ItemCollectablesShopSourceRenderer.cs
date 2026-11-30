@@ -33,7 +33,7 @@ public class ItemCollectablesShopUseRenderer : ItemCollectablesShopSourceRendere
             ? new List<string>()
             : shopSource.MapIds.Select(c => MapSheet.GetRow(c).FormattedName)).Distinct().ToList();
 
-        ImGui.Text("Items that can be purchased:");
+        ImGui.Text(Loc.T("Items that can be purchased:"));
 
         using (ImRaii.PushIndent())
         {
@@ -63,8 +63,8 @@ public class ItemCollectablesShopSourceRenderer : ItemInfoRenderer<ItemCollectab
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.CollectablesShop;
-    public override string SingularName => "Collectables Exchange Shop";
-    public override string PluralName => "Collectables Exchange Shops";
+    public override string SingularName => Loc.T("Collectables Exchange Shop");
+    public override string PluralName => Loc.T("Collectables Exchange Shops");
     public override string HelpText => "Can the item be purchased from a collectables exchange shop?";
     public override bool ShouldGroup => true;
 
@@ -75,8 +75,8 @@ public class ItemCollectablesShopSourceRenderer : ItemInfoRenderer<ItemCollectab
     {
         var asSource = AsSource(source);
 
-        DrawItems("Costs: ", asSource.CostItems);
-        DrawItems("Rewards: ", asSource.RewardItems);
+        DrawItems(Loc.T("Costs: "), asSource.CostItems);
+        DrawItems(Loc.T("Rewards: "), asSource.RewardItems);
 
         DrawMaps(source);
     };
@@ -101,6 +101,6 @@ public class ItemCollectablesShopSourceRenderer : ItemInfoRenderer<ItemCollectab
         var description = $"{asSource.Shop.Name}";
         var rewards = string.Join(", ", asSource.CollectablesShopListing.Rewards.Select(c => c.Item.NameString + " x " + c.Count + ""));
         var costs = string.Join(", ", asSource.CollectablesShopListing.Costs.Select(c => c.Item.NameString + " x " + c.Count + ""));
-        return $"{description} ({rewards}) for ({costs})";
+        return Loc.F("{0} ({1}) for ({2})", description, rewards, costs);
     };
 }

@@ -20,7 +20,7 @@ public class ItemGlamourReadySetSourceRenderer : ItemInfoRenderer<ItemGlamourRea
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.GlamourReadySet;
-    public override string SingularName => "Glamour Ready Set";
+    public override string SingularName => Loc.T("Glamour Ready Set");
     public override string HelpText => "Is this item the glamour ready form of a 'Glamour Ready' outfit set?";
 
     public override bool ShouldGroup => true;
@@ -30,7 +30,7 @@ public class ItemGlamourReadySetSourceRenderer : ItemInfoRenderer<ItemGlamourRea
         var asSource = AsSource(source);
         if (asSource.SetItems.Count > 1)
         {
-            ImGui.Text("Set Items:");
+            ImGui.Text(Loc.T("Set Items:"));
             using (ImRaii.PushIndent())
             {
                 foreach (var item in asSource.SetItems)

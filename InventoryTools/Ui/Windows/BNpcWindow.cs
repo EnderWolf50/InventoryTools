@@ -51,7 +51,7 @@ namespace InventoryTools.Ui
             }
             else
             {
-                WindowName = "Unknown Mob";
+                WindowName = Loc.T("Unknown Mob");
             }
         }
 

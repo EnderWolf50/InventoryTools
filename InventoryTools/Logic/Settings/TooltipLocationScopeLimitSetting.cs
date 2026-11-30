@@ -35,12 +35,12 @@ public class TooltipLocationScopeLimitSetting : Setting<List<InventorySearchScop
         if (disableColouring != true && HasValueSet(configuration))
         {
             ImGui.PushStyleColor(ImGuiCol.Text, ImGuiColors.HealerGreen);
-            ImGui.LabelText("##" + Key + "Label", Name);
+            ImGui.LabelText("##" + Key + "Label", Loc.T(Name));
             ImGui.PopStyleColor();
         }
         else
         {
-            ImGui.LabelText("##" + Key + "Label", Name);
+            ImGui.LabelText("##" + Key + "Label", Loc.T(Name));
         }
 
         ImGui.SetNextItemWidth(InputSize - 26);
@@ -50,11 +50,11 @@ public class TooltipLocationScopeLimitSetting : Setting<List<InventorySearchScop
         }
 
         ImGui.SameLine();
-        ImGuiService.HelpMarker(HelpText, Image, ImageSize);
+        ImGuiService.HelpMarker(Loc.T(HelpText), Image, ImageSize);
         if (disableReset != true && HasValueSet(configuration))
         {
             ImGui.SameLine();
-            if (ImGui.Button("Reset##" + Key + "Reset"))
+            if (ImGui.Button(Loc.T("Reset##") + Key + "Reset"))
             {
                 Reset(configuration);
             }

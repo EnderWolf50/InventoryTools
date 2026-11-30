@@ -30,7 +30,7 @@ namespace InventoryTools.Ui
 
         public override FilterConfiguration? SelectedConfiguration => null;
         public override string GenericKey { get; } = "intro";
-        public override string GenericName { get; } = "Intro";
+        public override string GenericName { get; } = Loc.T("Intro");
         public override bool DestroyOnClose => true;
 
         public override void Draw()
@@ -52,25 +52,25 @@ namespace InventoryTools.Ui
                     {
                         if (textChild.Success)
                         {
-                            ImGui.TextWrapped("Welcome to Allagan Tools.");
+                            ImGui.TextWrapped(Loc.T("Welcome to Allagan Tools."));
                             ImGui.TextWrapped(
-                                "Allagan Tools is a plugin for Final Fantasy XIV that provides the following features:");
+                                Loc.T("Allagan Tools is a plugin for Final Fantasy XIV that provides the following features:"));
                             using (ImRaii.PushIndent())
                             {
                                 ImGui.Bullet();
-                                ImGui.Text("Track your inventories");
+                                ImGui.Text(Loc.T("Track your inventories"));
                                 ImGui.Bullet();
-                                ImGui.Text("Plan your crafts");
+                                ImGui.Text(Loc.T("Plan your crafts"));
                                 ImGui.Bullet();
-                                ImGui.Text("Provide information about items, monsters, duties and much more");
+                                ImGui.Text(Loc.T("Provide information about items, monsters, duties and much more"));
                             }
 
                             ImGui.TextWrapped(
-                                "You can open various new windows using command shortcuts(the main filter  or from the main window.");
+                                Loc.T("You can open various new windows using command shortcuts(the main filter  or from the main window."));
                             ImGui.TextWrapped(
-                                "If you're unsure, right-click on an item or a table row for more options!");
+                                Loc.T("If you're unsure, right-click on an item or a table row for more options!"));
                             ImGui.TextWrapped(
-                                "To learn about the different features, I recommend going to the settings section and reading the information provided by the ? icons.");
+                                Loc.T("To learn about the different features, I recommend going to the settings section and reading the information provided by the ? icons."));
                         }
                     }
 
@@ -78,13 +78,13 @@ namespace InventoryTools.Ui
                     {
                         if (buttonsChild.Success)
                         {
-                            if (ImGui.Button("Close"))
+                            if (ImGui.Button(Loc.T("Close")))
                             {
                                 Close();
                             }
 
                             ImGui.SameLine(0, 4);
-                            if (ImGui.Button("Close & Open Main Window"))
+                            if (ImGui.Button(Loc.T("Close & Open Main Window")))
                             {
                                 Close();
                                 MediatorService.Publish(new OpenGenericWindowMessage(typeof(FiltersWindow)));

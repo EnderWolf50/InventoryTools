@@ -52,7 +52,7 @@ public class GatheredByFilter : UintMultipleChoiceFilter
     public override Dictionary<uint, string> GetChoices(FilterConfiguration configuration)
     {
         var dictionary = _gatheringTypeSheet.Where(c => c.RowId < 4).ToDictionary(c => c.RowId, c => c.Name.ExtractText());
-        dictionary.Add(10, "Fishing");
+        dictionary.Add(10, Loc.T("Fishing"));
         return dictionary;
     }
 

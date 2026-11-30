@@ -33,12 +33,12 @@ namespace InventoryTools.Logic.Filters
             {
                 case FilterType.SearchFilter:
                 case FilterType.HistoryFilter:
-                    return "Search Inventories";
+                    return Loc.T("Search Inventories");
                 case FilterType.SortingFilter:
-                    return "Source Inventories";
+                    return Loc.T("Source Inventories");
             }
 
-            return Name;
+            return Loc.T(Name);
         }
 
         public override string GetHelpText(FilterConfiguration configuration)
@@ -56,7 +56,7 @@ namespace InventoryTools.Logic.Filters
                         "Define which inventories you want to be searched, the plugin will then attempt to show you where to put them in the destinations you have selected. You can see which inventories have been found based on the scope configuration below.";
             }
 
-            return HelpText;
+            return Loc.T(HelpText);
         }
 
         public override List<InventorySearchScope>? GenerateDefaultScope()

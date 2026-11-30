@@ -10,59 +10,59 @@ namespace InventoryTools.Extensions
             switch (settingSubCategory)
             {
                 case SettingSubCategory.Experimental:
-                    return "Experimental";
+                    return Loc.T("Experimental");
                 case SettingSubCategory.Fun:
-                    return "Fun";
+                    return Loc.T("Fun");
                 case SettingSubCategory.Highlighting:
-                    return "Highlighting";
+                    return Loc.T("Highlighting");
                 case SettingSubCategory.DestinationHighlighting:
-                    return "Destination Highlighting";
+                    return Loc.T("Destination Highlighting");
                 case SettingSubCategory.RetainerHighlighting:
-                    return "Retainer Highlighting";
+                    return Loc.T("Retainer Highlighting");
                 case SettingSubCategory.Market:
-                    return "Market";
+                    return Loc.T("Market");
                 case SettingSubCategory.General:
-                    return "General";
+                    return Loc.T("General");
                 case SettingSubCategory.Subsetting:
-                    return "Settings";
+                    return Loc.T("Settings");
                 case SettingSubCategory.Visuals:
-                    return "Visuals";
+                    return Loc.T("Visuals");
                 case SettingSubCategory.WindowLayout:
-                    return "Window Layout";
+                    return Loc.T("Window Layout");
                 case SettingSubCategory.AutoSave:
-                    return "Auto Save";
+                    return Loc.T("Auto Save");
                 case SettingSubCategory.FilterSettings:
-                    return "List Settings";
+                    return Loc.T("List Settings");
                 case SettingSubCategory.ActiveLists:
-                    return "Active Lists";
+                    return Loc.T("Active Lists");
                 case SettingSubCategory.ContextMenus:
-                    return "Context/Right Click Menu";
+                    return Loc.T("Context/Right Click Menu");
                 case SettingSubCategory.Hotkeys:
-                    return "Hotkeys";
+                    return Loc.T("Hotkeys");
                 case SettingSubCategory.IgnoreEscape:
-                    return "Ignore Escape Key";
+                    return Loc.T("Ignore Escape Key");
                 case SettingSubCategory.SourceGrouping:
-                    return "Source Grouping";
+                    return Loc.T("Source Grouping");
                 case SettingSubCategory.UseGrouping:
-                    return "Use Grouping";
+                    return Loc.T("Use Grouping");
                 case SettingSubCategory.Colours:
-                    return "Colours";
+                    return Loc.T("Colours");
                 case SettingSubCategory.AddItemLocations:
-                    return "Add Item Locations";
+                    return Loc.T("Add Item Locations");
                 case SettingSubCategory.MarketPricing:
-                    return "Market Pricing";
+                    return Loc.T("Market Pricing");
                 case SettingSubCategory.AmountToRetrieve:
-                    return "Amount To Retrieve";
+                    return Loc.T("Amount To Retrieve");
                 case SettingSubCategory.ItemUnlockStatus:
-                    return "Item Unlock Status";
+                    return Loc.T("Item Unlock Status");
                 case SettingSubCategory.SourceInformation:
-                    return "Source Information";
+                    return Loc.T("Source Information");
                 case SettingSubCategory.UseInformation:
-                    return "Use Information";
+                    return Loc.T("Use Information");
                 case SettingSubCategory.AcquisitionTracker:
-                    return "Acquisition Tracker";
+                    return Loc.T("Acquisition Tracker");
                 case SettingSubCategory.IngredientPatch:
-                    return "Ingredient Patch";
+                    return Loc.T("Ingredient Patch");
             }
             return settingSubCategory.ToString();
         }

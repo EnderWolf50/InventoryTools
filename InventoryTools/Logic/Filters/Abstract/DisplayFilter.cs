@@ -27,12 +27,12 @@ namespace InventoryTools.Logic.Filters.Abstract
         public abstract bool HasValueSet(FilterConfiguration configuration);
         public virtual string GetName(FilterConfiguration configuration)
         {
-            return Name;
+            return Loc.T(Name);
         }
 
         public virtual string GetHelpText(FilterConfiguration configuration)
         {
-            return HelpText;
+            return Loc.T(HelpText);
         }
 
         public bool ShowReset { get; set; } = false;

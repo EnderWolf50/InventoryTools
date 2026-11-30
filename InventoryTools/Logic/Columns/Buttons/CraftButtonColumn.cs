@@ -27,12 +27,12 @@ public class CraftButtonColumn : ButtonColumn
         ImGui.TableNextColumn();
         if (ImGui.TableGetColumnFlags().HasFlag(ImGuiTableColumnFlags.IsEnabled))
         {
-            if (searchResult.Item.CanBeCrafted && ImGui.Button("Craft##" + rowIndex + "_" + columnIndex))
+            if (searchResult.Item.CanBeCrafted && ImGui.Button(Loc.T("Craft##") + rowIndex + "_" + columnIndex))
             {
                 var result = _gameInterface.OpenCraftingLog(searchResult.Item.RowId);
                 if (!result)
                 {
-                    _chatUtilities.PrintError("Could not open the crafting log, you are currently crafting.");
+                    _chatUtilities.PrintError(Loc.T("Could not open the crafting log, you are currently crafting."));
                 }
             }
         }

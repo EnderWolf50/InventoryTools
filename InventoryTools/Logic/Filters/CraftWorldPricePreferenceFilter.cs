@@ -38,7 +38,7 @@ public class CraftWorldPricePreference : SortedListFilter<uint, uint>
             }
             else
             {
-                worldName = " (Unknown World)";
+                worldName = Loc.T(" (Unknown World)");
             }
             return (worldName, null);
         }
@@ -112,7 +112,7 @@ public class CraftWorldPricePreference : SortedListFilter<uint, uint>
 
         var currentValue = CurrentValue(configuration);
         ImGui.SetNextItemWidth(LabelSize);
-        ImGui.LabelText("##" + Key + "Label", "Add new world: ");
+        ImGui.LabelText("##" + Key + "Label", Loc.T("Add new world: "));
         ImGui.SameLine();
         var currentAddItem = "";
         using (var combo = ImRaii.Combo("##AddWorld" + Key, currentAddItem, ImGuiComboFlags.HeightLarge))
@@ -129,7 +129,7 @@ public class CraftWorldPricePreference : SortedListFilter<uint, uint>
                 ImGui.Separator();
                 if (_searchString == "")
                 {
-                    ImGui.TextUnformatted("Start typing to search...");
+                    ImGui.TextUnformatted(Loc.T("Start typing to search..."));
                 }
                 foreach (var item in SearchWorlds.Where(c => !currentValue.ContainsKey(c.RowId)))
                 {

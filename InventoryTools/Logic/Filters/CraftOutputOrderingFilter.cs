@@ -62,11 +62,11 @@ public class CraftOutputOrderingFilter : ChoiceFilter<OutputOrderingSetting>
         switch (choice)
         {
             case(OutputOrderingSetting.AsAdded):
-                return "As Added";
+                return Loc.T("As Added");
             case(OutputOrderingSetting.ByName):
-                return "By Name";
+                return Loc.T("By Name");
             case(OutputOrderingSetting.ByClass):
-                return "By Class";
+                return Loc.T("By Class");
         }
 
         return choice.ToString();

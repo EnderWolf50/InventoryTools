@@ -20,7 +20,7 @@ public class ItemGlamourReadySetItemSourceRenderer : ItemInfoRenderer<ItemGlamou
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.GlamourReadySetItem;
-    public override string SingularName => "Glamour Ready Set Item";
+    public override string SingularName => Loc.T("Glamour Ready Set Item");
     public override string HelpText => "Is the item part of a 'Glamour Ready' outfit set?";
 
     public override bool ShouldGroup => true;
@@ -28,10 +28,10 @@ public class ItemGlamourReadySetItemSourceRenderer : ItemInfoRenderer<ItemGlamou
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = AsSource(source);
-        ImGui.Text("Transforms into: " + asSource.ConvertedItem.NameString);
+        ImGui.Text(Loc.T("Transforms into: ") + asSource.ConvertedItem.NameString);
         if (asSource.SetItems.Count > 1)
         {
-            ImGui.Text("Set Items:");
+            ImGui.Text(Loc.T("Set Items:"));
             using (ImRaii.PushIndent())
             {
                 foreach (var item in asSource.SetItems)
@@ -48,6 +48,6 @@ public class ItemGlamourReadySetItemSourceRenderer : ItemInfoRenderer<ItemGlamou
     public override Func<ItemSource, string> GetDescription => source =>
     {
         var asSource = AsSource(source);
-        return $"Part of {asSource.ConvertedItem.NameString} which contains {string.Join(", ", asSource.SetItems.Select(c => c.NameString))}";
+        return Loc.F("Part of {0} which contains {1}", asSource.ConvertedItem.NameString, string.Join(", ", asSource.SetItems.Select(c => c.NameString)));
     };
 }

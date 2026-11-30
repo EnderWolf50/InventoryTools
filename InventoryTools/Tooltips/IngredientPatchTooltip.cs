@@ -76,7 +76,7 @@ public class IngredientPatchTooltip : BaseTooltip
             seStr.Payloads.Add(GetLinkPayload());
             seStr.Payloads.Add(RawPayload.LinkTerminator);
 
-            var newText = $"\nIngredient Patch: {patch.ToString(CultureInfo.InvariantCulture)}";
+            var newText = Loc.F("\nIngredient Patch: {0}", patch.ToString(CultureInfo.InvariantCulture));
 
             newText = newText.TrimEnd('\n');
             if (newText != "")

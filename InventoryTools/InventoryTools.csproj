@@ -166,6 +166,9 @@
   <ItemGroup>
     <AdditionalFiles Include="BannedSymbols.txt" />
   </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Localization\zh-TW.json" />
+  </ItemGroup>
   <PropertyGroup>
     <WarningsAsErrors>RS0030</WarningsAsErrors>
   </PropertyGroup>

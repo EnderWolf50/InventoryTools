@@ -36,7 +36,7 @@ public class ItemQuestSourceRenderer : ItemInfoRenderer<ItemQuestSource>
     private readonly Dictionary<uint,string> _festivalNames;
     public override RendererType RendererType { get; } = RendererType.Source;
     public override ItemInfoType Type { get; } = ItemInfoType.Quest;
-    public override string SingularName { get; } = "Quest";
+    public override string SingularName { get; } = Loc.T("Quest");
     public override string HelpText { get; } = "Does this item come from a quest?";
     public override bool ShouldGroup { get; } = true;
 
@@ -54,11 +54,11 @@ public class ItemQuestSourceRenderer : ItemInfoRenderer<ItemQuestSource>
         var quest = asSource.Quest.Value;
 
         var questName = quest.Name.ToImGuiString();
-        ImGui.Text("Name: " + questName);
-        ImGui.Text("Expansion: " + quest.Expansion.Value.Name.ToImGuiString());
+        ImGui.Text(Loc.T("Name: ") + questName);
+        ImGui.Text(Loc.T("Expansion: ") + quest.Expansion.Value.Name.ToImGuiString());
         if (quest.BeastTribe.RowId != 0)
         {
-            ImGui.Text("Allied Society: " + quest.BeastTribe.Value.Name.ToImGuiString());
+            ImGui.Text(Loc.T("Allied Society: ") + quest.BeastTribe.Value.Name.ToImGuiString());
         }
         if (quest.Festival.RowId != 0 && _festivalNames.ContainsKey(quest.Festival.RowId))
         {
@@ -67,8 +67,8 @@ public class ItemQuestSourceRenderer : ItemInfoRenderer<ItemQuestSource>
             ImGui.PopTextWrapPos();
         }
 
-        DrawItems("Required Items: ", asSource.CostItems);
-        DrawItems("Rewards: ", asSource.RewardItems);
+        DrawItems(Loc.T("Required Items: "), asSource.CostItems);
+        DrawItems(Loc.T("Rewards: "), asSource.RewardItems);
     };
 
     public override Func<ItemSource, string> GetName => source =>

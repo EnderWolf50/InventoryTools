@@ -18,7 +18,7 @@ public class ItemGcExpertDeliverySourceRenderer : ItemInfoRenderer<ItemGCExpertD
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.GCExpertDelivery;
-    public override string SingularName => "Grand Company Expert Delivery";
+    public override string SingularName => Loc.T("Grand Company Expert Delivery");
     public override string HelpText => "Can the item be handed in for 'Expert Delivery' at your grand company?";
     public override bool ShouldGroup => false;
 
@@ -26,7 +26,7 @@ public class ItemGcExpertDeliverySourceRenderer : ItemInfoRenderer<ItemGCExpertD
     {
         var asSource = AsSource(source);
         var sealsRewarded = asSource.SealsRewarded;
-        ImGui.Text("Seals rewarded: " + sealsRewarded);
+        ImGui.Text(Loc.T("Seals rewarded: ") + sealsRewarded);
     };
 
     public override Func<ItemSource, string> GetName => _ =>

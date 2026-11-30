@@ -29,9 +29,9 @@ public class SourceIconGroupingSetting : Setting<Dictionary<Type, bool>?>
         _sourceRenderers = itemInfoRenderers.Where(c => c.RendererType == RendererType.Source).ToDictionary(c => c.ItemSourceType, c => c);
         _choices = new Dictionary<SourceIconGrouping, string>()
         {
-            {SourceIconGrouping.Default, "Default"},
-            {SourceIconGrouping.Grouped, "Grouped"},
-            {SourceIconGrouping.Ungrouped, "Ungrouped"}
+            {SourceIconGrouping.Default, Loc.T("Default")},
+            {SourceIconGrouping.Grouped, Loc.T("Grouped")},
+            {SourceIconGrouping.Ungrouped, Loc.T("Ungrouped")}
         };
     }
 
@@ -110,11 +110,11 @@ public class SourceIconGroupingSetting : Setting<Dictionary<Type, bool>?>
                 }
 
                 ImGui.SameLine();
-                ImGuiService.HelpMarker(HelpText, Image, ImageSize);
+                ImGuiService.HelpMarker(Loc.T(HelpText), Image, ImageSize);
                 if (disableReset != true && hasValueSet)
                 {
                     ImGui.SameLine();
-                    if (ImGui.Button("Reset##Reset"))
+                    if (ImGui.Button(Loc.T("Reset##Reset")))
                     {
                         currentSettings.Remove(sourceRenderer.Key);
                         UpdateFilterConfiguration(configuration, currentSettings);

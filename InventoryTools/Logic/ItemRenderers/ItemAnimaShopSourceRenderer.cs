@@ -49,8 +49,8 @@ public class ItemAnimaShopSourceRenderer : ItemInfoRenderer<ItemAnimaShopSource>
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.AnimaShop;
-    public override string SingularName => "Anima Shop";
-    public override string PluralName => "Anima Shops";
+    public override string SingularName => Loc.T("Anima Shop");
+    public override string PluralName => Loc.T("Anima Shops");
     public override string HelpText => "Can the item be purchased from a anima currency shop?";
     public override bool ShouldGroup => true;
 
@@ -66,9 +66,9 @@ public class ItemAnimaShopSourceRenderer : ItemInfoRenderer<ItemAnimaShopSource>
     {
         var asSource = AsSource(source);
 
-        ImGui.Text($"Shop: {asSource.Shop.Name}");
+        ImGui.Text(Loc.F("Shop: {0}", asSource.Shop.Name));
 
-        ImGui.Text("Rewards:");
+        ImGui.Text(Loc.T("Rewards:"));
         using (ImRaii.PushIndent())
         {
             foreach (var reward in asSource.ShopListing.Rewards)
@@ -87,7 +87,7 @@ public class ItemAnimaShopSourceRenderer : ItemInfoRenderer<ItemAnimaShopSource>
                 }
             }
         }
-        ImGui.Text("Costs:");
+        ImGui.Text(Loc.T("Costs:"));
         using (ImRaii.PushIndent())
         {
             foreach (var cost in asSource.ShopListing.Costs)
@@ -128,6 +128,6 @@ public class ItemAnimaShopSourceRenderer : ItemInfoRenderer<ItemAnimaShopSource>
         var description = $"{asSource.Shop.Name}";
         var rewards = string.Join(", ", asSource.ShopListing.Rewards.Select(c => c.Item.NameString + " x " + c.Count + ""));
         var costs = string.Join(", ", asSource.ShopListing.Costs.Select(c => c.Item.NameString + " x " + c.Count + ""));
-        return $"{description} ({rewards}) for ({costs})";
+        return Loc.F("{0} ({1}) for ({2})", description, rewards, costs);
     };
 }

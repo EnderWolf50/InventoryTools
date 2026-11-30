@@ -19,7 +19,7 @@ public class ItemFurnitureSourceRenderer : ItemInfoRenderer<ItemFurnitureSource>
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.FurnitureItem;
-    public override string SingularName => "Interior Furniture";
+    public override string SingularName => Loc.T("Interior Furniture");
     public override string HelpText => "Can the item be placed inside houses?";
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory>? Categories => [ItemInfoRenderCategory.House];
@@ -27,8 +27,8 @@ public class ItemFurnitureSourceRenderer : ItemInfoRenderer<ItemFurnitureSource>
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = AsSource(source);
-        ImGui.Text($"Category: {asSource.FurnitureCatalogItemList.ValueNullable?.Category.Value.Category.ExtractText() ?? "N/A"}");
-        ImGui.Text($"Patch Added: {asSource.FurnitureCatalogItemList.ValueNullable?.Patch.ToString() ?? "N/A"}");
+        ImGui.Text(Loc.F("Category: {0}", asSource.FurnitureCatalogItemList.ValueNullable?.Category.Value.Category.ExtractText() ?? Loc.T("N/A")));
+        ImGui.Text(Loc.F("Patch Added: {0}", asSource.FurnitureCatalogItemList.ValueNullable?.Patch.ToString() ?? Loc.T("N/A")));
     };
 
     public override Func<ItemSource, string> GetName => source =>
@@ -40,6 +40,6 @@ public class ItemFurnitureSourceRenderer : ItemInfoRenderer<ItemFurnitureSource>
     public override Func<ItemSource, string> GetDescription => source =>
     {
         var asSource = AsSource(source);
-        return "Can be placed inside a house.";
+        return Loc.T("Can be placed inside a house.");
     };
 }

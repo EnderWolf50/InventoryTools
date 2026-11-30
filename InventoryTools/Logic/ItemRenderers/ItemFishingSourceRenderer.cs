@@ -27,7 +27,7 @@ public class ItemFishingSourceRenderer : ItemInfoRenderer<ItemFishingSource>
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.Fishing;
     public override string HelpText => "Can the item be gathered via fishing?";
-    public override string SingularName => "Fishing";
+    public override string SingularName => Loc.T("Fishing");
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Gathering, ItemInfoRenderCategory.Fishing];
 
@@ -36,7 +36,7 @@ public class ItemFishingSourceRenderer : ItemInfoRenderer<ItemFishingSource>
         var asSources = AsSource(sources);
 
         var level = asSources.First().FishParameter.Base.GatheringItemLevel.Value.GatheringItemLevel;
-        ImGui.Text("Level:" + (level == 0 ? "N/A" : level));
+        ImGui.Text(Loc.T("Level:") + (level == 0 ? Loc.T("N/A") : level));
 
         DrawMaps(sources);
     };
@@ -46,7 +46,7 @@ public class ItemFishingSourceRenderer : ItemInfoRenderer<ItemFishingSource>
         var asSource = AsSource(source);
 
         var level = asSource.FishParameter.Base.GatheringItemLevel.Value.GatheringItemLevel;
-        ImGui.Text("Level:" + (level == 0 ? "N/A" : level));
+        ImGui.Text(Loc.T("Level:") + (level == 0 ? Loc.T("N/A") : level));
 
         DrawMaps(source);
     };
@@ -65,6 +65,6 @@ public class ItemFishingSourceRenderer : ItemInfoRenderer<ItemFishingSource>
         var level = asSource.FishParameter.Base.GatheringItemLevel.Value.GatheringItemLevel;
         var fishingType = asSource.FishParameter.FishRecordType;
 
-        return $"Level {(level == 0 ? "N/A" : level)} {fishingType} spot";
+        return Loc.F("Level {0} {1} spot", (level == 0 ? Loc.T("N/A") : level), fishingType);
     };
 }

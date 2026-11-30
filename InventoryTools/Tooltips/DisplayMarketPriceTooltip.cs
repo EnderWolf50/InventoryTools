@@ -89,21 +89,21 @@ public class DisplayMarketPriceTooltip : BaseTooltip
                             var marketData = _marketCache.GetPricing((uint)hoverItemId, activeCharacter.WorldId, false);
                             if (marketData != null)
                             {
-                                textLines.Add("Market Board Data:\n");
+                                textLines.Add(Loc.T("Market Board Data:\n"));
                                 if (Configuration.TooltipDisplayMarketAveragePrice)
                                 {
                                     textLines.Add(
-                                        $"{indentation}Average Price: {Math.Round(marketData.AveragePriceNq, 0)}\n");
+                                        Loc.F("{0}Average Price: {1}\n", indentation, Math.Round(marketData.AveragePriceNq, 0)));
                                     textLines.Add(
-                                        $"{indentation}Average Price (HQ): {Math.Round(marketData.AveragePriceHq, 0)}\n");
+                                        Loc.F("{0}Average Price (HQ): {1}\n", indentation, Math.Round(marketData.AveragePriceHq, 0)));
                                 }
 
                                 if (Configuration.TooltipDisplayMarketLowestPrice)
                                 {
                                     textLines.Add(
-                                        $"{indentation}Minimum Price: {Math.Round(marketData.MinPriceNq, 0)}\n");
+                                        Loc.F("{0}Minimum Price: {1}\n", indentation, Math.Round(marketData.MinPriceNq, 0)));
                                     textLines.Add(
-                                        $"{indentation}Minimum Price (HQ): {Math.Round(marketData.MinPriceHq, 0)}\n");
+                                        Loc.F("{0}Minimum Price (HQ): {1}\n", indentation, Math.Round(marketData.MinPriceHq, 0)));
                                 }
                             }
                         }

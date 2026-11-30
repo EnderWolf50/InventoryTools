@@ -52,7 +52,7 @@ namespace InventoryTools.Logic.Filters
         {
             (string, string?) GetColumnDetails(ColumnConfiguration c)
             {
-                return (c.Name ?? c.Column.Name, c.Column.HelpText);
+                return (c.Name ?? Loc.T(c.Column.Name), c.Column.HelpText);
             }
 
             return (configuration.Columns ?? new List<ColumnConfiguration>()).ToDictionary(c => c, GetColumnDetails);
@@ -154,7 +154,7 @@ namespace InventoryTools.Logic.Filters
             if (item.Key.Name != null)
             {
                 ImGui.SameLine();
-                ImGuiService.HelpMarker("Original Column Name: " + item.Key.Column.Name);
+                ImGuiService.HelpMarker(Loc.T("Original Column Name: ") + item.Key.Column.Name);
             }
         }
 
@@ -162,7 +162,7 @@ namespace InventoryTools.Logic.Filters
         {
             base.DrawButtons(configuration, item, index);
             ImGui.SameLine();
-            if (ImGui.Button("Edit##Column" + index))
+            if (ImGui.Button(Loc.T("Edit##Column") + index))
             {
                 EditItem(configuration, item.Key);
             }
@@ -191,7 +191,7 @@ namespace InventoryTools.Logic.Filters
                     var groupedItems = GetGroupedItems(configuration);
                     if (_selectedColumnKey == "")
                     {
-                        ImGui.Text("Add Column");
+                        ImGui.Text(Loc.T("Add Column"));
                         ImGui.Separator();
                         var searchString = SearchString;
                         ImGui.InputText("##ItemSearch", ref searchString, 50);
@@ -203,7 +203,7 @@ namespace InventoryTools.Logic.Filters
                         ImGui.Separator();
                         if (_searchString == "")
                         {
-                            ImGui.TextUnformatted("Start typing to search...");
+                            ImGui.TextUnformatted(Loc.T("Start typing to search..."));
                         }
 
                         ImGui.Separator();
@@ -243,7 +243,7 @@ namespace InventoryTools.Logic.Filters
                                         pushColor = ImRaii.PushColor(ImGuiCol.Text, ImGuiColors.HealerGreen);
                                     }
 
-                                    if (ImGui.Selectable(column.Value.Name))
+                                    if (ImGui.Selectable(Loc.T(column.Value.Name)))
                                     {
                                         if (_selectedColumn == column.Value)
                                         {
@@ -259,14 +259,14 @@ namespace InventoryTools.Logic.Filters
                                     {
                                         ImGui.SameLine();
                                         ImGui.Image(ImGuiService.GetIconTexture(Icons.SproutIcon).Handle, new Vector2(16,16));
-                                        ImGuiUtil.HoverTooltip("Default Column");
+                                        ImGuiUtil.HoverTooltip(Loc.T("Default Column"));
                                     }
 
                                     if (column.Value.IsConfigurable)
                                     {
                                         ImGui.SameLine();
                                         ImGui.Image(ImGuiService.GetIconTexture(Icons.WrenchIcon).Handle, new Vector2(16,16));
-                                        ImGuiUtil.HoverTooltip("Configurable");
+                                        ImGuiUtil.HoverTooltip(Loc.T("Configurable"));
                                     }
 
                                     if (pushColor != null)
@@ -280,7 +280,7 @@ namespace InventoryTools.Logic.Filters
                                         ImGui.PushTextWrapPos();
                                         ImGui.Text(column.Value.HelpText);
                                         ImGui.PopTextWrapPos();
-                                        if (ImGui.Button("Add"))
+                                        if (ImGui.Button(Loc.T("Add")))
                                         {
                                             _selectedColumnName = column.Value.Name;
                                             _selectedColumnHelp = column.Value.HelpText;
@@ -299,14 +299,14 @@ namespace InventoryTools.Logic.Filters
                     if (_selectedColumnKey != "")
                     {
                         string customName = _customName;
-                        ImGui.Text(_selectedColumnName);
+                        ImGui.Text(Loc.T(_selectedColumnName));
                         ImGui.Separator();
                         ImGui.PushTextWrapPos();
                         ImGui.Text(_selectedColumnHelp);
                         ImGui.PopTextWrapPos();
                         ImGui.Separator();
                         ImGui.SetNextItemWidth(LabelSize);
-                        ImGui.LabelText("##" + Key + "Custom", "Custom Column Name: ");
+                        ImGui.LabelText("##" + Key + "Custom", Loc.T("Custom Column Name: "));
                         ImGui.SetNextItemWidth(InputSize);
                         ImGui.SameLine();
                         if (ImGui.InputTextWithHint("##CustomColumnName", _selectedColumnName, ref customName, 100,
@@ -317,7 +317,7 @@ namespace InventoryTools.Logic.Filters
 
                         string exportName = _exportName;
                         ImGui.SetNextItemWidth(LabelSize);
-                        ImGui.LabelText("##" + Key + "Export", "Custom Export Name: ");
+                        ImGui.LabelText("##" + Key + "Export", Loc.T("Custom Export Name: "));
                         ImGui.SetNextItemWidth(InputSize);
                         ImGui.SameLine();
                         if (ImGui.InputTextWithHint("##CustomExportName", _selectedColumnName, ref exportName, 100,
@@ -338,7 +338,7 @@ namespace InventoryTools.Logic.Filters
                         ImGui.NewLine();
                         ImGui.SetCursorPosX(posX - ImGui.GetStyle().ItemSpacing.X - 40);
                         posX = ImGui.GetCursorPosX();
-                        if (ImGui.Button(_editMode ? "Save" : "Add", new Vector2(40, 20)))
+                        if (ImGui.Button(_editMode ? Loc.T("Save") : Loc.T("Add"), new Vector2(40, 20)))
                         {
                             if (_editMode)
                             {
@@ -370,7 +370,7 @@ namespace InventoryTools.Logic.Filters
                         }
                         ImGui.SameLine();
                         ImGui.SetCursorPosX(posX - ImGui.GetStyle().ItemSpacing.X - 50);
-                        if (ImGui.Button("Cancel", new Vector2(50, 20)))
+                        if (ImGui.Button(Loc.T("Cancel"), new Vector2(50, 20)))
                         {
                             _selectedColumnName = "";
                             _selectedColumnKey = "";
@@ -390,8 +390,8 @@ namespace InventoryTools.Logic.Filters
             {
                 if (table.Success)
                 {
-                    ImGui.Text("Current Columns:");
-                    var text = "Add Missing Default. Columns";
+                    ImGui.Text(Loc.T("Current Columns:"));
+                    var text = Loc.T("Add Missing Default. Columns");
                     var textSize = ImGui.CalcTextSize(text);
                     ImGui.SameLine();
                     ImGui.SetCursorPosX(ImGui.GetCursorPosX() + ImGui.GetContentRegionAvail().X - textSize.X - 5);

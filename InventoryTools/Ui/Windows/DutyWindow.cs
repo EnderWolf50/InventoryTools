@@ -85,7 +85,7 @@ namespace InventoryTools.Ui
             }
             else
             {
-                WindowName = "Invalid Duty";
+                WindowName = Loc.T("Invalid Duty");
                 Key = "cfcid_unknown";
                 DungeonChestItems = new HashSet<uint>();
             }

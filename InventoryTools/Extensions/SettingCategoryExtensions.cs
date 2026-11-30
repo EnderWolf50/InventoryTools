@@ -9,39 +9,39 @@ namespace InventoryTools.Extensions
             switch (settingCategory)
             {
                 case SettingCategory.General:
-                    return "General";
+                    return Loc.T("General");
                 case SettingCategory.Visuals:
-                    return "Visuals";
+                    return Loc.T("Visuals");
                 case SettingCategory.MarketBoard:
-                    return "Marketboard";
+                    return Loc.T("Marketboard");
                 case SettingCategory.CraftOverlay:
-                    return "Craft Overlay";
+                    return Loc.T("Craft Overlay");
                 case SettingCategory.CraftTracker:
-                    return "Craft Tracker (Legacy)";
+                    return Loc.T("Craft Tracker (Legacy)");
                 case SettingCategory.ToolTips:
-                    return "Tooltips";
+                    return Loc.T("Tooltips");
                 case SettingCategory.Hotkeys:
-                    return "Hotkeys";
+                    return Loc.T("Hotkeys");
                 case SettingCategory.History:
-                    return "History";
+                    return Loc.T("History");
                 case SettingCategory.Windows:
-                    return "Windows";
+                    return Loc.T("Windows");
                 case SettingCategory.Lists:
-                    return "Lists";
+                    return Loc.T("Lists");
                 case SettingCategory.ContextMenu:
-                    return "Context Menu";
+                    return Loc.T("Context Menu");
                 case SettingCategory.MobSpawnTracker:
-                    return "Mob Spawn Tracker";
+                    return Loc.T("Mob Spawn Tracker");
                 case SettingCategory.TitleMenuButtons:
-                    return "Title Menu Button";
+                    return Loc.T("Title Menu Button");
                 case SettingCategory.AutoSave:
-                    return "Auto Save";
+                    return Loc.T("Auto Save");
                 case SettingCategory.Items:
-                    return "Items";
+                    return Loc.T("Items");
                 case SettingCategory.Highlighting:
-                    return "Highlighting";
+                    return Loc.T("Highlighting");
                 case SettingCategory.EquipmentRecommendation:
-                    return "Equipment Recommendations";
+                    return Loc.T("Equipment Recommendations");
             }
             return settingCategory.ToString();
         }

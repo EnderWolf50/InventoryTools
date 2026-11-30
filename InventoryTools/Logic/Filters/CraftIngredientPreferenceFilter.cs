@@ -38,7 +38,7 @@ public class CraftIngredientPreferenceFilter : SortedListFilter<(IngredientPrefe
                 }
                 else
                 {
-                    itemName = " (Unknown Item)";
+                    itemName = Loc.T(" (Unknown Item)");
                 }
             }
             return (c.Item1.FormattedName() + itemName, null);
@@ -134,14 +134,14 @@ public class CraftIngredientPreferenceFilter : SortedListFilter<(IngredientPrefe
 
         var currentAddColumn = "";
         ImGui.SetNextItemWidth(LabelSize);
-        ImGui.LabelText("##" + Key + "Label", "Add new preference: ");
+        ImGui.LabelText("##" + Key + "Label", Loc.T("Add new preference: "));
         ImGui.SameLine();
         var currentValue = CurrentValue(configuration);
         using (var combo = ImRaii.Combo("##Add" + Key, currentAddColumn, ImGuiComboFlags.HeightLarge))
         {
             if (combo.Success)
             {
-                if (ImGui.Selectable("None", false))
+                if (ImGui.Selectable(Loc.T("None"), false))
                 {
                 }
                 foreach (var preferenceType in _preferenceTypes.Where(c => !currentValue.ContainsKey((c, null))))
@@ -155,7 +155,7 @@ public class CraftIngredientPreferenceFilter : SortedListFilter<(IngredientPrefe
             }
         }
         ImGui.SetNextItemWidth(LabelSize);
-        ImGui.LabelText("##" + Key + "Label", "Add new item preference: ");
+        ImGui.LabelText("##" + Key + "Label", Loc.T("Add new item preference: "));
         ImGui.SameLine();
         var currentAddItem = "";
         using (var combo = ImRaii.Combo("##AddItem" + Key, currentAddItem, ImGuiComboFlags.HeightLarge))
@@ -172,7 +172,7 @@ public class CraftIngredientPreferenceFilter : SortedListFilter<(IngredientPrefe
                 ImGui.Separator();
                 if (_searchString == "")
                 {
-                    ImGui.TextUnformatted("Start typing to search...");
+                    ImGui.TextUnformatted(Loc.T("Start typing to search..."));
                 }
                 foreach (var item in SearchItems.Where(c => !currentValue.ContainsKey((IngredientPreferenceType.Item, c.RowId))))
                 {

@@ -18,8 +18,8 @@ public class ItemCustomDeliverySourceRenderer : ItemInfoRenderer<ItemCustomDeliv
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.CustomDelivery;
-    public override string SingularName => "Custom Delivery";
-    public override string PluralName => "Custom Deliveries";
+    public override string SingularName => Loc.T("Custom Delivery");
+    public override string PluralName => Loc.T("Custom Deliveries");
     public override string HelpText => "Can the item be delivered in a custom delivery quest?";
     public override bool ShouldGroup => false;
 
@@ -32,14 +32,14 @@ public class ItemCustomDeliverySourceRenderer : ItemInfoRenderer<ItemCustomDeliv
             var collectabilityLow = asSource.SupplyRow.Base.CollectabilityLow;
             var collectabilityMid = asSource.SupplyRow.Base.CollectabilityMid;
             var collectabilityHigh = asSource.SupplyRow.Base.CollectabilityHigh;
-            ImGui.Text("NPC: " + eNpcResident.Value.Singular.ExtractText());
-            ImGui.Text("Collectability (Low): " + collectabilityLow);
-            ImGui.Text("Collectability (Mid): " + collectabilityMid);
-            ImGui.Text("Collectability (High): " + collectabilityHigh);
+            ImGui.Text(Loc.T("NPC: ") + eNpcResident.Value.Singular.ExtractText());
+            ImGui.Text(Loc.T("Collectability (Low): ") + collectabilityLow);
+            ImGui.Text(Loc.T("Collectability (Mid): ") + collectabilityMid);
+            ImGui.Text(Loc.T("Collectability (High): ") + collectabilityHigh);
         }
         else
         {
-            ImGui.Text("Unknown Npc");
+            ImGui.Text(Loc.T("Unknown Npc"));
         }
     };
 
@@ -69,6 +69,6 @@ public class ItemCustomDeliverySourceRenderer : ItemInfoRenderer<ItemCustomDeliv
             return $"{eNpcResident.Value.Singular.ExtractText()} ({collectabilityLow}, {collectabilityMid}, {collectabilityHigh})";
         }
 
-        return "Unknown NPC";
+        return Loc.T("Unknown NPC");
     };
 }

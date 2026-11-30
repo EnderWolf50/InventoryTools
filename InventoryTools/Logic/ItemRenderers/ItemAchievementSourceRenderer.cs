@@ -18,9 +18,9 @@ public class ItemAchievementSourceRenderer : ItemInfoRenderer<ItemAchievementSou
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.Achievement;
-    public override string SingularName => "Achievement";
+    public override string SingularName => Loc.T("Achievement");
 
-    public override string? PluralName => "Achievements";
+    public override string? PluralName => Loc.T("Achievements");
     public override string HelpText => "Can the item be earned via an achievement?";
     public override bool ShouldGroup => true;
 

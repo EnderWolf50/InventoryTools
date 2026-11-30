@@ -34,32 +34,32 @@ public class InventoryScopePicker
         var scopeName = "";
         if (scope.Mode == InventorySearchScopeMode.Invert)
         {
-            scopeName += "Exclude ";
+            scopeName += Loc.T("Exclude ");
         }
         if (scope.CharacterId != null && scope.CharacterId != 0)
         {
             var character = _characterMonitor.GetCharacterById(scope.CharacterId.Value);
-            scopeName += character?.FormattedName ?? "Unknown Character";
+            scopeName += character?.FormattedName ?? Loc.T("Unknown Character");
         }
         if (scope.ActiveCharacter != null)
         {
-            scopeName += "Active Character";
+            scopeName += Loc.T("Active Character");
         }
 
         if (scope.WorldId != null && scope.WorldId != 0)
         {
             var world = _worldSheet.GetRowOrDefault(scope.WorldId.Value);
-            scopeName += world?.Name.ExtractText() ?? "Unknown World";
+            scopeName += world?.Name.ExtractText() ?? Loc.T("Unknown World");
         }
 
         if (scopeName == "")
         {
-            scopeName = "All";
+            scopeName = Loc.T("All");
         }
 
         if (scope.Invert)
         {
-            scopeName += " (Invert)";
+            scopeName += Loc.T(" (Invert)");
         }
 
         return scopeName;
@@ -129,7 +129,7 @@ public class InventoryScopePicker
                     {
                         foreach (var characterType in searchScope.CharacterTypes)
                         {
-                            ImGui.Text(characterType.FormattedName() + " (All Inventories)");
+                            ImGui.Text(characterType.FormattedName() + Loc.T(" (All Inventories)"));
                         }
                     }
                 }
@@ -149,7 +149,7 @@ public class InventoryScopePicker
         {
             if (combo)
             {
-                ImGui.Text("Inventory Scope Editor");
+                ImGui.Text(Loc.T("Inventory Scope Editor"));
                 using(var child = ImRaii.Child("selected", new Vector2(200, 0) * ImGui.GetIO().FontGlobalScale , true, ImGuiWindowFlags.NoScrollbar))
                 {
                     if (child)
@@ -160,7 +160,7 @@ public class InventoryScopePicker
                             {
                                 if (searchScopes.Count == 0)
                                 {
-                                    ImGui.TextWrapped("No scopes defined yet. Press add to start.");
+                                    ImGui.TextWrapped(Loc.T("No scopes defined yet. Press add to start."));
                                 }
 
                                 for (var index = 0; index < searchScopes.Count; index++)
@@ -202,14 +202,14 @@ public class InventoryScopePicker
                         {
                             if (commandBar)
                             {
-                                if (ImGui.Button("Add"))
+                                if (ImGui.Button(Loc.T("Add")))
                                 {
                                     _selectedScope = new InventorySearchScope();
                                     searchScopes.Add(_selectedScope);
                                     changed = true;
                                 }
                                 ImGui.SameLine();
-                                if (ImGui.Button("Save"))
+                                if (ImGui.Button(Loc.T("Save")))
                                 {
                                     ImGui.CloseCurrentPopup();
                                 }
@@ -223,9 +223,9 @@ public class InventoryScopePicker
                 {
                     if (_selectedScope == null)
                     {
-                        ImGui.TextWrapped("The inventory scope editor allows you define which inventories you want to search across.");
-                        ImGui.TextWrapped("By default, every inventory Allagan Tools knows about is searched.");
-                        ImGui.TextWrapped("By providing a set of scopes, you are narrowing down which inventories are displayed.");
+                        ImGui.TextWrapped(Loc.T("The inventory scope editor allows you define which inventories you want to search across."));
+                        ImGui.TextWrapped(Loc.T("By default, every inventory Allagan Tools knows about is searched."));
+                        ImGui.TextWrapped(Loc.T("By providing a set of scopes, you are narrowing down which inventories are displayed."));
                     }
                     else
                     {
@@ -238,29 +238,29 @@ public class InventoryScopePicker
                                     var isCharacter = _selectedScope.CharacterId != null;
                                     var isWorld = _selectedScope.WorldId != null;
                                     var isActiveCharacter = _selectedScope.ActiveCharacter != null;
-                                    ImGui.Text("Search Scope:");
+                                    ImGui.Text(Loc.T("Search Scope:"));
                                     ImGui.Separator();
-                                    if (ImGui.RadioButton("All",!isCharacter && !isWorld && !isActiveCharacter))
+                                    if (ImGui.RadioButton(Loc.T("All"),!isCharacter && !isWorld && !isActiveCharacter))
                                     {
                                         _selectedScope.Reset();
                                     }
                                     ImGui.SameLine();
-                                    _imGuiService.HelpMarker("Match against all inventories");
+                                    _imGuiService.HelpMarker(Loc.T("Match against all inventories"));
                                     ImGui.NewLine();
 
-                                    if (ImGui.RadioButton("Character",isCharacter))
+                                    if (ImGui.RadioButton(Loc.T("Character"),isCharacter))
                                     {
                                         _selectedScope.Reset();
                                         _selectedScope.CharacterId = 0;
                                     }
                                     ImGui.SameLine();
-                                    _imGuiService.HelpMarker("Match against a specific character(player character, retainer, free company, etc)");
+                                    _imGuiService.HelpMarker(Loc.T("Match against a specific character(player character, retainer, free company, etc)"));
 
                                     if (_selectedScope.CharacterId != null)
                                     {
                                         var selectedCharacter = _characterMonitor.GetCharacterById(_selectedScope.CharacterId.Value);
                                         using (var characterSelector = ImRaii.Combo("##character",
-                                                   selectedCharacter?.FormattedName ?? "Select Character"))
+                                                   selectedCharacter?.FormattedName ?? Loc.T("Select Character")))
                                         {
                                             if (characterSelector)
                                             {
@@ -283,27 +283,27 @@ public class InventoryScopePicker
                                         }
                                     }
                                     ImGui.NewLine();
-                                    if (ImGui.RadioButton("Active Character",isActiveCharacter))
+                                    if (ImGui.RadioButton(Loc.T("Active Character"),isActiveCharacter))
                                     {
                                         _selectedScope.Reset();
                                         _selectedScope.ActiveCharacter = true;
                                     }
                                     ImGui.SameLine();
-                                    _imGuiService.HelpMarker("Match against the currently logged in character. This includes all retainers/free companies/etc owned by the character. Use categories or character types to filter down further.");
+                                    _imGuiService.HelpMarker(Loc.T("Match against the currently logged in character. This includes all retainers/free companies/etc owned by the character. Use categories or character types to filter down further."));
                                     ImGui.NewLine();
 
-                                    if (ImGui.RadioButton("World",isWorld))
+                                    if (ImGui.RadioButton(Loc.T("World"),isWorld))
                                     {
                                         _selectedScope.Reset();
                                         _selectedScope.WorldId = 0;
                                     }
                                     ImGui.SameLine();
-                                    _imGuiService.HelpMarker("Match against a specific world");
+                                    _imGuiService.HelpMarker(Loc.T("Match against a specific world"));
                                     if (_selectedScope.WorldId != null)
                                     {
                                         var selectedWorld = _selectedScope.WorldId == 0 ? null : _worldSheet.GetRowOrDefault(_selectedScope.WorldId.Value);
                                         using (var worldSelector = ImRaii.Combo("##world",
-                                                   selectedWorld?.Name.ExtractText() ?? "Select World"))
+                                                   selectedWorld?.Name.ExtractText() ?? Loc.T("Select World")))
                                         {
                                             if (worldSelector)
                                             {
@@ -327,10 +327,10 @@ public class InventoryScopePicker
                                     }
                                     else
                                     {
-                                        categoryPreview = "Select categories";
+                                        categoryPreview = Loc.T("Select categories");
                                     }
 
-                                    ImGui.LabelText("##categories", "Inventory Categories: ");
+                                    ImGui.LabelText("##categories", Loc.T("Inventory Categories: "));
                                     using (var categorySelector = ImRaii.Combo("##categories",categoryPreview))
                                     {
                                         if (categorySelector)
@@ -374,7 +374,7 @@ public class InventoryScopePicker
                                     }
 
                                     ImGui.SameLine();
-                                    _imGuiService.HelpMarker("When a category is selected, only items from this category will be shown. Select an item again to unselect it.");
+                                    _imGuiService.HelpMarker(Loc.T("When a category is selected, only items from this category will be shown. Select an item again to unselect it."));
 
                                     if (_selectedScope.CharacterId == null)
                                     {
@@ -386,10 +386,10 @@ public class InventoryScopePicker
                                         }
                                         else
                                         {
-                                            characterTypesPreview = "Select character types";
+                                            characterTypesPreview = Loc.T("Select character types");
                                         }
 
-                                        ImGui.LabelText("##characterTypesLabel", "Character Types: ");
+                                        ImGui.LabelText("##characterTypesLabel", Loc.T("Character Types: "));
                                         using (var characterTypeSelector =
                                                ImRaii.Combo("##characterTypes", characterTypesPreview))
                                         {
@@ -426,20 +426,20 @@ public class InventoryScopePicker
                                             }
                                         }
                                         ImGui.SameLine();
-                                        _imGuiService.HelpMarker("When 'All' or 'World' is selected, choose the types of characters you want to filter against. Select an item again to unselect it.");
+                                        _imGuiService.HelpMarker(Loc.T("When 'All' or 'World' is selected, choose the types of characters you want to filter against. Select an item again to unselect it."));
                                     }
 
                                     ImGui.Separator();
                                     ImGui.NewLine();
                                     var invert = _selectedScope.Invert;
-                                    if (ImGui.Checkbox("Invert", ref invert))
+                                    if (ImGui.Checkbox(Loc.T("Invert"), ref invert))
                                     {
                                         _selectedScope.Invert = invert;
                                         changed = true;
                                     }
 
                                     ImGui.SameLine();
-                                    _imGuiService.HelpMarker("When checked, match against the opposite of what is selected.");
+                                    _imGuiService.HelpMarker(Loc.T("When checked, match against the opposite of what is selected."));
                                 }
                             }
 
@@ -447,13 +447,13 @@ public class InventoryScopePicker
                             {
                                 if (commandBar)
                                 {
-                                    if (ImGui.Button("Save"))
+                                    if (ImGui.Button(Loc.T("Save")))
                                     {
                                         _selectedScope = null;
                                         changed = true;
                                     }
                                     ImGui.SameLine();
-                                    if (ImGui.Button("Delete"))
+                                    if (ImGui.Button(Loc.T("Delete")))
                                     {
                                         searchScopes.Remove(_selectedScope);
                                         _selectedScope = null;

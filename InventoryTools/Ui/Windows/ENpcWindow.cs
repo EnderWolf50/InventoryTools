@@ -56,7 +56,7 @@ namespace InventoryTools.Ui
             }
             else
             {
-                WindowName = "Invalid NPC";
+                WindowName = Loc.T("Invalid NPC");
                 Key = "enpc_unknown";
             }
         }

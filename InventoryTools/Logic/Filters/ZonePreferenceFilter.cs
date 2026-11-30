@@ -34,7 +34,7 @@ public class ZonePreferenceFilter : SortedListFilter<uint, uint>
             }
             else
             {
-                itemName = " (Unknown Item)";
+                itemName = Loc.T(" (Unknown Item)");
             }
             return (itemName, null);
         }
@@ -122,7 +122,7 @@ public class ZonePreferenceFilter : SortedListFilter<uint, uint>
 
         var currentValue = CurrentValue(configuration);
         ImGui.SetNextItemWidth(LabelSize);
-        ImGui.LabelText("##" + Key + "Label", "Add new zone: ");
+        ImGui.LabelText("##" + Key + "Label", Loc.T("Add new zone: "));
         ImGui.SameLine();
         var currentAddItem = "";
         using (var combo = ImRaii.Combo("##AddZone" + Key, currentAddItem, ImGuiComboFlags.HeightLarge))
@@ -139,7 +139,7 @@ public class ZonePreferenceFilter : SortedListFilter<uint, uint>
                 ImGui.Separator();
                 if (_searchString == "")
                 {
-                    ImGui.TextUnformatted("Start typing to search...");
+                    ImGui.TextUnformatted(Loc.T("Start typing to search..."));
                 }
                 foreach (var item in SearchTerritories.Where(c => !currentValue.ContainsKey(c.RowId)))
                 {

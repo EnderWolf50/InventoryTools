@@ -59,9 +59,9 @@ public class CraftCraftCompletionModeFilter : ChoiceFilter<CraftCompletionMode>
         switch (choice)
         {
             case(CraftCompletionMode.Delete):
-                return "Delete";
+                return Loc.T("Delete");
             case(CraftCompletionMode.DoNothing):
-                return "Do Nothing";
+                return Loc.T("Do Nothing");
         }
 
         return choice.ToString();

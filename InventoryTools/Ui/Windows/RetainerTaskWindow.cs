@@ -42,13 +42,13 @@ namespace InventoryTools.Ui
             if (RetainerTask != null)
             {
                 Key = "rt_" + retainerTaskId;
-                WindowName = "Allagan Tools - " + RetainerTask.FormattedName + " - Venture";
+                WindowName = "Allagan Tools - " + RetainerTask.FormattedName + Loc.T(" - Venture");
                 _drops = RetainerTask.Drops;
             }
             else
             {
                 Key = "rt_invalid";
-                WindowName = "Allagan Tools - Invalid Retainer Task";
+                WindowName = "Allagan Tools - " + Loc.T("Invalid Retainer Task");
                 _drops = new List<ItemRow>();
             }
         }

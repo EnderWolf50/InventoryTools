@@ -59,17 +59,17 @@ namespace InventoryTools.Logic.Filters
         {
             if (choice == FilterItemsRetainerEnum.No)
             {
-                return "No";
+                return Loc.T("No");
             }
 
             if (choice == FilterItemsRetainerEnum.Yes)
             {
-                return "Yes";
+                return Loc.T("Yes");
             }
 
             if (choice == FilterItemsRetainerEnum.Only)
             {
-                return "Only";
+                return Loc.T("Only");
             }
 
             return choice.ToString();

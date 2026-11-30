@@ -8,14 +8,14 @@ public static class FilterTypeExtensions
     {
         return filterType switch
         {
-            FilterType.None => "None",
-            FilterType.SearchFilter => "Search List",
-            FilterType.SortingFilter => "Sort List",
-            FilterType.GameItemFilter => "Game Item List",
-            FilterType.CraftFilter => "Craft List",
-            FilterType.HistoryFilter => "History List",
-            FilterType.CuratedList => "Curated List",
-            _ => "Unknown"
+            FilterType.None => Loc.T("None"),
+            FilterType.SearchFilter => Loc.T("Search List"),
+            FilterType.SortingFilter => Loc.T("Sort List"),
+            FilterType.GameItemFilter => Loc.T("Game Item List"),
+            FilterType.CraftFilter => Loc.T("Craft List"),
+            FilterType.HistoryFilter => Loc.T("History List"),
+            FilterType.CuratedList => Loc.T("Curated List"),
+            _ => Loc.T("Unknown")
         };
     }
 }

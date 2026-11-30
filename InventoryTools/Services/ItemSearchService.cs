@@ -99,11 +99,11 @@ public class ItemSearchService(MediatorService mediatorService, IClientState cli
 
         if (normalTotal == 0 && hqTotal == 0)
         {
-            searchResults.Add("No results found.");
+            searchResults.Add(Loc.T("No results found."));
         }
         else
         {
-            searchResults.Add($"Total: {(normalTotal != 0 ? normalTotal.ToString() :  "")}{(hqTotal != 0 ? "," + hqTotal + "\uE03c" : "")} found.");
+            searchResults.Add(Loc.F("Total: {0}{1} found.", (normalTotal != 0 ? normalTotal.ToString() :  ""), (hqTotal != 0 ? "," + hqTotal + "\uE03c" : "")));
         }
 
         stringBuilder.Append(String.Join("\n", searchResults));

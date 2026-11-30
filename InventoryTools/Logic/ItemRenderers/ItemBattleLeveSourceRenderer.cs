@@ -32,8 +32,8 @@ public class ItemBattleLeveSourceRenderer : ItemInfoRenderer<ItemBattleLeveSourc
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.BattleLeve;
-    public override string SingularName => "Battle Leve";
-    public override string PluralName => "Battle Leves";
+    public override string SingularName => Loc.T("Battle Leve");
+    public override string PluralName => Loc.T("Battle Leves");
     public override string HelpText => "Is this item obtained from a battle leve?";
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Leve];
@@ -41,13 +41,13 @@ public class ItemBattleLeveSourceRenderer : ItemInfoRenderer<ItemBattleLeveSourc
     {
         var asSource = AsSource(source);
         var leveRow = asSource.Leve.Value;
-        ImGui.TextUnformatted("Leve: " + leveRow.Name.ExtractText());
-        ImGui.TextUnformatted("Class: " + leveRow.ClassJobCategory.Value.Name.ExtractText());
-        ImGui.TextUnformatted("EXP Reward: " + asSource.ExpReward);
-        ImGui.TextUnformatted("Allowance Cost: " + leveRow.AllowanceCost);
-        ImGui.TextUnformatted("Loot Chance: " + asSource.LeveRewardItem.Value.ProbabilityPercent[asSource.RewardItemIndex] + "%");
+        ImGui.TextUnformatted(Loc.T("Leve: ") + leveRow.Name.ExtractText());
+        ImGui.TextUnformatted(Loc.T("Class: ") + leveRow.ClassJobCategory.Value.Name.ExtractText());
+        ImGui.TextUnformatted(Loc.T("EXP Reward: ") + asSource.ExpReward);
+        ImGui.TextUnformatted(Loc.T("Allowance Cost: ") + leveRow.AllowanceCost);
+        ImGui.TextUnformatted(Loc.T("Loot Chance: ") + asSource.LeveRewardItem.Value.ProbabilityPercent[asSource.RewardItemIndex] + "%");
 
-        DrawItems("Possible Reward Items: ", asSource.RewardItems);
+        DrawItems(Loc.T("Possible Reward Items: "), asSource.RewardItems);
         DrawMaps(asSource);
     };
 
@@ -64,6 +64,6 @@ public class ItemBattleLeveSourceRenderer : ItemInfoRenderer<ItemBattleLeveSourc
         var asSource = AsSource(source);
         var leveRow = asSource.Leve.Value;
         return
-            $"{leveRow.Name.ExtractText()} ({leveRow.ClassJobCategory.Value.Name.ExtractText()}) ({leveRow.ExpReward} xp) ({leveRow.AllowanceCost} allowances)";
+            Loc.F("{0} ({1}) ({2} xp) ({3} allowances)", leveRow.Name.ExtractText(), leveRow.ClassJobCategory.Value.Name.ExtractText(), leveRow.ExpReward, leveRow.AllowanceCost);
     };
 }

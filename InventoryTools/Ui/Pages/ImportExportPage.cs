@@ -37,11 +37,11 @@ namespace InventoryTools.Ui.Pages
 
         }
 
-        public override string Name { get; } =  "Import/Export";
+        public override string Name { get; } =  Loc.T("Import/Export");
         public override List<MessageBase>? Draw()
         {
             ImGui.PushID("ImportSection");
-            if (ImGui.CollapsingHeader("Export", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
+            if (ImGui.CollapsingHeader(Loc.T("Export"), ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
             {
                 var filterConfigurations = _listService.Lists;
                 ImGui.PushStyleVar(ImGuiStyleVar.CellPadding, new Vector2(5, 5) * ImGui.GetIO().FontGlobalScale);
@@ -54,15 +54,15 @@ namespace InventoryTools.Ui.Pages
                 {
                     if (table)
                     {
-                        ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)0);
-                        ImGui.TableSetupColumn("Type", ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)1);
+                        ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)0);
+                        ImGui.TableSetupColumn(Loc.T("Type"), ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)1);
                         ImGui.TableSetupColumn("", ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)2);
                         ImGui.TableHeadersRow();
                         if (filterConfigurations.Count == 0)
                         {
                             ImGui.TableNextRow();
                             ImGui.TableNextColumn();
-                            ImGui.TextUnformatted("No lists created yet!");
+                            ImGui.TextUnformatted(Loc.T("No lists created yet!"));
                             ImGui.TableNextColumn();
                             ImGui.TableNextColumn();
                         }
@@ -88,7 +88,7 @@ namespace InventoryTools.Ui.Pages
                             ImGui.TableNextColumn();
                             ImGui.TextUnformatted(filterConfiguration.FormattedFilterType);
                             ImGui.TableNextColumn();
-                            if (ImGui.SmallButton("Export Configuration##" + index))
+                            if (ImGui.SmallButton(Loc.T("Export Configuration##") + index))
                             {
                                 var base64 = _importExportService.ToBase64(filterConfiguration);
                                 _clipboardService.CopyToClipboard(base64);
@@ -101,22 +101,22 @@ namespace InventoryTools.Ui.Pages
                 ImGui.PopStyleVar();
             }
 
-            if (ImGui.CollapsingHeader("Import", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
+            if (ImGui.CollapsingHeader(Loc.T("Import"), ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
             {
                 var importData = ImportData;
-                if (ImGui.InputTextMultiline("Paste list here",ref importData, 10000, new Vector2(400, 200) * ImGui.GetIO().FontGlobalScale))
+                if (ImGui.InputTextMultiline(Loc.T("Paste list here"),ref importData, 10000, new Vector2(400, 200) * ImGui.GetIO().FontGlobalScale))
                 {
                     ImportData = importData;
                     ImportFailed = false;
                 }
 
-                if (ImGui.Button("Import##ImportBtn"))
+                if (ImGui.Button(Loc.T("Import##ImportBtn")))
                 {
                     if (ImportData == "")
                     {
                         ImportFailed = true;
                         FailedReason =
-                            "You must paste a list generated via the export function before pressing import.";
+                            Loc.T("You must paste a list generated via the export function before pressing import.");
                     }
                     else
                     {
@@ -130,14 +130,14 @@ namespace InventoryTools.Ui.Pages
                             {
                                 ImportFailed = true;
                                 FailedReason =
-                                    "Invalid data detected in import string. Please make sure this string is valid.";
+                                    Loc.T("Invalid data detected in import string. Please make sure this string is valid.");
                             }
                         }
                         catch (ListImportVersionException e)
                         {
                             ImportFailed = true;
                             FailedReason =
-                                $"This list is no longer valid. It's version is {(e.ImportingVersion?.ToString() ?? "0")} and it's required version is {e.RequiredVersion}.";
+                                Loc.F("This list is no longer valid. It's version is {0} and it's required version is {1}.", (e.ImportingVersion?.ToString() ?? "0"), e.RequiredVersion);
                         }
                     }
                 }

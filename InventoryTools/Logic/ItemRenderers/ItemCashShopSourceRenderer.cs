@@ -21,7 +21,7 @@ public class ItemCashShopSourceRenderer : ItemInfoRenderer<ItemCashShopSource>
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.CashShop;
-    public override string SingularName => "Bought on SQ Store(real money)";
+    public override string SingularName => Loc.T("Bought on SQ Store(real money)");
     public override bool ShouldGroup => true;
     public override string HelpText => "Can the item be purchased through the mogstation?";
 
@@ -29,11 +29,11 @@ public class ItemCashShopSourceRenderer : ItemInfoRenderer<ItemCashShopSource>
     {
         var asSource = AsSource(source);
         var priceUsd = asSource.PriceUsd.ToString("C2", CultureInfo.GetCultureInfo("en-US"));
-        ImGui.TextUnformatted($"Price(USD): {priceUsd}");
+        ImGui.TextUnformatted(Loc.F("Price(USD): {0}", priceUsd));
         if (asSource.FittingShopItemSetRow?.Items.Count > 1)
         {
-            ImGui.TextUnformatted($"Set: {asSource.FittingShopItemSetRow.Base.Unknown6.ExtractText()}");
-            ImGui.TextUnformatted($"Contains:");
+            ImGui.TextUnformatted(Loc.F("Set: {0}", asSource.FittingShopItemSetRow.Base.Unknown6.ExtractText()));
+            ImGui.TextUnformatted(Loc.T($"Contains:"));
             using (ImRaii.PushIndent())
             {
                 foreach (var item in asSource.FittingShopItemSetRow.Items)
@@ -47,7 +47,7 @@ public class ItemCashShopSourceRenderer : ItemInfoRenderer<ItemCashShopSource>
     public override Func<ItemSource, string> GetName => source =>
     {
         var asSource = AsSource(source);
-        return (asSource.FittingShopItemSetRow?.Base.Unknown6.ExtractText() ?? "Not in a set");
+        return (asSource.FittingShopItemSetRow?.Base.Unknown6.ExtractText() ?? Loc.T("Not in a set"));
     };
 
     public override Func<ItemSource, int> GetIcon => source => Icons.BagStar;
@@ -56,10 +56,10 @@ public class ItemCashShopSourceRenderer : ItemInfoRenderer<ItemCashShopSource>
     {
         var asSource = AsSource(source);
         var priceUsd = asSource.PriceUsd.ToString("C2", CultureInfo.GetCultureInfo("en-US"));
-        var description = $"Price(USD): {priceUsd}";
+        var description = Loc.F("Price(USD): {0}", priceUsd);
         if (asSource.FittingShopItemSetRow != null)
         {
-            description += $" (Part of {asSource.FittingShopItemSetRow.Base.Unknown6.ExtractText()} set)";
+            description += Loc.F(" (Part of {0} set)", asSource.FittingShopItemSetRow.Base.Unknown6.ExtractText());
             description += $" (Contains {String.Join(", ", asSource.FittingShopItemSetRow.Items.Select(c => c.NameString))}";
         }
         return description;

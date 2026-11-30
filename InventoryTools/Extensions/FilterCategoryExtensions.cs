@@ -9,8 +9,8 @@ public static class FilterCategoryExtensions
     {
         return filterCategory switch
         {
-            FilterCategory.SourceCategories => "Source (Categories)",
-            FilterCategory.UseCategories => "Use (Categories)",
+            FilterCategory.SourceCategories => Loc.T("Source (Categories)"),
+            FilterCategory.UseCategories => Loc.T("Use (Categories)"),
             _ => filterCategory.ToString().ToSentence()
         };
     }

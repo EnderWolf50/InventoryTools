@@ -18,7 +18,7 @@ public class ItemGcSupplyDutySourceRenderer : ItemInfoRenderer<ItemGCSupplyDutyS
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.GCDailySupply;
-    public override string SingularName => "Grand Company Supply & Provisioning";
+    public override string SingularName => Loc.T("Grand Company Supply & Provisioning");
     public override string HelpText => "Can the item be handed in for 'Supply & Provisioning' at your grand company?";
     public override bool ShouldGroup => true;
 
@@ -30,13 +30,13 @@ public class ItemGcSupplyDutySourceRenderer : ItemInfoRenderer<ItemGCSupplyDutyS
         {
             var baseReward = rewardRow.Base.ExperienceSupply;
             var sealsSupply = rewardRow.Base.SealsSupply;
-            ImGui.Text("Level: " + asSource.GCSupplyDutyRow.RowId);
-            ImGui.Text("Exp: " + baseReward);
-            ImGui.Text("Seals: " + sealsSupply);
+            ImGui.Text(Loc.T("Level: ") + asSource.GCSupplyDutyRow.RowId);
+            ImGui.Text(Loc.T("Exp: ") + baseReward);
+            ImGui.Text(Loc.T("Seals: ") + sealsSupply);
         }
         else
         {
-            ImGui.Text("Unknown rewards");
+            ImGui.Text(Loc.T("Unknown rewards"));
         }
     };
 
@@ -56,11 +56,11 @@ public class ItemGcSupplyDutySourceRenderer : ItemInfoRenderer<ItemGCSupplyDutyS
         {
             var baseReward = rewardRow.Base.ExperienceSupply;
             var sealsSupply = rewardRow.Base.SealsSupply;
-            return $"Level {asSource.GCSupplyDutyRow.RowId} ({baseReward} xp, {sealsSupply} seals)";
+            return Loc.F("Level {0} ({1} xp, {2} seals)", asSource.GCSupplyDutyRow.RowId, baseReward, sealsSupply);
         }
         else
         {
-            return "Unknown rewards";
+            return Loc.T("Unknown rewards");
         }
     };
 }

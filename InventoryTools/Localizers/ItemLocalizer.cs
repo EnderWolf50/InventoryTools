@@ -27,7 +27,7 @@ public class ItemLocalizer
         var cabinetCategory = inventoryItem.Item.CabinetCategory;
         if (cabinetCategory == null)
         {
-            return "Unknown Cabinet";
+            return Loc.T("Unknown Cabinet");
         }
 
         if (_cabinetNames.TryGetValue(cabinetCategory.Base.Category.RowId, out string? cabinetName))
@@ -36,7 +36,7 @@ public class ItemLocalizer
         }
 
         cabinetName = _addonSheet.GetRowOrDefault(cabinetCategory.Base.Category.RowId)?.Text.ExtractText() ??
-                      "Addon Text Not Found";
+                      Loc.T("Addon Text Not Found");
 
         _cabinetNames[cabinetCategory.Base.Category.RowId] = cabinetName;
 
@@ -47,21 +47,21 @@ public class ItemLocalizer
     {
         if (inventoryItem.IsEmpty)
         {
-            return "Empty";
+            return Loc.T("Empty");
         }
 
         var _item = inventoryItem.Item.NameString.ToString();
         if (inventoryItem.IsHQ)
         {
-            _item += " (HQ)";
+            _item += Loc.T(" (HQ)");
         }
         else if (inventoryItem.IsCollectible)
         {
-            _item += " (Collectible)";
+            _item += Loc.T(" (Collectible)");
         }
         else
         {
-            _item += " (NQ)";
+            _item += Loc.T(" (NQ)");
         }
 
         if (inventoryItem.SortedCategory == InventoryCategory.Currency)
@@ -90,203 +90,203 @@ public class ItemLocalizer
     {
         if(inventoryItem.SortedContainer is InventoryType.Bag0 or InventoryType.RetainerBag0)
         {
-            return "Bag 1";
+            return Loc.T("Bag 1");
         }
         if(inventoryItem.SortedContainer is InventoryType.Bag1 or InventoryType.RetainerBag1)
         {
-            return "Bag 2";
+            return Loc.T("Bag 2");
         }
         if(inventoryItem.SortedContainer is InventoryType.Bag2 or InventoryType.RetainerBag2)
         {
-            return "Bag 3";
+            return Loc.T("Bag 3");
         }
         if(inventoryItem.SortedContainer is InventoryType.Bag3 or InventoryType.RetainerBag3)
         {
-            return "Bag 4";
+            return Loc.T("Bag 4");
         }
         if(inventoryItem.SortedContainer is InventoryType.RetainerBag4)
         {
-            return "Bag 5";
+            return Loc.T("Bag 5");
         }
         if(inventoryItem.SortedContainer is InventoryType.SaddleBag0)
         {
-            return "Saddlebag Left";
+            return Loc.T("Saddlebag Left");
         }
         if(inventoryItem.SortedContainer is InventoryType.SaddleBag1)
         {
-            return "Saddlebag Right";
+            return Loc.T("Saddlebag Right");
         }
         if(inventoryItem.SortedContainer is InventoryType.PremiumSaddleBag0)
         {
-            return "Premium Saddlebag Left";
+            return Loc.T("Premium Saddlebag Left");
         }
         if(inventoryItem.SortedContainer is InventoryType.PremiumSaddleBag1)
         {
-            return "Premium Saddlebag Right";
+            return Loc.T("Premium Saddlebag Right");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryBody)
         {
-            return "Armory - Body";
+            return Loc.T("Armory - Body");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryEar)
         {
-            return "Armory - Ear";
+            return Loc.T("Armory - Ear");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryFeet)
         {
-            return "Armory - Feet";
+            return Loc.T("Armory - Feet");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryHand)
         {
-            return "Armory - Hand";
+            return Loc.T("Armory - Hand");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryHead)
         {
-            return "Armory - Head";
+            return Loc.T("Armory - Head");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryLegs)
         {
-            return "Armory - Legs";
+            return Loc.T("Armory - Legs");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryMain)
         {
-            return "Armory - Main";
+            return Loc.T("Armory - Main");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryNeck)
         {
-            return "Armory - Neck";
+            return Loc.T("Armory - Neck");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryOff)
         {
-            return "Armory - Offhand";
+            return Loc.T("Armory - Offhand");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryRing)
         {
-            return "Armory - Ring";
+            return Loc.T("Armory - Ring");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryWaist)
         {
-            return "Armory - Waist";
+            return Loc.T("Armory - Waist");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmoryWrist)
         {
-            return "Armory - Wrist";
+            return Loc.T("Armory - Wrist");
         }
         if(inventoryItem.SortedContainer is InventoryType.ArmorySoulCrystal)
         {
-            return "Armory - Soul Crystal";
+            return Loc.T("Armory - Soul Crystal");
         }
         if(inventoryItem.SortedContainer is InventoryType.GearSet0)
         {
-            return "Equipped Gear";
+            return Loc.T("Equipped Gear");
         }
         if(inventoryItem.SortedContainer is InventoryType.RetainerEquippedGear)
         {
-            return "Equipped Gear";
+            return Loc.T("Equipped Gear");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag0)
         {
-            return "Free Company Chest - 1";
+            return Loc.T("Free Company Chest - 1");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag1)
         {
-            return "Free Company Chest - 2";
+            return Loc.T("Free Company Chest - 2");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag2)
         {
-            return "Free Company Chest - 3";
+            return Loc.T("Free Company Chest - 3");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag3)
         {
-            return "Free Company Chest - 4";
+            return Loc.T("Free Company Chest - 4");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag4)
         {
-            return "Free Company Chest - 5";
+            return Loc.T("Free Company Chest - 5");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag5)
         {
-            return "Free Company Chest - 6";
+            return Loc.T("Free Company Chest - 6");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag6)
         {
-            return "Free Company Chest - 7";
+            return Loc.T("Free Company Chest - 7");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag7)
         {
-            return "Free Company Chest - 8";
+            return Loc.T("Free Company Chest - 8");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag8)
         {
-            return "Free Company Chest - 9";
+            return Loc.T("Free Company Chest - 9");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag9)
         {
-            return "Free Company Chest - 10";
+            return Loc.T("Free Company Chest - 10");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyBag10)
         {
-            return "Free Company Chest - 11";
+            return Loc.T("Free Company Chest - 11");
         }
         if(inventoryItem.SortedContainer is InventoryType.RetainerMarket)
         {
-            return "Market";
+            return Loc.T("Market");
         }
         if(inventoryItem.SortedContainer is InventoryType.GlamourChest)
         {
-            return "Glamour Chest";
+            return Loc.T("Glamour Chest");
         }
         if(inventoryItem.SortedContainer is InventoryType.Armoire)
         {
-            return "Armoire - " + CabinetName(inventoryItem);
+            return Loc.T("Armoire - ") + CabinetName(inventoryItem);
         }
         if(inventoryItem.SortedContainer is InventoryType.Currency)
         {
-            return "Currency";
+            return Loc.T("Currency");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyGil)
         {
-            return "Free Company - Gil";
+            return Loc.T("Free Company - Gil");
         }
         if(inventoryItem.SortedContainer is InventoryType.RetainerGil)
         {
-            return "Currency";
+            return Loc.T("Currency");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyCrystal)
         {
-            return "Free Company - Crystals";
+            return Loc.T("Free Company - Crystals");
         }
         if(inventoryItem.SortedContainer is InventoryType.FreeCompanyCurrency)
         {
-            return "Free Company - Currency";
+            return Loc.T("Free Company - Currency");
         }
         if(inventoryItem.SortedContainer is InventoryType.Crystal or InventoryType.RetainerCrystal)
         {
-            return "Crystals";
+            return Loc.T("Crystals");
         }
         if(inventoryItem.SortedContainer is InventoryType.HousingExteriorAppearance)
         {
-            return "Housing Exterior Appearance";
+            return Loc.T("Housing Exterior Appearance");
         }
         if(inventoryItem.SortedContainer is InventoryType.HousingInteriorAppearance)
         {
-            return "Housing Interior Appearance";
+            return Loc.T("Housing Interior Appearance");
         }
         if(inventoryItem.SortedContainer is InventoryType.HousingExteriorStoreroom)
         {
-            return "Housing Exterior Storeroom";
+            return Loc.T("Housing Exterior Storeroom");
         }
         if(inventoryItem.SortedContainer is InventoryType.HousingInteriorStoreroom1 or InventoryType.HousingInteriorStoreroom2 or InventoryType.HousingInteriorStoreroom2 or InventoryType.HousingInteriorStoreroom3 or InventoryType.HousingInteriorStoreroom4 or InventoryType.HousingInteriorStoreroom5 or InventoryType.HousingInteriorStoreroom6 or InventoryType.HousingInteriorStoreroom7 or InventoryType.HousingInteriorStoreroom8)
         {
-            return "Housing Interior Storeroom";
+            return Loc.T("Housing Interior Storeroom");
         }
         if(inventoryItem.SortedContainer is InventoryType.HousingInteriorPlacedItems1 or InventoryType.HousingInteriorPlacedItems2 or InventoryType.HousingInteriorPlacedItems2 or InventoryType.HousingInteriorPlacedItems3 or InventoryType.HousingInteriorPlacedItems4 or InventoryType.HousingInteriorPlacedItems5 or InventoryType.HousingInteriorPlacedItems6 or InventoryType.HousingInteriorPlacedItems7 or InventoryType.HousingInteriorPlacedItems8)
         {
-            return "Housing Interior Placed Items";
+            return Loc.T("Housing Interior Placed Items");
         }
         if(inventoryItem.SortedContainer is InventoryType.HousingExteriorPlacedItems)
         {
-            return "Housing Exterior Placed Items";
+            return Loc.T("Housing Exterior Placed Items");
         }
 
         return inventoryItem.SortedContainer.ToString();

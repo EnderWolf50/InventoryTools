@@ -45,9 +45,9 @@ public class TooltipSourceInformationModifierSetting : GenericEnumChoiceSetting<
 {
     public TooltipSourceInformationModifierSetting(ILogger<TooltipSourceInformationModifierSetting> logger, ImGuiService imGuiService) : base("TooltipSourceInformationModifier", "Source Information Modifier Key", "Should the tooltip only be shown if a modifier key is pressed?", TooltipSourceModifier.Always, new()
     {
-        {TooltipSourceModifier.Always, "Always"},
-        {TooltipSourceModifier.Control, "Control"},
-        {TooltipSourceModifier.Shift, "Shift"},
+        {TooltipSourceModifier.Always, Loc.T("Always")},
+        {TooltipSourceModifier.Control, Loc.T("Control")},
+        {TooltipSourceModifier.Shift, Loc.T("Shift")},
     }, SettingCategory.ToolTips, SettingSubCategory.SourceInformation, "1.11.0.11", logger, imGuiService)
     {
     }
@@ -66,9 +66,9 @@ public class TooltipSourceInformationSetting : Setting<Dictionary<ItemInfoType, 
         _itemInfoRenderers = itemInfoRenderers.Where(c => c.RendererType == RendererType.Source).ToDictionary(c => c.Type, c => c);
         _choices = new Dictionary<SourceIconGrouping, string>()
         {
-            {SourceIconGrouping.Default, "Default"},
-            {SourceIconGrouping.Grouped, "Grouped"},
-            {SourceIconGrouping.Ungrouped, "Ungrouped"}
+            {SourceIconGrouping.Default, Loc.T("Default")},
+            {SourceIconGrouping.Grouped, Loc.T("Grouped")},
+            {SourceIconGrouping.Ungrouped, Loc.T("Ungrouped")}
         };
     }
 
@@ -82,7 +82,7 @@ public class TooltipSourceInformationSetting : Setting<Dictionary<ItemInfoType, 
 
     public override void Draw(InventoryToolsConfiguration configuration, string? customName, bool? disableReset, bool? disableColouring)
     {
-        ImGui.LabelText("##" + Key + "Label", customName ?? Name);
+        ImGui.LabelText("##" + Key + "Label", Loc.T(customName ?? Name));
 
         using (var table = ImRaii.Table("SourceConfiguration", 4, ImGuiTableFlags.SizingFixedFit))
         {
@@ -118,10 +118,10 @@ public class TooltipSourceInformationSetting : Setting<Dictionary<ItemInfoType, 
                 }
 
 
-                ImGui.TableSetupColumn("Settings", ImGuiTableColumnFlags.NoHeaderLabel);
-                ImGui.TableSetupColumn("Name");
-                ImGui.TableSetupColumn("Show");
-                ImGui.TableSetupColumn("Group Mode");
+                ImGui.TableSetupColumn(Loc.T("Settings"), ImGuiTableColumnFlags.NoHeaderLabel);
+                ImGui.TableSetupColumn(Loc.T("Name"));
+                ImGui.TableSetupColumn(Loc.T("Show"));
+                ImGui.TableSetupColumn(Loc.T("Group Mode"));
 
                 ImGui.TableHeadersRow();
 

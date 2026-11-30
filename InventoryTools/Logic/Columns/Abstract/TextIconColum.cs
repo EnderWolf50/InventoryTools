@@ -23,7 +23,7 @@ namespace InventoryTools.Logic.Columns.Abstract
         {
             get
             {
-                return "N/A";
+                return Loc.T("N/A");
             }
         }
         public override List<MessageBase>? Draw(FilterConfiguration configuration,

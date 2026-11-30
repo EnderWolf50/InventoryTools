@@ -48,7 +48,7 @@ namespace InventoryTools.Logic.Filters
             ImGui.NewLine();
             ImGui.Separator();
             ImGui.NewLine();
-            ImGui.Text("Source Information: ");
+            ImGui.Text(Loc.T("Source Information: "));
             ImGui.SameLine();
             ImGuiService.HelpMarker(GetHelpText(configuration));
             var allCharacters = _characterMonitor.Characters;
@@ -88,7 +88,7 @@ namespace InventoryTools.Logic.Filters
             {
                 ImGui.PushStyleColor(ImGuiCol.Text,ImGuiColors.HealerGreen);
             }
-            ImGui.LabelText("##" + Key + "RetainerLabel", "Retainer Sources" + ":");
+            ImGui.LabelText("##" + Key + "RetainerLabel", Loc.T("Retainer Sources") + ":");
             if (sources.Count != 0)
             {
                 ImGui.PopStyleColor();
@@ -125,7 +125,7 @@ namespace InventoryTools.Logic.Filters
             {
                 ImGui.PushStyleColor(ImGuiCol.Text,ImGuiColors.HealerGreen);
             }
-            ImGui.LabelText("##" + Key + "CharacterLabel", "Character Sources" + ":");
+            ImGui.LabelText("##" + Key + "CharacterLabel", Loc.T("Character Sources") + ":");
             if (sources.Count != 0)
             {
                 ImGui.PopStyleColor();
@@ -163,7 +163,7 @@ namespace InventoryTools.Logic.Filters
             {
                 ImGui.PushStyleColor(ImGuiCol.Text,ImGuiColors.HealerGreen);
             }
-            ImGui.LabelText("##" + Key + "CharacterLabel", "Free Company Sources" + ":");
+            ImGui.LabelText("##" + Key + "CharacterLabel", Loc.T("Free Company Sources") + ":");
             if (sources.Count != 0)
             {
                 ImGui.PopStyleColor();
@@ -201,7 +201,7 @@ namespace InventoryTools.Logic.Filters
             {
                 ImGui.PushStyleColor(ImGuiCol.Text,ImGuiColors.HealerGreen);
             }
-            ImGui.LabelText("##" + Key + "CharacterLabel", "Housing Sources" + ":");
+            ImGui.LabelText("##" + Key + "CharacterLabel", Loc.T("Housing Sources") + ":");
             if (sources.Count != 0)
             {
                 ImGui.PopStyleColor();

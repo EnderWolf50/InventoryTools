@@ -147,7 +147,7 @@ public class AmountOwnedTooltip : BaseTooltip
                 }
                 if (ownedItems.Count > Configuration.TooltipLocationLimit)
                 {
-                    locations.Add(ownedItems.Count - Configuration.TooltipLocationLimit + " other locations.");
+                    locations.Add(ownedItems.Count - Configuration.TooltipLocationLimit + Loc.T(" other locations."));
                 }
             }
             if (Configuration.TooltipLocationDisplayMode ==
@@ -173,7 +173,7 @@ public class AmountOwnedTooltip : BaseTooltip
                 }
                 if (ownedItems.Count > Configuration.TooltipLocationLimit)
                 {
-                    locations.Add(ownedItems.Count - Configuration.TooltipLocationLimit + " other locations.");
+                    locations.Add(ownedItems.Count - Configuration.TooltipLocationLimit + Loc.T(" other locations."));
                 }
             }
             else if (Configuration.TooltipLocationDisplayMode == TooltipLocationDisplayMode.CharacterCategoryQuantityQuality)
@@ -210,7 +210,7 @@ public class AmountOwnedTooltip : BaseTooltip
                 }
                 if (groupedItems.Count > Configuration.TooltipLocationLimit)
                 {
-                    locations.Add(groupedItems.Count - Configuration.TooltipLocationLimit + " other locations.");
+                    locations.Add(groupedItems.Count - Configuration.TooltipLocationLimit + Loc.T(" other locations."));
                 }
             }
             else if (Configuration.TooltipLocationDisplayMode == TooltipLocationDisplayMode.CharacterQuantityQuality)
@@ -247,14 +247,14 @@ public class AmountOwnedTooltip : BaseTooltip
                 }
                 if (groupedItems.Count > Configuration.TooltipLocationLimit)
                 {
-                    locations.Add(groupedItems.Count - Configuration.TooltipLocationLimit + " other locations.");
+                    locations.Add(groupedItems.Count - Configuration.TooltipLocationLimit + Loc.T(" other locations."));
                 }
             }
 
             if (storageCount > 0)
             {
-                textLines.Add($"Owned: {storageCount}\n");
-                textLines.Add($"Locations:\n");
+                textLines.Add(Loc.F("Owned: {0}\n", storageCount));
+                textLines.Add(Loc.T($"Locations:\n"));
                 for (var index = 0; index < locations.Count; index++)
                 {
                     var location = locations[index];

@@ -59,11 +59,11 @@ public abstract class ItemInfoRenderer<T> : IItemInfoRenderer where T : ItemSour
                 ImGui.SameLine();
                 if (itemInfo.Count == null)
                 {
-                    ImGui.TextUnformatted($"{item.NameString}" + (itemInfo.IsOptional ?? false ? " (Optional)" : ""));
+                    ImGui.TextUnformatted($"{item.NameString}" + (itemInfo.IsOptional ?? false ? Loc.T(" (Optional)") : ""));
                 }
                 else
                 {
-                    ImGui.TextUnformatted($"{item.NameString} x {itemInfo.Count}" + (itemInfo.IsOptional ?? false ? " (Optional)" : ""));
+                    ImGui.TextUnformatted($"{item.NameString} x {itemInfo.Count}" + (itemInfo.IsOptional ?? false ? Loc.T(" (Optional)") : ""));
                 }
                 if (itemInfo.Min != null && itemInfo.Max != null)
                 {
@@ -119,7 +119,7 @@ public abstract class ItemInfoRenderer<T> : IItemInfoRenderer where T : ItemSour
 
         if (maps.Count != 0)
         {
-            ImGui.Text("Maps:");
+            ImGui.Text(Loc.T("Maps:"));
             using (ImRaii.PushIndent())
             {
                 foreach (var map in maps)
@@ -141,7 +141,7 @@ public abstract class ItemInfoRenderer<T> : IItemInfoRenderer where T : ItemSour
 
         if (maps.Count != 0)
         {
-            ImGui.Text("Maps:");
+            ImGui.Text(Loc.T("Maps:"));
             using (ImRaii.PushIndent())
             {
                 foreach (var map in maps)

@@ -33,7 +33,7 @@ public class ItemFccShopUseRenderer : ItemFccShopSourceRenderer
             ? new List<string>()
             : shopSource.MapIds.Select(c => MapSheet.GetRow(c).FormattedName)).Distinct().ToList();
 
-        ImGui.Text("Items that can be purchased:");
+        ImGui.Text(Loc.T("Items that can be purchased:"));
 
         using (ImRaii.PushIndent())
         {
@@ -63,8 +63,8 @@ public class ItemFccShopSourceRenderer : ItemInfoRenderer<ItemFccShopSource>
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.FCShop;
-    public override string SingularName => "Free Company Shop";
-    public override string PluralName => "Free Company Shops";
+    public override string SingularName => Loc.T("Free Company Shop");
+    public override string PluralName => Loc.T("Free Company Shops");
     public override string HelpText => "Can the item be purchased from a free company shop?";
     public override bool ShouldGroup => true;
 
@@ -77,7 +77,7 @@ public class ItemFccShopSourceRenderer : ItemInfoRenderer<ItemFccShopSource>
 
         using (ImRaii.PushIndent())
         {
-            ImGui.Text($"Cost: Company Credit x {asSources.First().FccShopListing.Cost.Count}");
+            ImGui.Text(Loc.F("Cost: Company Credit x {0}", asSources.First().FccShopListing.Cost.Count));
         }
 
         DrawMaps(sources);
@@ -89,7 +89,7 @@ public class ItemFccShopSourceRenderer : ItemInfoRenderer<ItemFccShopSource>
 
         using (ImRaii.PushIndent())
         {
-            ImGui.Text($"Cost: Company Credit x {asSource.FccShopListing.Cost.Count}");
+            ImGui.Text(Loc.F("Cost: Company Credit x {0}", asSource.FccShopListing.Cost.Count));
         }
 
         DrawMaps(source);
@@ -115,6 +115,6 @@ public class ItemFccShopSourceRenderer : ItemInfoRenderer<ItemFccShopSource>
         var description = $"{asSource.Shop.Name}";
         var rewards = string.Join(", ", asSource.FccShopListing.Rewards.Select(c => c.Item.NameString + " x " + c.Count + ""));
         var costs = string.Join(", ", asSource.FccShopListing.Costs.Select(c => c.Item.NameString + " x " + c.Count + ""));
-        return $"{description} ({rewards}) for ({costs})";
+        return Loc.F("{0} ({1}) for ({2})", description, rewards, costs);
     };
 }

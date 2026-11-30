@@ -17,7 +17,7 @@ public class ItemPvpSeriesSourceRenderer : ItemInfoRenderer<ItemPVPSeriesSource>
 
     public override RendererType RendererType { get; } = RendererType.Source;
     public override ItemInfoType Type { get; } = ItemInfoType.PVPSeries;
-    public override string SingularName { get; } = "PVP Series";
+    public override string SingularName { get; } = Loc.T("PVP Series");
     public override string HelpText { get; } = "Is this item rewarded from a PVP series?";
     public override bool ShouldGroup { get; } = true;
 
@@ -25,19 +25,19 @@ public class ItemPvpSeriesSourceRenderer : ItemInfoRenderer<ItemPVPSeriesSource>
     {
         var asSource = AsSource(source);
         ImGui.Text("Reward in PVP Series " + asSource.PvpSeries.Value.RowId);
-        ImGui.Text("Unlocks at level " + asSource.Level);
+        ImGui.Text(Loc.T("Unlocks at level ") + asSource.Level);
     };
 
     public override Func<ItemSource, string> GetName => source =>
     {
         var asSource = AsSource(source);
-        return $"Series {asSource.PvpSeries.Value.RowId} Level {asSource.Level}";
+        return Loc.F("Series {0} Level {1}", asSource.PvpSeries.Value.RowId, asSource.Level);
     };
 
     public override Func<ItemSource, int> GetIcon => _ => Icons.PVPIcon;
     public override Func<ItemSource, string> GetDescription => source =>
     {
         var asSource = AsSource(source);
-        return $"Series {asSource.PvpSeries.Value.RowId} Level {asSource.Level}";
+        return Loc.F("Series {0} Level {1}", asSource.PvpSeries.Value.RowId, asSource.Level);
     };
 }

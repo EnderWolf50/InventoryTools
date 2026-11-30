@@ -146,7 +146,7 @@ namespace InventoryTools
                 activeCraftList.CraftList.MarkCrafted(itemid, flags, quantity);
                 if (activeCraftList is { IsEphemeralCraftList: true, CraftList.IsCompleted: true })
                 {
-                    _chatUtilities.Print("Ephemeral craft list '" + activeCraftList.Name + "' completed. List has been removed.");
+                    _chatUtilities.Print(Loc.F("Ephemeral craft list '{0}' completed. List has been removed.", activeCraftList.Name));
                     _listService.RemoveList(activeCraftList);
                 }
                 else
@@ -379,7 +379,7 @@ namespace InventoryTools
                 activeCraftList.CraftList.MarkCrafted(itemId, itemFlags, (uint)qtyIncrease);
                 if (activeCraftList is { IsEphemeralCraftList: true, CraftList.IsCompleted: true })
                 {
-                    _chatUtilities.Print("Ephemeral craft list '" + activeCraftList.Name + "' completed. List has been removed.");
+                    _chatUtilities.Print(Loc.F("Ephemeral craft list '{0}' completed. List has been removed.", activeCraftList.Name));
                     _listService.RemoveList(activeCraftList);
                 }
                 else
@@ -413,6 +413,7 @@ namespace InventoryTools
                 _mobTracker.SaveCsv(_configurationManagerService.MobSpawnFile,
                     _mobTracker.GetEntries());
             }
+            Loc.Dispose();
             Logger.LogTrace("Stopped service {Type} ({This})", GetType().Name, this);
             return Task.CompletedTask;
         }

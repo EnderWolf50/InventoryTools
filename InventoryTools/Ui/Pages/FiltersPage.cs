@@ -111,12 +111,12 @@ namespace InventoryTools.Ui.Pages
             }
         }
 
-        public override string Name { get; } = "Item Lists";
+        public override string Name { get; } = Loc.T("Item Lists");
         public override List<MessageBase>? Draw()
         {
             var messages = new List<MessageBase>();
             var filterConfigurations = _listService.Lists.Where(c => c.FilterType != FilterType.CraftFilter).ToList();
-            if (ImGui.CollapsingHeader("Item Lists", ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
+            if (ImGui.CollapsingHeader(Loc.T("Item Lists"), ImGuiTreeNodeFlags.DefaultOpen | ImGuiTreeNodeFlags.CollapsingHeader))
             {
                 ImGui.PushStyleVar(ImGuiStyleVar.CellPadding, new Vector2(5, 5) * ImGui.GetIO().FontGlobalScale);
                 using (var table = ImRaii.Table("FilterConfigTable", 4, ImGuiTableFlags.BordersV |
@@ -128,16 +128,16 @@ namespace InventoryTools.Ui.Pages
                 {
                     if (table)
                     {
-                        ImGui.TableSetupColumn("Name", ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)0);
-                        ImGui.TableSetupColumn("Type", ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)1);
-                        ImGui.TableSetupColumn("Order", ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)1);
+                        ImGui.TableSetupColumn(Loc.T("Name"), ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)0);
+                        ImGui.TableSetupColumn(Loc.T("Type"), ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)1);
+                        ImGui.TableSetupColumn(Loc.T("Order"), ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)1);
                         ImGui.TableSetupColumn("", ImGuiTableColumnFlags.WidthStretch, 100.0f, (uint)2);
                         ImGui.TableHeadersRow();
                         if (filterConfigurations.Count == 0)
                         {
                             ImGui.TableNextRow();
                             ImGui.TableNextColumn();
-                            ImGui.TextUnformatted("No item lists created yet!");
+                            ImGui.TextUnformatted(Loc.T("No item lists created yet!"));
                             ImGui.TableNextColumn();
                             ImGui.TableNextColumn();
                             ImGui.TableNextColumn();
@@ -158,13 +158,13 @@ namespace InventoryTools.Ui.Pages
                             ImGui.TextUnformatted(filterConfiguration.FormattedFilterType);
 
                             ImGui.TableNextColumn();
-                            if (ImGui.SmallButton("Up##" + index))
+                            if (ImGui.SmallButton(Loc.T("Up##") + index))
                             {
                                 _listService.MoveListUp(filterConfiguration);
                             }
 
                             ImGui.SameLine();
-                            if (ImGui.SmallButton("Down##" + index))
+                            if (ImGui.SmallButton(Loc.T("Down##") + index))
                             {
                                 _listService.MoveListDown(filterConfiguration);
                             }

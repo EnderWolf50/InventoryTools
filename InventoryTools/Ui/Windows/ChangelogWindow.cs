@@ -25,7 +25,7 @@ public class ChangelogWindow : GenericWindow, IMenuWindow
     public override void Draw()
     {
         ImGui.SetNextWindowSize(new Vector2(600, 400), ImGuiCond.FirstUseEver);
-        ImGui.Begin("Changelog");
+        ImGui.Begin(Loc.T("Changelog"));
 
         // Sidebar and Main Panel
         var sidebarWidth = 150f;

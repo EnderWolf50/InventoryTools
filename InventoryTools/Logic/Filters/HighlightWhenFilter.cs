@@ -55,11 +55,11 @@ namespace InventoryTools.Logic.Filters
             switch (choice)
             {
                 case HighlightWhen.UseGlobalConfiguration:
-                    return "Use Global Configuration";
+                    return Loc.T("Use Global Configuration");
                 case HighlightWhen.WhenSearching:
-                    return "When Searching";
+                    return Loc.T("When Searching");
                 case HighlightWhen.Always:
-                    return "Always";
+                    return Loc.T("Always");
             }
 
             return choice.ToString();

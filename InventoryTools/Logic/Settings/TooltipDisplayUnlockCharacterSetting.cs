@@ -42,11 +42,11 @@ public class TooltipDisplayUnlockCharacterSetting : MultipleChoiceSetting<ulong>
     {
         if (items.Count == 0)
         {
-            return "All characters will be shown.";
+            return Loc.T("All characters will be shown.");
         }
         else
         {
-            return $"{items.Count} characters will be shown..";
+            return Loc.F("{0} characters will be shown..", items.Count);
         }
     }
 

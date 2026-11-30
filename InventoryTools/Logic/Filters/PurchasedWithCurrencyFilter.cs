@@ -58,7 +58,7 @@
              currencies.Add(21);
              currencies.Add(22);
 
-             cachedCurrencies ??= currencies.ToDictionary(c => c, c => _itemSheet.GetRowOrDefault(c)?.NameString ?? "Unknown").OrderBy(c => c.Value).ToDictionary(c => c.Key, c => c.Value);
+             cachedCurrencies ??= currencies.ToDictionary(c => c, c => _itemSheet.GetRowOrDefault(c)?.NameString ?? Loc.T("Unknown")).OrderBy(c => c.Value).ToDictionary(c => c.Key, c => c.Value);
              return cachedCurrencies;
          }
 

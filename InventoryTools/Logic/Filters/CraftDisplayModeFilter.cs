@@ -58,9 +58,9 @@ public class CraftDisplayModeFilter : ChoiceFilter<CraftDisplayMode>
         switch (choice)
         {
             case CraftDisplayMode.Tabs:
-                return "Tabs";
+                return Loc.T("Tabs");
             case CraftDisplayMode.SingleTable:
-                return "Single Table";
+                return Loc.T("Single Table");
         }
 
         return choice.ToString();

@@ -31,7 +31,7 @@ public class ItemGCShopUseRenderer : ItemGCShopSourceRenderer
     {
         var asSources = AsSource(sources);
 
-        ImGui.Text("Items that can be purchased:");
+        ImGui.Text(Loc.T("Items that can be purchased:"));
 
         using (ImRaii.PushIndent())
         {
@@ -65,8 +65,8 @@ public class ItemGCShopSourceRenderer : ItemInfoRenderer<ItemGCShopSource>
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.GCShop;
-    public override string SingularName => "Grand Company Shop";
-    public override string PluralName => "Grand Company Shops";
+    public override string SingularName => Loc.T("Grand Company Shop");
+    public override string PluralName => Loc.T("Grand Company Shops");
     public override string HelpText => "Can the item be purchased at your grand company shop?";
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory> Categories => [ItemInfoRenderCategory.Shop];
@@ -79,13 +79,13 @@ public class ItemGCShopSourceRenderer : ItemInfoRenderer<ItemGCShopSource>
 
         ImGui.Image(_textureProvider.GetFromGameIcon(new GameIconLookup(asSource.CostItem!.Icon)).GetWrapOrEmpty().Handle, new Vector2(18, 18) * ImGui.GetIO().FontGlobalScale);
         ImGui.SameLine();
-        ImGui.Text($"Cost: {asSource.CostItem.NameString} x {asSource.GCScripShopItem.Base.CostGCSeals}");
+        ImGui.Text(Loc.F("Cost: {0} x {1}", asSource.CostItem.NameString, asSource.GCScripShopItem.Base.CostGCSeals));
         if (asSource.GCScripShopItem.Base.RequiredGrandCompanyRank.IsValid)
         {
             var genericRank = _rankSheet
                 .GetRow(asSource.GCScripShopItem.Base.RequiredGrandCompanyRank.RowId).NameRank.ExtractText()
                 .ToTitleCase();
-            ImGui.Text($"Rank Required: " + genericRank);
+            ImGui.Text(Loc.T($"Rank Required: ") + genericRank);
         }
 
         DrawMaps(source);
@@ -124,6 +124,6 @@ public class ItemGCShopSourceRenderer : ItemInfoRenderer<ItemGCShopSource>
         var description = $"{asSource.Shop.Name}";
         var rewards = string.Join(", ", asSource.GCScripShopItem.Rewards.Select(c => c.Item.NameString + " x " + c.Count + ""));
         var costs = string.Join(", ", asSource.GCScripShopItem.Costs.Select(c => c.Item.NameString + " x " + c.Count + ""));
-        return $"{description} ({rewards}) for ({costs})";
+        return Loc.F("{0} ({1}) for ({2})", description, rewards, costs);
     };
 }

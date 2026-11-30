@@ -90,6 +90,7 @@ namespace InventoryTools
             _pluginLog = pluginLog;
             _framework = framework;
             PluginInterface = pluginInterface;
+            Loc.Init(pluginInterface);
             this.Host = CreateHost();
             Start();
             this.Host.Services.GetRequiredService<MediatorService>().Publish(new PluginLoadedMessage());

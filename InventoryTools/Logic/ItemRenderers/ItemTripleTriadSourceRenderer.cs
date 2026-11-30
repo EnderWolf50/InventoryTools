@@ -22,7 +22,7 @@ public class ItemTripleTriadSourceRenderer : ItemInfoRenderer<ItemTripleTriadSou
 
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.TripleTriad;
-    public override string SingularName => "Triple Triad Card";
+    public override string SingularName => Loc.T("Triple Triad Card");
     public override string HelpText => "Is this item acquired from playing triple triad?";
     public override bool ShouldGroup => true;
 
@@ -30,10 +30,10 @@ public class ItemTripleTriadSourceRenderer : ItemInfoRenderer<ItemTripleTriadSou
     {
         var asSource = this.AsSource(source);
 
-        ImGui.TextUnformatted("Match Cost: " + asSource.TripleTriadRow.Base.Fee + SeIconChar.Gil.ToIconString());
-        ImGui.TextUnformatted("Uses Regional Rules: " + (asSource.TripleTriadRow.Base.UsesRegionalRules ? "Yes" : "No"));
+        ImGui.TextUnformatted(Loc.T("Match Cost: ") + asSource.TripleTriadRow.Base.Fee + SeIconChar.Gil.ToIconString());
+        ImGui.TextUnformatted(Loc.T("Uses Regional Rules: ") + (asSource.TripleTriadRow.Base.UsesRegionalRules ? Loc.T("Yes") : Loc.T("No")));
 
-        DrawSection("Rules: ", asSource.TripleTriadRow.Base.TripleTriadRule.Where(c => c.RowId != 0).DistinctBy(c => c.RowId).Select(c => c.Value.Name.ToImGuiString()).ToList());
+        DrawSection(Loc.T("Rules: "), asSource.TripleTriadRow.Base.TripleTriadRule.Where(c => c.RowId != 0).DistinctBy(c => c.RowId).Select(c => c.Value.Name.ToImGuiString()).ToList());
 
         foreach (var npc in asSource.TripleTriadRow.ENpcBaseRows)
         {

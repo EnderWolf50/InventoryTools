@@ -31,7 +31,7 @@ public class DutiesWindow : GenericTabbedTable<ContentFinderConditionRow>, IMenu
     }
     public override void Initialize()
     {
-        WindowName = "Duties";
+        WindowName = Loc.T("Duties");
         Key = "duties";
 
         _columns = new List<TableColumn<ContentFinderConditionRow>>()

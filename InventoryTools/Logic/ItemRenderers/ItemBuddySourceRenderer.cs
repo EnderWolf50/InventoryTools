@@ -19,7 +19,7 @@ public class ItemBuddySourceRenderer : ItemInfoRenderer<ItemBuddySource>
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.BuddyItem;
-    public override string SingularName => "Used on Chocobo Companion";
+    public override string SingularName => Loc.T("Used on Chocobo Companion");
     public override bool ShouldGroup => false;
     public override string HelpText => "Can the item be used on your chocobo companion?";
 
@@ -32,17 +32,17 @@ public class ItemBuddySourceRenderer : ItemInfoRenderer<ItemBuddySource>
 
         if (usedField)
         {
-            ImGui.Text("Battle: Increases EXP earned by your chocobo companion.");
+            ImGui.Text(Loc.T("Battle: Increases EXP earned by your chocobo companion."));
         }
 
         if (usedTraining)
         {
-            ImGui.Text("Stable: Training food for a stabled Chocobo companion.");
+            ImGui.Text(Loc.T("Stable: Training food for a stabled Chocobo companion."));
         }
 
         if (usedDyeing)
         {
-            ImGui.Text("Dying: Used in Chocobo Dyeing.");
+            ImGui.Text(Loc.T("Dying: Used in Chocobo Dyeing."));
         }
     };
     public override Func<ItemSource, string> GetName => source =>

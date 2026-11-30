@@ -22,7 +22,7 @@ public class ItemSkybuilderHandInSourceRenderer : ItemInfoRenderer<ItemSkybuilde
     }
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.SkybuilderHandIn;
-    public override string SingularName => "Sky Builder Hand In";
+    public override string SingularName => Loc.T("Sky Builder Hand In");
     public override string HelpText => "Can the item be handed in at the firmament for skybuilders' scrip?";
     public override bool ShouldGroup => false;
 
@@ -32,16 +32,16 @@ public class ItemSkybuilderHandInSourceRenderer : ItemInfoRenderer<ItemSkybuilde
         var baseReward = asSource.HWDCrafterSupplyParams.BaseCollectableReward.Value;
         var midReward = asSource.HWDCrafterSupplyParams.MidCollectableReward.Value;
         var highReward = asSource.HWDCrafterSupplyParams.HighCollectableReward.Value;
-        ImGui.Text("Level: " + asSource.Level);
-        ImGui.Text("Max Level: " + asSource.LevelMax);
+        ImGui.Text(Loc.T("Level: ") + asSource.Level);
+        ImGui.Text(Loc.T("Max Level: ") + asSource.LevelMax);
 
-        ImGui.Text("Rewards:");
+        ImGui.Text(Loc.T("Rewards:"));
         using (ImRaii.PushIndent())
         {
-            ImGui.Text("Exp: " + baseReward.ExpReward + "/" + midReward.ExpReward + "/" + highReward.ExpReward);
-            ImGui.Text("Script: " + baseReward.ScriptRewardAmount + "/" + midReward.ScriptRewardAmount + "/" +
+            ImGui.Text(Loc.T("Exp: ") + baseReward.ExpReward + "/" + midReward.ExpReward + "/" + highReward.ExpReward);
+            ImGui.Text(Loc.T("Script: ") + baseReward.ScriptRewardAmount + "/" + midReward.ScriptRewardAmount + "/" +
                        highReward.ScriptRewardAmount);
-            ImGui.Text("Points: " + baseReward.Points + "/" + midReward.Points + "/" + highReward.Points);
+            ImGui.Text(Loc.T("Points: ") + baseReward.Points + "/" + midReward.Points + "/" + highReward.Points);
         }
     };
 
@@ -58,6 +58,6 @@ public class ItemSkybuilderHandInSourceRenderer : ItemInfoRenderer<ItemSkybuilde
         var baseReward = asSource.HWDCrafterSupplyParams.BaseCollectableReward.Value;
         var midReward = asSource.HWDCrafterSupplyParams.MidCollectableReward.Value;
         var highReward = asSource.HWDCrafterSupplyParams.HighCollectableReward.Value;
-        return $"Levels {asSource.Level} - {asSource.LevelMax} ({baseReward.ExpReward} xp, {midReward.ExpReward} xp, {highReward.ExpReward} xp), ({baseReward.ScriptRewardAmount} script, {midReward.ScriptRewardAmount} script, {highReward.ScriptRewardAmount} script), ({baseReward.Points} points, {midReward.Points} points, {highReward.Points} points)";
+        return Loc.F("Levels {0} - {1} ({2} xp, {3} xp, {4} xp), ({5} script, {6} script, {7} script), ({8} points, {9} points, {10} points)", asSource.Level, asSource.LevelMax, baseReward.ExpReward, midReward.ExpReward, highReward.ExpReward, baseReward.ScriptRewardAmount, midReward.ScriptRewardAmount, highReward.ScriptRewardAmount, baseReward.Points, midReward.Points, highReward.Points);
     };
 }

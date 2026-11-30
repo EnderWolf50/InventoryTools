@@ -23,7 +23,7 @@ public class ItemMiningSourceRenderer : ItemGatheringSourceRenderer<ItemMiningSo
     {
     }
 
-    public override string SingularName => "Mining";
+    public override string SingularName => Loc.T("Mining");
 }
 
 public class ItemQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemQuarryingSource>
@@ -35,7 +35,7 @@ public class ItemQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemQuarr
     {
     }
 
-    public override string SingularName => "Quarrying";
+    public override string SingularName => Loc.T("Quarrying");
 }
 
 public class ItemLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemLoggingSource>
@@ -47,7 +47,7 @@ public class ItemLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemLogging
     {
     }
 
-    public override string SingularName => "Logging";
+    public override string SingularName => Loc.T("Logging");
 }
 
 public class ItemHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemHarvestingSource>
@@ -60,7 +60,7 @@ public class ItemHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemHarv
     {
     }
 
-    public override string SingularName => "Harvesting";
+    public override string SingularName => Loc.T("Harvesting");
 }
 
 public class ItemHiddenMiningSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenMiningSource>
@@ -73,7 +73,7 @@ public class ItemHiddenMiningSourceRenderer : ItemGatheringSourceRenderer<ItemHi
     {
     }
 
-    public override string SingularName => "Mining (Hidden)";
+    public override string SingularName => Loc.T("Mining (Hidden)");
 }
 
 public class ItemHiddenQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenQuarryingSource>
@@ -86,7 +86,7 @@ public class ItemHiddenQuarryingSourceRenderer : ItemGatheringSourceRenderer<Ite
     {
     }
 
-    public override string SingularName => "Quarrying (Hidden)";
+    public override string SingularName => Loc.T("Quarrying (Hidden)");
 }
 
 public class ItemHiddenLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenLoggingSource>
@@ -99,7 +99,7 @@ public class ItemHiddenLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemH
     {
     }
 
-    public override string SingularName => "Logging (Hidden)";
+    public override string SingularName => Loc.T("Logging (Hidden)");
 }
 
 public class ItemHiddenHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemHiddenHarvestingSource>
@@ -112,7 +112,7 @@ public class ItemHiddenHarvestingSourceRenderer : ItemGatheringSourceRenderer<It
     {
     }
 
-    public override string SingularName => "Harvesting (Hidden)";
+    public override string SingularName => Loc.T("Harvesting (Hidden)");
 }
 
 public class ItemTimedMiningSourceRenderer : ItemGatheringSourceRenderer<ItemTimedMiningSource>
@@ -125,7 +125,7 @@ public class ItemTimedMiningSourceRenderer : ItemGatheringSourceRenderer<ItemTim
     {
     }
 
-    public override string SingularName => "Mining (Timed)";
+    public override string SingularName => Loc.T("Mining (Timed)");
 }
 
 public class ItemTimedQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedQuarryingSource>
@@ -138,7 +138,7 @@ public class ItemTimedQuarryingSourceRenderer : ItemGatheringSourceRenderer<Item
     {
     }
 
-    public override string SingularName => "Quarrying (Timed)";
+    public override string SingularName => Loc.T("Quarrying (Timed)");
 }
 
 public class ItemTimedLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedLoggingSource>
@@ -151,7 +151,7 @@ public class ItemTimedLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemTi
     {
     }
 
-    public override string SingularName => "Logging (Timed)";
+    public override string SingularName => Loc.T("Logging (Timed)");
 }
 
 public class ItemTimedHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemTimedHarvestingSource>
@@ -164,7 +164,7 @@ public class ItemTimedHarvestingSourceRenderer : ItemGatheringSourceRenderer<Ite
     {
     }
 
-    public override string SingularName => "Harvesting (Timed)";
+    public override string SingularName => Loc.T("Harvesting (Timed)");
 }
 
 public class ItemEphemeralMiningSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralMiningSource>
@@ -177,7 +177,7 @@ public class ItemEphemeralMiningSourceRenderer : ItemGatheringSourceRenderer<Ite
     {
     }
 
-    public override string SingularName => "Mining (Ephemeral)";
+    public override string SingularName => Loc.T("Mining (Ephemeral)");
 }
 
 public class ItemEphemeralQuarryingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralQuarryingSource>
@@ -189,7 +189,7 @@ public class ItemEphemeralQuarryingSourceRenderer : ItemGatheringSourceRenderer<
     {
     }
 
-    public override string SingularName => "Quarrying (Ephemeral)";
+    public override string SingularName => Loc.T("Quarrying (Ephemeral)");
 }
 
 public class ItemEphemeralLoggingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralLoggingSource>
@@ -201,7 +201,7 @@ public class ItemEphemeralLoggingSourceRenderer : ItemGatheringSourceRenderer<It
     {
     }
 
-    public override string SingularName => "Logging (Ephemeral)";
+    public override string SingularName => Loc.T("Logging (Ephemeral)");
 }
 
 public class ItemEphemeralHarvestingSourceRenderer : ItemGatheringSourceRenderer<ItemEphemeralHarvestingSource>
@@ -214,7 +214,7 @@ public class ItemEphemeralHarvestingSourceRenderer : ItemGatheringSourceRenderer
     {
     }
 
-    public override string SingularName => "Harvesting (Ephemeral)";
+    public override string SingularName => Loc.T("Harvesting (Ephemeral)");
 }
 
 public abstract class ItemGatheringSourceRenderer<T> : ItemInfoRenderer<T> where T : ItemGatheringSource
@@ -240,15 +240,15 @@ public abstract class ItemGatheringSourceRenderer<T> : ItemInfoRenderer<T> where
         var asSource = (ItemGatheringSource)source;
 
          var level = asSource.GatheringItem.Base.GatheringItemLevel.Value.GatheringItemLevel;
-         ImGui.Text("Level:" + (level == 0 ? "N/A" : level));
+         ImGui.Text(Loc.T("Level:") + (level == 0 ? Loc.T("N/A") : level));
          var stars = asSource.GatheringItem.Base.GatheringItemLevel.Value.Stars;
-         ImGui.Text("Stars:" + (stars == 0 ? "N/A" : stars));
+         ImGui.Text(Loc.T("Stars:") + (stars == 0 ? Loc.T("N/A") : stars));
          var perceptionRequired = asSource.GatheringItem.Base.PerceptionReq;
-         ImGui.Text("Perception Required:" + (perceptionRequired == 0 ? "N/A" : stars));
+         ImGui.Text(Loc.T("Perception Required:") + (perceptionRequired == 0 ? Loc.T("N/A") : stars));
 
          if (asSource.GatheringItem.AvailableAtTimedNode)
          {
-             ImGui.Text("Maps:");
+             ImGui.Text(Loc.T("Maps:"));
              using (ImRaii.PushIndent())
              {
                  foreach (var gatheringPoint in asSource.GatheringItem.GatheringPoints)
@@ -336,6 +336,6 @@ public abstract class ItemGatheringSourceRenderer<T> : ItemInfoRenderer<T> where
             starsString += "*";
         }
 
-        return $"Level {(level == 0 ? "N/A" : level)} ({starsString}) ({perceptionRequired} perception required)";
+        return Loc.F("Level {0} ({1}) ({2} perception required)", (level == 0 ? Loc.T("N/A") : level), starsString, perceptionRequired);
     };
 }

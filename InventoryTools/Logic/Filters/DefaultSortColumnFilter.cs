@@ -58,7 +58,7 @@ public class DefaultSortColumnFilter : ChoiceFilter<string>
         {
             return "";
         }
-        return column.Name ?? column.Column.Name;
+        return column.Name ?? Loc.T(column.Column.Name);
     }
 
     public DefaultSortColumnFilter(ILogger<DefaultSortColumnFilter> logger, ImGuiService imGuiService) : base(logger, imGuiService)

@@ -27,7 +27,7 @@ namespace InventoryTools.Logic.Columns.Abstract
         {
             get
             {
-                return "N/A";
+                return Loc.T("N/A");
             }
         }
         public override List<MessageBase>? Draw(FilterConfiguration configuration,
@@ -84,7 +84,7 @@ namespace InventoryTools.Logic.Columns.Abstract
         public override void Setup(FilterConfiguration filterConfiguration, ColumnConfiguration columnConfiguration,
             int columnIndex)
         {
-            ImGui.TableSetupColumn(columnConfiguration.Name ?? (RenderName ?? Name) ?? Name, ImGuiTableColumnFlags.WidthFixed, Width, (uint)columnIndex);
+            ImGui.TableSetupColumn(columnConfiguration.Name ?? Loc.T(RenderName ?? Name) ?? Name, ImGuiTableColumnFlags.WidthFixed, Width, (uint)columnIndex);
         }
     }
 }

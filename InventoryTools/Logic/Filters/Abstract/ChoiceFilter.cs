@@ -43,7 +43,7 @@ namespace InventoryTools.Logic.Filters.Abstract
             var choices = GetChoices(configuration);
             var activeChoice = CurrentValue(configuration);
 
-            var currentSearchCategory = activeChoice != null ? GetFormattedChoice(configuration, activeChoice) : "";
+            var currentSearchCategory = activeChoice != null ? Loc.T(GetFormattedChoice(configuration, activeChoice)) : "";
             ImGui.SetNextItemWidth(InputSize);
             using (var combo = ImRaii.Combo("##" + Key + "Combo", currentSearchCategory))
             {
@@ -59,7 +59,7 @@ namespace InventoryTools.Logic.Filters.Abstract
                             }
                         }
 
-                        var text = GetFormattedChoice(configuration, item).Replace("\u0002\u001F\u0001\u0003", "-");
+                        var text = Loc.T(GetFormattedChoice(configuration, item)).Replace("\u0002\u001F\u0001\u0003", "-");
                         if (text == "")
                         {
                             continue;
@@ -76,7 +76,7 @@ namespace InventoryTools.Logic.Filters.Abstract
             if (HasValueSet(configuration) && ShowReset)
             {
                 ImGui.SameLine();
-                if (ImGui.Button("Reset##" + Key + "Reset"))
+                if (ImGui.Button(Loc.T("Reset##") + Key + "Reset"))
                 {
                     ResetFilter(configuration);
                 }

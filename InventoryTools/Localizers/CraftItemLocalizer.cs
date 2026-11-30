@@ -26,8 +26,8 @@ public class CraftItemLocalizer
     {
         return craftItem.IngredientPreference.Type switch
         {
-            IngredientPreferenceType.Crafting => craftItem.Recipe?.CraftType?.FormattedName ?? (craftItem.Item.CompanyCraftSequence != null ? "Company Craft" : "Unknown"),
-            IngredientPreferenceType.None => "N/A",
+            IngredientPreferenceType.Crafting => craftItem.Recipe?.CraftType?.FormattedName ?? (craftItem.Item.CompanyCraftSequence != null ? Loc.T("Company Craft") : Loc.T("Unknown")),
+            IngredientPreferenceType.None => Loc.T("N/A"),
             _ => _ingredientPreferenceLocalizer.FormattedName(craftItem.IngredientPreference)
         };
     }

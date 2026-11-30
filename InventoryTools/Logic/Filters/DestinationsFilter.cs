@@ -46,7 +46,7 @@ namespace InventoryTools.Logic.Filters
         public override void Draw(FilterConfiguration configuration)
         {
             ImGui.NewLine();
-            ImGui.Text("Destination Information: ");
+            ImGui.Text(Loc.T("Destination Information: "));
             ImGui.SameLine();
             ImGuiService.HelpMarker(GetHelpText(configuration));
             var allCharacters = _characterMonitor.Characters;
@@ -86,7 +86,7 @@ namespace InventoryTools.Logic.Filters
             {
                 ImGui.PushStyleColor(ImGuiCol.Text,ImGuiColors.HealerGreen);
             }
-            ImGui.LabelText("##" + Key + "RetainerLabel", "Retainer Destinations" + ":");
+            ImGui.LabelText("##" + Key + "RetainerLabel", Loc.T("Retainer Destinations") + ":");
             if (destinations.Count != 0)
             {
                 ImGui.PopStyleColor();
@@ -122,7 +122,7 @@ namespace InventoryTools.Logic.Filters
             {
                 ImGui.PushStyleColor(ImGuiCol.Text,ImGuiColors.HealerGreen);
             }
-            ImGui.LabelText("##" + Key + "CharacterLabel", "Character Destinations" + ":");
+            ImGui.LabelText("##" + Key + "CharacterLabel", Loc.T("Character Destinations") + ":");
             if (destinations.Count != 0)
             {
                 ImGui.PopStyleColor();
@@ -158,7 +158,7 @@ namespace InventoryTools.Logic.Filters
             {
                 ImGui.PushStyleColor(ImGuiCol.Text,ImGuiColors.HealerGreen);
             }
-            ImGui.LabelText("##" + Key + "CharacterLabel", "Free Company Destinations" + ":");
+            ImGui.LabelText("##" + Key + "CharacterLabel", Loc.T("Free Company Destinations") + ":");
             if (destinations.Count != 0)
             {
                 ImGui.PopStyleColor();
@@ -194,7 +194,7 @@ namespace InventoryTools.Logic.Filters
             {
                 ImGui.PushStyleColor(ImGuiCol.Text,ImGuiColors.HealerGreen);
             }
-            ImGui.LabelText("##" + Key + "CharacterLabel", "Free Company Destinations" + ":");
+            ImGui.LabelText("##" + Key + "CharacterLabel", Loc.T("Free Company Destinations") + ":");
             if (destinations.Count != 0)
             {
                 ImGui.PopStyleColor();

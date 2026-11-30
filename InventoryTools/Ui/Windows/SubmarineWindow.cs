@@ -48,7 +48,7 @@ namespace InventoryTools.Ui
             }
             else
             {
-                WindowName = "Invalid Submarine Exploration";
+                WindowName = Loc.T("Invalid Submarine Exploration");
                 Key = "sepid_invalid";
                 _drops = new List<ItemRow>();
             }

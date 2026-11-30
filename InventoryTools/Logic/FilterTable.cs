@@ -181,8 +181,8 @@ namespace InventoryTools.Logic
                             using var tooltip = ImRaii.Tooltip();
                             if (tooltip)
                             {
-                                ImGui.Text("Extra Filters");
-                                ImGui.Text("Right Click: Clear All");
+                                ImGui.Text(Loc.T("Extra Filters"));
+                                ImGui.Text(Loc.T("Right Click: Clear All"));
                             }
                         }
                     }

@@ -19,7 +19,7 @@ public class ItemExteriorFurnitureSourceRenderer : ItemInfoRenderer<ItemExterior
 
     public override RendererType RendererType => RendererType.Use;
     public override ItemInfoType Type => ItemInfoType.ExteriorFurnitureItem;
-    public override string SingularName => "Exterior Furniture";
+    public override string SingularName => Loc.T("Exterior Furniture");
     public override string HelpText => "Can the item be placed outside houses?";
     public override bool ShouldGroup => true;
     public override IReadOnlyList<ItemInfoRenderCategory>? Categories => [ItemInfoRenderCategory.House];
@@ -37,6 +37,6 @@ public class ItemExteriorFurnitureSourceRenderer : ItemInfoRenderer<ItemExterior
     public override Func<ItemSource, string> GetDescription => source =>
     {
         var asSource = AsSource(source);
-        return "Can be placed outside a house.";
+        return Loc.T("Can be placed outside a house.");
     };
 }

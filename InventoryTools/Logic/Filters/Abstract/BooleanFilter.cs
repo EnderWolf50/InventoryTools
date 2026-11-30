@@ -25,15 +25,15 @@ namespace InventoryTools.Logic.Filters.Abstract
             var currentValue = CurrentValue(configuration);
             if (currentValue == null)
             {
-                return "N/A";
+                return Loc.T("N/A");
             }
 
             if (currentValue == true)
             {
-                return "Yes";
+                return Loc.T("Yes");
             }
 
-            return "No";
+            return Loc.T("No");
         }
 
         public bool? ConvertSelection(string selection)
@@ -96,7 +96,7 @@ namespace InventoryTools.Logic.Filters.Abstract
             if (HasValueSet(configuration) && ShowReset)
             {
                 ImGui.SameLine();
-                if (ImGui.Button("Reset##" + Key + "Reset"))
+                if (ImGui.Button(Loc.T("Reset##") + Key + "Reset"))
                 {
                     ResetFilter(configuration);
                 }

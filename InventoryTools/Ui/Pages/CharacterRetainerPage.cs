@@ -37,7 +37,7 @@ namespace InventoryTools.Ui.Pages
         {
         }
 
-        public override string Name { get; } = "Characters/Retainers";
+        public override string Name { get; } = Loc.T("Characters/Retainers");
 
         private ulong _selectedCharacter = 0;
         private uint _currentWorld = 0;
@@ -276,10 +276,10 @@ namespace InventoryTools.Ui.Pages
                     }
 
                     ImGui.Text("World: ");
-                    using var combo = ImRaii.Combo("##activeWorld", selectedWorld?.Name.ExtractText() ?? "All");
+                    using var combo = ImRaii.Combo("##activeWorld", selectedWorld?.Name.ExtractText() ?? Loc.T("All"));
                     if (combo.Success)
                     {
-                        if (ImGui.Selectable("All"))
+                        if (ImGui.Selectable(Loc.T("All")))
                         {
                             _currentWorld = 0;
                         }
@@ -322,12 +322,12 @@ namespace InventoryTools.Ui.Pages
                                 _newName = character.AlternativeName ?? "";
                             }
 
-                            ImGuiUtil.HoverTooltip("Edit name, set the name to blank to return it to the original name.");
+                            ImGuiUtil.HoverTooltip(Loc.T("Edit name, set the name to blank to return it to the original name."));
 
                             if (_editMode)
                             {
                                 var newName = _newName;
-                                ImGui.Text("Custom Name: ");
+                                ImGui.Text(Loc.T("Custom Name: "));
                                 ImGui.SameLine();
                                 if (ImGui.InputText("##customName", ref newName, 100))
                                 {
@@ -336,10 +336,10 @@ namespace InventoryTools.Ui.Pages
 
                                 if (character.AlternativeName != null && character.AlternativeName != character.Name)
                                 {
-                                    ImGui.Text("Original Name: " + character.Name);
+                                    ImGui.Text(Loc.T("Original Name: ") + character.Name);
                                 }
 
-                                if (ImGui.Button("Save"))
+                                if (ImGui.Button(Loc.T("Save")))
                                 {
                                     if (_newName == "" || _newName == character.Name)
                                     {
@@ -360,31 +360,31 @@ namespace InventoryTools.Ui.Pages
                             ImGui.Separator();
                             if (character.CharacterType is CharacterType.Character or CharacterType.Retainer )
                             {
-                                ImGui.Text("Level: " + character.Level);
-                                ImGui.Text("Gil: " + character.Gil);
-                                ImGui.Text("Gender: " + character.Gender);
-                                ImGui.Text("Free Company: " + character.FreeCompanyName);
-                                ImGui.Text("World: " + (character.World?.Name.ExtractText() ?? "Unknown"));
-                                ImGui.Text("Class/Job: " +
-                                           (character.ActualClassJob?.Base.Name.ExtractText().ToTitleCase() ?? "Unknown"));
+                                ImGui.Text(Loc.T("Level: ") + character.Level);
+                                ImGui.Text(Loc.T("Gil: ") + character.Gil);
+                                ImGui.Text(Loc.T("Gender: ") + character.Gender);
+                                ImGui.Text(Loc.T("Free Company: ") + character.FreeCompanyName);
+                                ImGui.Text("World: " + (character.World?.Name.ExtractText() ?? Loc.T("Unknown")));
+                                ImGui.Text(Loc.T("Class/Job: ") +
+                                           (character.ActualClassJob?.Base.Name.ExtractText().ToTitleCase() ?? Loc.T("Unknown")));
                             }
                             else if (character.CharacterType is CharacterType.Housing)
                             {
-                                ImGui.Text("World: " + (character.World?.Name.ExtractText() ?? "Unknown"));
-                                ImGui.Text("Plot Size: " + character.GetPlotSize());
-                                ImGui.Text("Location: " + character.HousingName);
-                                ImGui.Text("Owners: ");
+                                ImGui.Text("World: " + (character.World?.Name.ExtractText() ?? Loc.T("Unknown")));
+                                ImGui.Text(Loc.T("Plot Size: ") + character.GetPlotSize());
+                                ImGui.Text(Loc.T("Location: ") + character.HousingName);
+                                ImGui.Text(Loc.T("Owners: "));
                                 foreach (var ownerId in character.Owners)
                                 {
                                     var owner = _characterMonitor.GetCharacterById(ownerId);
-                                    var ownerName = owner?.FormattedName ?? "Missing Character";
+                                    var ownerName = owner?.FormattedName ?? Loc.T("Missing Character");
                                     ImGui.Text(ownerName);
                                 }
                             }
                             else if (character.CharacterType is CharacterType.FreeCompanyChest)
                             {
-                                ImGui.Text("World: " + (character.World?.Name.ExtractText() ?? "Unknown"));
-                                ImGui.Text("Related Characters: ");
+                                ImGui.Text("World: " + (character.World?.Name.ExtractText() ?? Loc.T("Unknown")));
+                                ImGui.Text(Loc.T("Related Characters: "));
                                 foreach (var relatedCharacter in _characterMonitor.GetFreeCompanyCharacters(character.CharacterId))
                                 {
                                     var relatedCharacterName = relatedCharacter.Value.FormattedName;
@@ -393,7 +393,7 @@ namespace InventoryTools.Ui.Pages
                             }
 
                             ImGui.NewLine();
-                            ImGui.Text("Inventories: ");
+                            ImGui.Text(Loc.T("Inventories: "));
                             ImGui.Separator();
                             var inventories =
                                 _inventoryMonitor.Inventories.ContainsKey(character.CharacterId)
@@ -499,13 +499,13 @@ namespace InventoryTools.Ui.Pages
                             }
                             else
                             {
-                                ImGui.Text("No inventories found.");
+                                ImGui.Text(Loc.T("No inventories found."));
                             }
 
                         }
                         else
                         {
-                            ImGui.Text("Invalid character selected.");
+                            ImGui.Text(Loc.T("Invalid character selected."));
                         }
                     }
                 }

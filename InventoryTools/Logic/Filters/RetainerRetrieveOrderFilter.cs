@@ -65,11 +65,11 @@ public class RetainerRetrieveOrderFilter : ChoiceFilter<RetainerRetrieveOrder>
         switch (choice)
         {
             case RetainerRetrieveOrder.RetrieveFirst:
-                return "Retrieve First";
+                return Loc.T("Retrieve First");
             case RetainerRetrieveOrder.RetrieveLast:
-                return "Retrieve Last";
+                return Loc.T("Retrieve Last");
         }
-        return "Unknown";
+        return Loc.T("Unknown");
     }
 
     public RetainerRetrieveOrderFilter(ILogger<RetainerRetrieveOrderFilter> logger, ImGuiService imGuiService) : base(logger, imGuiService)

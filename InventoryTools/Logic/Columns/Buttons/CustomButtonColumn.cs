@@ -19,10 +19,10 @@ public class CustomButtonColumn : ButtonColumn
     public CustomButtonColumn(StringColumnSetting.Factory stringColumnFactory, ICommandManager commandManager)
     {
         _commandManager = commandManager;
-        _actionSetting = stringColumnFactory.Invoke("cb_action", "Command",
+        _actionSetting = stringColumnFactory.Invoke("cb_action", Loc.T("Command"),
             "The command to run. A slash will automatically be added for you. You can add the ***Name*** to output the name of the item or ***ID*** to output the name of the item in the command.",
             "", "gather ***Name***");
-        _buttonText = stringColumnFactory.Invoke("cb_label", "Label", "The label to give the button.","","Button");
+        _buttonText = stringColumnFactory.Invoke("cb_label", Loc.T("Label"), "The label to give the button.","",Loc.T("Button"));
         Settings.Add(_buttonText);
         Settings.Add(_actionSetting);
     }

@@ -58,20 +58,20 @@ namespace InventoryTools.Logic.Filters.Abstract
                 ImGui.SameLine();
                 ImGuiService.HelpMarker(new List<string>()
                 {
-                    "When searching the following operators can be used to compare: ",
+                    Loc.T("When searching the following operators can be used to compare: "),
                     "",
-                    ">, >=, <, <=, =, for numerical comparisons" ,
-                    "=, for exact comparisons",
-                    "!, for inequality comparisons",
-                    "||, search multiple expressions using OR",
-                    "&&, search multiple expressions using AND"
+                    Loc.T(">, >=, <, <=, =, for numerical comparisons") ,
+                    Loc.T("=, for exact comparisons"),
+                    Loc.T("!, for inequality comparisons"),
+                    Loc.T("||, search multiple expressions using OR"),
+                    Loc.T("&&, search multiple expressions using AND")
                 });
             }
 
             if (HasValueSet(configuration) && ShowReset)
             {
                 ImGui.SameLine();
-                if (ImGui.Button("Reset##" + Key + "Reset"))
+                if (ImGui.Button(Loc.T("Reset##") + Key + "Reset"))
                 {
                     ResetFilter(configuration);
                 }

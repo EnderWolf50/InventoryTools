@@ -22,8 +22,8 @@ public class ItemSkybuilderInspectionUseRenderer : ItemSkybuilderInspectionSourc
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = AsSource(source);
-        ImGui.Text($"Reward: {asSource.Item.NameString}");
-        ImGui.Text($"Required: {asSource.InspectionData.AmountRequired}");
+        ImGui.Text(Loc.F("Reward: {0}", asSource.Item.NameString));
+        ImGui.Text(Loc.F("Required: {0}", asSource.InspectionData.AmountRequired));
     };
 }
 
@@ -39,15 +39,15 @@ public class ItemSkybuilderInspectionSourceRenderer : ItemInfoRenderer<ItemSkybu
     }
     public override RendererType RendererType => RendererType.Source;
     public override ItemInfoType Type => ItemInfoType.SkybuilderInspection;
-    public override string SingularName => "Sky Builder Inspection";
+    public override string SingularName => Loc.T("Sky Builder Inspection");
     public override string HelpText => "Can the item be inspected at the firmament to convert it into the approved form?";
     public override bool ShouldGroup => true;
 
     public override Action<ItemSource> DrawTooltip => source =>
     {
         var asSource = AsSource(source);
-        ImGui.Text($"Item Required: {asSource.CostItem?.NameString ?? "Unknown Item"}");
-        ImGui.Text($"Amount Required: {asSource.InspectionData.AmountRequired}");
+        ImGui.Text(Loc.F("Item Required: {0}", asSource.CostItem?.NameString ?? Loc.T("Unknown Item")));
+        ImGui.Text(Loc.F("Amount Required: {0}", asSource.InspectionData.AmountRequired));
     };
 
     public override Func<ItemSource, string> GetName => source =>

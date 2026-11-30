@@ -88,7 +88,7 @@ public class ImGuiMenuService
             _listService.Lists.Where(c => c.FilterType == FilterType.CuratedList).ToArray();
         if (curatedLists.Length != 0)
         {
-            using var menu = ImRaii.Menu("Add to Curated List");
+            using var menu = ImRaii.Menu(Loc.T("Add to Curated List"));
             if(menu)
             {
                 foreach (var filter in curatedLists)
@@ -101,7 +101,7 @@ public class ImGuiMenuService
             }
         }
 
-        if (ImGui.MenuItem("Add to new Curated List"))
+        if (ImGui.MenuItem(Loc.T("Add to new Curated List")))
         {
             var filter = _listService.AddNewCuratedList();
             filter.AddCuratedItem(new CuratedItem(searchResult.Item.RowId));
@@ -109,7 +109,7 @@ public class ImGuiMenuService
             filter.NeedsRefresh = true;
         }
 
-        if (filterConfiguration != null && searchResult.CuratedItem != null && ImGui.MenuItem("Remove from Curated List"))
+        if (filterConfiguration != null && searchResult.CuratedItem != null && ImGui.MenuItem(Loc.T("Remove from Curated List")))
         {
             filterConfiguration.RemoveCuratedItem(searchResult.CuratedItem);
             filterConfiguration.NeedsRefresh = true;
@@ -121,7 +121,7 @@ public class ImGuiMenuService
                 c.FilterType == Logic.FilterType.CraftFilter && !c.CraftListDefault).ToArray();
         if (craftFilters.Length != 0)
         {
-            using var menu = ImRaii.Menu("Add to Craft List");
+            using var menu = ImRaii.Menu(Loc.T("Add to Craft List"));
             if(menu)
             {
                 foreach (var filter in craftFilters)
@@ -135,7 +135,7 @@ public class ImGuiMenuService
             }
         }
 
-        if (ImGui.MenuItem("Add to new Craft List"))
+        if (ImGui.MenuItem(Loc.T("Add to new Craft List")))
         {
              var filter = _listService.AddNewCraftList();
              filter.CraftList.AddCraftItem(searchResult.Item.RowId);
@@ -143,7 +143,7 @@ public class ImGuiMenuService
              messages.Add(new FocusListMessage(typeof(CraftsWindow), filter));
              filter.NeedsRefresh = true;
         }
-        if (ImGui.MenuItem("Add to new Craft List (ephemeral)"))
+        if (ImGui.MenuItem(Loc.T("Add to new Craft List (ephemeral)")))
         {
              var filter = _listService.AddNewCraftList(null,true);
              filter.CraftList.AddCraftItem(searchResult.Item.RowId);
@@ -157,7 +157,7 @@ public class ImGuiMenuService
         {
             if (searchResult.CraftItem.IsOutputItem)
             {
-                if (ImGui.MenuItem("Remove from Craft List"))
+                if (ImGui.MenuItem(Loc.T("Remove from Craft List")))
                 {
                     filterConfiguration.CraftList.RemoveCraftItem(searchResult.Item.RowId, searchResult.CraftItem.Flags);
                     filterConfiguration.NeedsRefresh = true;
@@ -169,7 +169,7 @@ public class ImGuiMenuService
                 ImGui.Separator();
                 if (searchResult.Item.CompanyCraftSequence != null && searchResult.Item.CompanyCraftSequence.CompanyCraftParts.Length > 1)
                 {
-                    if (searchResult.CraftItem.Phase != null && ImGui.MenuItem("Switch to All Phases"))
+                    if (searchResult.CraftItem.Phase != null && ImGui.MenuItem(Loc.T("Switch to All Phases")))
                     {
                         filterConfiguration.CraftList.SetCraftPhase(searchResult.Item.RowId, null, searchResult.CraftItem.Phase);
                         filterConfiguration.NeedsRefresh = true;
@@ -250,19 +250,19 @@ public class ImGuiMenuService
     {
         ImGui.Text(searchResult.Item.NameString);
         ImGui.Separator();
-        if (ImGui.MenuItem("Open in Garland Tools"))
+        if (ImGui.MenuItem(Loc.T("Open in Garland Tools")))
         {
             $"https://www.garlandtools.org/db/#item/{searchResult.Item.GarlandToolsId}".OpenBrowser();
         }
-        if (ImGui.MenuItem("Open in Teamcraft"))
+        if (ImGui.MenuItem(Loc.T("Open in Teamcraft")))
         {
             $"https://ffxivteamcraft.com/db/en/item/{searchResult.Item.RowId}".OpenBrowser();
         }
-        if (ImGui.MenuItem("Open in Universalis"))
+        if (ImGui.MenuItem(Loc.T("Open in Universalis")))
         {
             $"https://universalis.app/market/{searchResult.Item.RowId}".OpenBrowser();
         }
-        if (ImGui.MenuItem("Open in Gamer Escape"))
+        if (ImGui.MenuItem(Loc.T("Open in Gamer Escape")))
         {
             var name = searchResult.Item.NameString.Replace(' ', '_');
             name = name.Replace('–', '-');
@@ -271,7 +271,7 @@ public class ImGuiMenuService
                 name = name.Substring(2);
             $"https://ffxiv.gamerescape.com/wiki/{HttpUtility.UrlEncode(name)}?useskin=Vector".OpenBrowser();
         }
-        if (ImGui.MenuItem("Open in Console Games Wiki"))
+        if (ImGui.MenuItem(Loc.T("Open in Console Games Wiki")))
         {
             var name = searchResult.Item.NameString.Replace("#"," ").Replace("  ", " ").Replace(' ', '_');
             name = name.Replace('–', '-');
@@ -281,22 +281,22 @@ public class ImGuiMenuService
             $"https://ffxiv.consolegameswiki.com/wiki/{HttpUtility.UrlEncode(name)}".OpenBrowser();
         }
         ImGui.Separator();
-        if (ImGui.MenuItem("Copy Name"))
+        if (ImGui.MenuItem(Loc.T("Copy Name")))
         {
             _clipboardService.CopyToClipboard(searchResult.Item.NameString);
         }
-        if (ImGui.MenuItem("Link"))
+        if (ImGui.MenuItem(Loc.T("Link")))
         {
             _chatUtilities.LinkItem(searchResult.Item);
         }
-        if (searchResult.Item.CanTryOn && ImGui.MenuItem("Try On"))
+        if (searchResult.Item.CanTryOn && ImGui.MenuItem(Loc.T("Try On")))
         {
             if (_tryOn.CanUseTryOn)
             {
                 _tryOn.TryOnItem(searchResult.Item);
             }
         }
-        if (ImGui.MenuItem("Search"))
+        if (ImGui.MenuItem(Loc.T("Search")))
         {
             messages.Add(new ItemSearchRequestedMessage(searchResult.Item.RowId, InventoryItem.ItemFlags.None));
         }
@@ -310,13 +310,13 @@ public class ImGuiMenuService
         ImGui.Separator();
 
         if (ImGui.MenuItem(_configuration.IsFavouriteItem(searchResult.Item.RowId)
-                ? "Unmark Favourite"
-                : "Mark Favourite"))
+                ? Loc.T("Unmark Favourite")
+                : Loc.T("Mark Favourite")))
         {
             _configuration.ToggleFavouriteItem(searchResult.Item.RowId);
         }
 
-        if (ImGui.MenuItem("More Information"))
+        if (ImGui.MenuItem(Loc.T("More Information")))
         {
             messages.Add(new OpenUintWindowMessage(typeof(ItemWindow), searchResult.Item.RowId));
         }
@@ -334,7 +334,7 @@ public class ImGuiMenuService
             hasActions = true;
             if (searchResult.Item.Recipes.Count == 1 || searchResult.CraftItem != null && searchResult.CraftItem.Recipe != null)
             {
-                if (ImGui.MenuItem("Open Crafting Log"))
+                if (ImGui.MenuItem(Loc.T("Open Crafting Log")))
                 {
                     if (searchResult.CraftItem?.Recipe != null)
                     {
@@ -349,13 +349,13 @@ public class ImGuiMenuService
 
             if (searchResult.Item.Recipes.Count > 1)
             {
-                using (var menu = ImRaii.Menu("Open Crafting Log(Recipes)"))
+                using (var menu = ImRaii.Menu(Loc.T("Open Crafting Log(Recipes)")))
                 {
                     if(menu)
                     {
                         foreach (var recipe in searchResult.Item.Recipes)
                         {
-                            if (ImGui.MenuItem(recipe.CraftType?.FormattedName ?? "Unknown"))
+                            if (ImGui.MenuItem(recipe.CraftType?.FormattedName ?? Loc.T("Unknown")))
                             {
                                 _gameInterface.OpenCraftingLog(searchResult.Item.RowId, recipe.RowId);
                             }
@@ -365,19 +365,19 @@ public class ImGuiMenuService
             }
         }
 
-        if (searchResult.Item.HasSourcesByCategory(ItemInfoCategory.Gathering) && ImGui.MenuItem("Open Gathering Log"))
+        if (searchResult.Item.HasSourcesByCategory(ItemInfoCategory.Gathering) && ImGui.MenuItem(Loc.T("Open Gathering Log")))
         {
             _gameInterface.OpenGatheringLog(searchResult.Item.RowId);
         }
 
-        if (searchResult.Item.ObtainedFishing && ImGui.MenuItem("Open Fishing Log"))
+        if (searchResult.Item.ObtainedFishing && ImGui.MenuItem(Loc.T("Open Fishing Log")))
         {
             _gameInterface.OpenFishingLog(searchResult.Item.RowId, searchResult.Item.ObtainedSpearFishing);
         }
 
         if (searchResult.Item.HasSourcesByCategory(ItemInfoCategory.Gathering))
         {
-            if (ImGui.MenuItem("Gather (Gatherbuddy)"))
+            if (ImGui.MenuItem(Loc.T("Gather (Gatherbuddy)")))
             {
                 _commandManager.ProcessCommand("/gather " + searchResult.Item.Base.Name.ExtractText());
             }
@@ -387,7 +387,7 @@ public class ImGuiMenuService
 
             var groupedGatheringSources = gatheringSources.SelectMany(c => c.GatheringItem.GatheringPoints).DistinctBy(c => c.RowId).GroupBy(c => c.Map.RowId).ToDictionary(c => c.Key, c => c);
 
-            using (var menu = ImRaii.Menu("Gather (Advanced)"))
+            using (var menu = ImRaii.Menu(Loc.T("Gather (Advanced)")))
             {
                 if(menu)
                 {
@@ -401,7 +401,7 @@ public class ImGuiMenuService
                                 foreach (var gatheringPoint in groupedGathering.Value.DistinctBy(c => (c.MapX, c.MapY)))
                                 {
                                     if (ImGui.MenuItem(
-                                            $"Teleport to ({gatheringPoint.GatheringPointNameRow.Base.Singular}) at ({gatheringPoint.MapX.ToString("N2", CultureInfo.InvariantCulture)}, {gatheringPoint.MapY.ToString("N2", CultureInfo.InvariantCulture)})"))
+                                            Loc.F("Teleport to ({0}) at ({1}, {2})", gatheringPoint.GatheringPointNameRow.Base.Singular, gatheringPoint.MapX.ToString("N2", CultureInfo.InvariantCulture), gatheringPoint.MapY.ToString("N2", CultureInfo.InvariantCulture))))
                                     {
                                         messages.Add(new RequestTeleportToGatheringPointRowMessage(gatheringPoint));
                                         _chatUtilities.PrintFullMapLink(gatheringPoint,
@@ -415,7 +415,7 @@ public class ImGuiMenuService
                 }
             }
 
-            using(var menu = ImRaii.Menu("Open Map"))
+            using(var menu = ImRaii.Menu(Loc.T("Open Map")))
             {
                 if (menu)
                 {
@@ -429,7 +429,7 @@ public class ImGuiMenuService
                                 foreach (var gatheringPoint in groupedGathering.Value.DistinctBy(c => (c.MapX, c.MapY)))
                                 {
                                     if (ImGui.MenuItem(
-                                            $"Open map to ({gatheringPoint.GatheringPointNameRow.Base.Singular}) at ({gatheringPoint.MapX.ToString("N2", CultureInfo.InvariantCulture)}, {gatheringPoint.MapY.ToString("N2", CultureInfo.InvariantCulture)})"))
+                                            Loc.F("Open map to ({0}) at ({1}, {2})", gatheringPoint.GatheringPointNameRow.Base.Singular, gatheringPoint.MapX.ToString("N2", CultureInfo.InvariantCulture), gatheringPoint.MapY.ToString("N2", CultureInfo.InvariantCulture))))
                                     {
                                         _chatUtilities.PrintFullMapLink(gatheringPoint,
                                             $"Lv. {gatheringPoint.GatheringPointBase.Base.GatheringLevel} {gatheringPoint.GatheringPointNameRow.Base.Singular.ExtractText().ToTitleCase()}");
@@ -446,11 +446,11 @@ public class ImGuiMenuService
         if (searchResult.Item.HasSourcesByType(ItemInfoType.Fishing))
         {
             hasActions = true;
-            if (ImGui.MenuItem("Gather (Gatherbuddy)"))
+            if (ImGui.MenuItem(Loc.T("Gather (Gatherbuddy)")))
             {
                 _commandManager.ProcessCommand("/gatherfish " + searchResult.Item.Base.Name.ExtractText());
             }
-            using(var menu = ImRaii.Menu("Gather (Advanced)"))
+            using(var menu = ImRaii.Menu(Loc.T("Gather (Advanced)")))
             {
                 if (menu)
                 {
@@ -475,7 +475,7 @@ public class ImGuiMenuService
                                              groupedGathering.Value.DistinctBy(c => (c.MapX, c.MapY)))
                                     {
                                         if (ImGui.MenuItem(
-                                                $"Teleport to ({fishingSpot.Base.PlaceName.Value.Name.ExtractText()}, {fishParameter.FishRecordType}) at ({fishingSpot.MapX.ToString("N2", CultureInfo.InvariantCulture)}, {fishingSpot.MapY.ToString("N2", CultureInfo.InvariantCulture)})"))
+                                                Loc.F("Teleport to ({0}, {1}) at ({2}, {3})", fishingSpot.Base.PlaceName.Value.Name.ExtractText(), fishParameter.FishRecordType, fishingSpot.MapX.ToString("N2", CultureInfo.InvariantCulture), fishingSpot.MapY.ToString("N2", CultureInfo.InvariantCulture))))
                                         {
                                             messages.Add(new RequestTeleportToFishingSpotRowMessage(fishingSpot));
                                             _chatUtilities.PrintFullMapLink(fishingSpot,
@@ -489,7 +489,7 @@ public class ImGuiMenuService
                     }
                 }
             }
-            using(var menu = ImRaii.Menu("Open Map"))
+            using(var menu = ImRaii.Menu(Loc.T("Open Map")))
             {
                 if (menu)
                 {
@@ -514,7 +514,7 @@ public class ImGuiMenuService
                                              groupedGathering.Value.DistinctBy(c => (c.MapX, c.MapY)))
                                     {
                                         if (ImGui.MenuItem(
-                                                $"Open map to ({fishingSpot.Base.PlaceName.Value.Name.ExtractText()}, {fishParameter.FishRecordType}) at ({fishingSpot.MapX.ToString("N2", CultureInfo.InvariantCulture)}, {fishingSpot.MapY.ToString("N2", CultureInfo.InvariantCulture)})"))
+                                                Loc.F("Open map to ({0}, {1}) at ({2}, {3})", fishingSpot.Base.PlaceName.Value.Name.ExtractText(), fishParameter.FishRecordType, fishingSpot.MapX.ToString("N2", CultureInfo.InvariantCulture), fishingSpot.MapY.ToString("N2", CultureInfo.InvariantCulture))))
                                         {
                                             _chatUtilities.PrintFullMapLink(fishingSpot,
                                                 $"Lv. {fishingSpot.Base.GatheringLevel} {fishingSpot.Base.FishingSpotCategory}");
@@ -533,12 +533,12 @@ public class ImGuiMenuService
         if (searchResult.Item.HasSourcesByType(ItemInfoType.Spearfishing))
         {
             hasActions = true;
-            if (ImGui.MenuItem("Gather (Gatherbuddy)"))
+            if (ImGui.MenuItem(Loc.T("Gather (Gatherbuddy)")))
             {
                 _commandManager.ProcessCommand("/gatherfish " + searchResult.Item.Base.Name.ExtractText());
             }
 
-            using (var gatherMenu = ImRaii.Menu("Gather (Advanced)"))
+            using (var gatherMenu = ImRaii.Menu(Loc.T("Gather (Advanced)")))
             {
                 if(gatherMenu)
                 {
@@ -562,7 +562,7 @@ public class ImGuiMenuService
                                                  (c.SpearfishingNotebook!.MapX, c.SpearfishingNotebook!.MapY)))
                                     {
                                         if (ImGui.MenuItem(
-                                                $"Teleport to ({fishingSpot.SpearfishingNotebook!.Base.PlaceName.Value.Name.ExtractText()}, {spearfishingItem.FishRecordType}) at ({fishingSpot.SpearfishingNotebook.MapX.ToString("N2", CultureInfo.InvariantCulture)}, {fishingSpot.SpearfishingNotebook.MapY.ToString("N2", CultureInfo.InvariantCulture)})"))
+                                                Loc.F("Teleport to ({0}, {1}) at ({2}, {3})", fishingSpot.SpearfishingNotebook!.Base.PlaceName.Value.Name.ExtractText(), spearfishingItem.FishRecordType, fishingSpot.SpearfishingNotebook.MapX.ToString("N2", CultureInfo.InvariantCulture), fishingSpot.SpearfishingNotebook.MapY.ToString("N2", CultureInfo.InvariantCulture))))
                                         {
                                             messages.Add(
                                                 new RequestTeleportToSpearFishingSpotRowMessage(fishingSpot
@@ -580,7 +580,7 @@ public class ImGuiMenuService
                 }
             }
 
-            using var openMapMenu = ImRaii.Menu("Open Map");
+            using var openMapMenu = ImRaii.Menu(Loc.T("Open Map"));
             if(openMapMenu)
             {
                 var gatheringSources = searchResult.Item
@@ -603,7 +603,7 @@ public class ImGuiMenuService
                                              (c.SpearfishingNotebook!.MapX, c.SpearfishingNotebook!.MapY)))
                                 {
                                     if (ImGui.MenuItem(
-                                            $"Open map to ({fishingSpot.SpearfishingNotebook!.Base.PlaceName.Value.Name.ExtractText()}, {spearfishingItem.FishRecordType}) at ({fishingSpot.SpearfishingNotebook.MapX.ToString("N2", CultureInfo.InvariantCulture)}, {fishingSpot.SpearfishingNotebook.MapY.ToString("N2", CultureInfo.InvariantCulture)})"))
+                                            Loc.F("Open map to ({0}, {1}) at ({2}, {3})", fishingSpot.SpearfishingNotebook!.Base.PlaceName.Value.Name.ExtractText(), spearfishingItem.FishRecordType, fishingSpot.SpearfishingNotebook.MapX.ToString("N2", CultureInfo.InvariantCulture), fishingSpot.SpearfishingNotebook.MapY.ToString("N2", CultureInfo.InvariantCulture))))
                                     {
                                         _chatUtilities.PrintFullMapLink(fishingSpot.SpearfishingNotebook!,
                                             $"Lv. {fishingSpot.Base.GatheringLevel}");
@@ -631,7 +631,7 @@ public class ImGuiMenuService
 
             if (hasShopSources)
             {
-                using (var menu = ImRaii.Menu("Buy"))
+                using (var menu = ImRaii.Menu(Loc.T("Buy")))
                 {
                     if (menu)
                     {
@@ -658,7 +658,7 @@ public class ImGuiMenuService
                                 {
                                     foreach (var shopSource in groupedShop.Value)
                                     {
-                                        if (ImGui.MenuItem(shopSource.Shop.Name + " - Teleport"))
+                                        if (ImGui.MenuItem(shopSource.Shop.Name + Loc.T(" - Teleport")))
                                         {
                                             var eNpcBaseRow = shopSource.Shop.ENpcs.FirstOrDefault(c =>
                                                 c.Locations.Any(d => d.Map.RowId == groupedShop.Key));
@@ -684,7 +684,7 @@ public class ImGuiMenuService
 
         if (searchResult.Item.HasSourcesByType(ItemInfoType.Monster))
         {
-            using (var menu = ImRaii.Menu("Hunt"))
+            using (var menu = ImRaii.Menu(Loc.T("Hunt")))
             {
                 if (menu)
                 {
@@ -710,7 +710,7 @@ public class ImGuiMenuService
                             {
                                 foreach (var spawn in groupedSpawn.Value)
                                 {
-                                    if (ImGui.MenuItem(spawn.BNpcName.Value.Singular.ToImGuiString().ToTitleCase() + $" - Teleport ({spawn.Position.X},{spawn.Position.Y})"))
+                                    if (ImGui.MenuItem(spawn.BNpcName.Value.Singular.ToImGuiString().ToTitleCase() + Loc.F(" - Teleport ({0},{1})", spawn.Position.X, spawn.Position.Y)))
                                     {
                                         messages.Add(
                                             new RequestTeleportToMapMessage(groupedSpawn.Key,

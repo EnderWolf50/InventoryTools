@@ -61,7 +61,7 @@ public class DefaultSortColumnDirectionFilter : ChoiceFilter<ImGuiSortDirection?
             return "";
         }
 
-        return choice == ImGuiSortDirection.Ascending ? "Ascending" : "Descending";
+        return choice == ImGuiSortDirection.Ascending ? Loc.T("Ascending") : Loc.T("Descending");
     }
 
     public DefaultSortColumnDirectionFilter(ILogger<DefaultSortColumnDirectionFilter> logger, ImGuiService imGuiService) : base(logger, imGuiService)

@@ -61,9 +61,9 @@ public class CraftEverythingElseGroupFilter : ChoiceFilter<EverythingElseGroupSe
         switch (choice)
         {
             case EverythingElseGroupSetting.Together:
-                return "Together";
+                return Loc.T("Together");
             case EverythingElseGroupSetting.ByClosestZone:
-                return "Zone";
+                return Loc.T("Zone");
         }
         return choice.ToString();
     }
