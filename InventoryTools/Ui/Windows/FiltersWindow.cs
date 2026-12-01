@@ -1456,7 +1456,8 @@ namespace InventoryTools.Ui
                         if (tabBar.Success)
                         {
                             var groupedFilters = _filterService.GroupedFilters;
-                            groupedFilters = groupedFilters.ToDictionary(c => c.Key, c => c.Value.Where(f => f.Name.ToLower().Contains(_filterSearch.ToLower()) || f.HelpText.ToLower().Contains(_filterSearch.ToLower())).ToList());
+                            groupedFilters = groupedFilters.ToDictionary(c => c.Key, c => c.Value.Where(f => f.Name.ToLower().Contains(_filterSearch.ToLower()) || f.HelpText.ToLower().Contains(_filterSearch.ToLower())
+                                || Loc.IsActive && (f.GetName(filterConfiguration).ToLower().Contains(_filterSearch.ToLower()) || f.GetHelpText(filterConfiguration).ToLower().Contains(_filterSearch.ToLower()))).ToList());
                             var hasResults = false;
                             foreach (var group in groupedFilters)
                             {

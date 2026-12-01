@@ -902,11 +902,11 @@ ad0cad828d	InventoryTools/Lists/ListService.cs	366	preserve	-	New Ephemeral List
 d146ad935b	InventoryTools/Lists/ListService.cs	385	preserve	-	N			
 e5b8591d89	InventoryTools/Lists/ListService.cs	393	preserve	-	New Curated List			default list name saved to config
 51feed4d80	InventoryTools/Lists/ListService.cs	402	preserve	-	 			
-4e92ad6734	InventoryTools/Lists/ListService.cs	877	log	-	Filters invalidated			
-b84c46a2a8	InventoryTools/Lists/ListService.cs	951	log	-	Starting service {type} ({this})			
-0a353e1c63	InventoryTools/Lists/ListService.cs	977	preserve	-	Default Craft List			saved in English; translated in FilterConfiguration.DisplayName
-673effa8b5	InventoryTools/Lists/ListService.cs	1096	log	-	Stopping service {Type} ({This})			
-c591123794	InventoryTools/Lists/ListService.cs	1106	log	-	Stopped service {Type} ({This})			
+4e92ad6734	InventoryTools/Lists/ListService.cs	883	log	-	Filters invalidated			
+b84c46a2a8	InventoryTools/Lists/ListService.cs	957	log	-	Starting service {type} ({this})			
+0a353e1c63	InventoryTools/Lists/ListService.cs	983	preserve	-	Default Craft List			saved in English; translated in FilterConfiguration.DisplayName
+673effa8b5	InventoryTools/Lists/ListService.cs	1102	log	-	Stopping service {Type} ({This})			
+c591123794	InventoryTools/Lists/ListService.cs	1112	log	-	Stopped service {Type} ({This})			
 47a4e10a44	InventoryTools/Lists/TableService.cs	49	internal-id	-	Table Queue			
 7b4cd7fb98	InventoryTools/Lists/TableService.cs	124	log	-	CraftTable: Refreshing			
 d8406aafdb	InventoryTools/Lists/TableService.cs	173	parser	-				
@@ -6148,61 +6148,61 @@ a44f6f4bf1	InventoryTools/Ui/Windows/FiltersWindow.cs	1440	translate	P1	Filter T
 f007ed5ac7	InventoryTools/Ui/Windows/FiltersWindow.cs	1448	internal-id	-				
 ef5f619e3f	InventoryTools/Ui/Windows/FiltersWindow.cs	1448	preserve	-	Search...			
 7da3264eb2	InventoryTools/Ui/Windows/FiltersWindow.cs	1454	internal-id	-	ConfigTabs			
-68a5cdecf3	InventoryTools/Ui/Windows/FiltersWindow.cs	1514	internal-id	-	craftColumns			
-d829faf536	InventoryTools/Ui/Windows/FiltersWindow.cs	1528	internal-id	-	otherFilters			
-79a15114ce	InventoryTools/Ui/Windows/FiltersWindow.cs	1584	translate	P1	No results found		找不到結果	
-c3d764f01d	InventoryTools/Ui/Windows/FiltersWindow.cs	1597	internal-id	-	BottomBar			
-4f0deae985	InventoryTools/Ui/Windows/FiltersWindow.cs	1602	translate	P1	You are currently editing the list's configuration. Press the tick on the right hand side to save configuration.		你目前正在編輯此列表的設定。按右側的勾號以儲存設定。	
-7b35852848	InventoryTools/Ui/Windows/FiltersWindow.cs	1608	preserve	-	bb_settings			
-389de24f64	InventoryTools/Ui/Windows/FiltersWindow.cs	1613	translate	P1	Return to the filter.		返回篩選。	
-97e5adf440	InventoryTools/Ui/Windows/FiltersWindow.cs	1620	internal-id	-	Main			
-02cc079159	InventoryTools/Ui/Windows/FiltersWindow.cs	1624	internal-id	-	TopBar			
-fc50ddee1c	InventoryTools/Ui/Windows/FiltersWindow.cs	1631	translate	P1	Highlight?	highlight=標示#glossary	標示？	
-64322d4d75	InventoryTools/Ui/Windows/FiltersWindow.cs	1631	internal-id	-				
-3c2321756b	InventoryTools/Ui/Windows/FiltersWindow.cs	1631	preserve	-	VisibilityCheckbox			
-8553556e4b	InventoryTools/Ui/Windows/FiltersWindow.cs	1648	translate	P1	When checked, any items matching the filter will be highlighted once you search in any of the columns.		勾選時，在任一欄位中搜尋後，所有符合篩選的道具都會被標示。	
-8dc55d18e5	InventoryTools/Ui/Windows/FiltersWindow.cs	1653	translate	P1	When checked, any items matching the filter will be highlighted.		勾選時，所有符合篩選的道具都會被標示。	
-95485e1f5d	InventoryTools/Ui/Windows/FiltersWindow.cs	1659	preserve	-	clearSearch			
-f465f80f87	InventoryTools/Ui/Windows/FiltersWindow.cs	1664	translate	P1	Clear the current search.		清除目前的搜尋。	
-16fa515d5a	InventoryTools/Ui/Windows/FiltersWindow.cs	1675	preserve	-	tb_oib			
-187f742d20	InventoryTools/Ui/Windows/FiltersWindow.cs	1680	translate	P1	Toggles the add item side bar.		切換新增道具側邊欄。	
-68e9e7f9e6	InventoryTools/Ui/Windows/FiltersWindow.cs	1686	preserve	-	edit			
-091cc8f6a0	InventoryTools/Ui/Windows/FiltersWindow.cs	1686	preserve	-	tb_edit			
-0db0228fd2	InventoryTools/Ui/Windows/FiltersWindow.cs	1691	translate	P1	Edit the list's configuration.		編輯此列表的設定。	
-3f034e8db1	InventoryTools/Ui/Windows/FiltersWindow.cs	1694	internal-id	-	Content			
-0cceef27f4	InventoryTools/Ui/Windows/FiltersWindow.cs	1715	internal-id	-	BottomBar			
-c6374430c5	InventoryTools/Ui/Windows/FiltersWindow.cs	1720	preserve	-	refresh-web			
-e81e20fd66	InventoryTools/Ui/Windows/FiltersWindow.cs	1720	preserve	-	refreshMarket			
-1a91b3aba1	InventoryTools/Ui/Windows/FiltersWindow.cs	1732	translate	P1	Refresh Market Prices	Market=市場#Addon:6556:0	重新整理市場價格	
-6270c4469e	InventoryTools/Ui/Windows/FiltersWindow.cs	1739	preserve	-	SubmarinePartsMenu			
-5ce7cef8e1	InventoryTools/Ui/Windows/FiltersWindow.cs	1743	translate	P1	Add Company Craft to List	Company=公會#Addon:297:0;Company=所屬軍隊#Addon:102466:0;!Craft=開始製作#Addon:14304:0	將公會製作加入列表	
-733e8305be	InventoryTools/Ui/Windows/FiltersWindow.cs	1767	translate	P1	Pending Market Requests: 	Market=市場#Addon:6556:0	待處理的市場請求：	
-52188af88d	InventoryTools/Ui/Windows/FiltersWindow.cs	1771	translate	P1	Total Cost NQ: 	!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0;NQ=普通#Addon:1434:0	總花費 普通：	
-b59272de08	InventoryTools/Ui/Windows/FiltersWindow.cs	1773	translate	P1	Total Cost HQ: 	!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	總花費 優質：	
-579bdcb5e9	InventoryTools/Ui/Windows/FiltersWindow.cs	1791	preserve	-	menu			
-1b28596b2a	InventoryTools/Ui/Windows/FiltersWindow.cs	1791	preserve	-	openMenu			
-90a6eb07a0	InventoryTools/Ui/Windows/FiltersWindow.cs	1799	preserve	-	openConfig			
-20dda7d8df	InventoryTools/Ui/Windows/FiltersWindow.cs	1804	translate	P1	Open the configuration window.		開啟設定視窗。	
-4986b752c2	InventoryTools/Ui/Windows/FiltersWindow.cs	1810	preserve	-	craft			
-95943d50d5	InventoryTools/Ui/Windows/FiltersWindow.cs	1810	preserve	-	openCraft			
-71d07e948b	InventoryTools/Ui/Windows/FiltersWindow.cs	1815	translate	P1	Open the craft window.		開啟製作視窗。	
-a769e79546	InventoryTools/Ui/Windows/FiltersWindow.cs	1823	preserve	-	clearHistory			
-257613dff8	InventoryTools/Ui/Windows/FiltersWindow.cs	1825	internal-id	-	confirmHistoryDelete			
-21eaf3bbed	InventoryTools/Ui/Windows/FiltersWindow.cs	1828	preserve	-	confirmHistoryDelete			
-13e9c178d0	InventoryTools/Ui/Windows/FiltersWindow.cs	1831	translate	P1	Are you sure you want to clear all your stored history?		確定要清除所有已儲存的歷史記錄嗎？	
-5998fd3286	InventoryTools/Ui/Windows/FiltersWindow.cs	1838	translate	P1	Clear your history.		清除你的歷史記錄。	
-c91af61653	InventoryTools/Ui/Windows/FiltersWindow.cs	1841	translate	P1	 items		 個道具	
-d6cde75c84	InventoryTools/Ui/Windows/FiltersWindow.cs	1845	translate	P1	 items		 個道具	
-b741c83c15	InventoryTools/Ui/Windows/FiltersWindow.cs	1852	translate	P1	 historical records		 筆歷史記錄	
-2b567f4819	InventoryTools/Ui/Windows/FiltersWindow.cs	1856	translate	P1	History tracking is currently disabled		歷史追蹤目前已停用	
-fd08bb14be	InventoryTools/Ui/Windows/FiltersWindow.cs	1862	translate	P1	No List		沒有列表	
-3315dd718f	InventoryTools/Ui/Windows/FiltersWindow.cs	1863	preserve	-	 | 			
-e9ee0c3cc6	InventoryTools/Ui/Windows/FiltersWindow.cs	1891	internal-id	-	RightClick			
-02266eff95	InventoryTools/Ui/Windows/FiltersWindow.cs	1894	preserve	-	RightClick			
-df14e23303	InventoryTools/Ui/Windows/FiltersWindow.cs	1902	internal-id	-	s_			
-3a763d0f4a	InventoryTools/Ui/Windows/FiltersWindow.cs	1904	preserve	-	bbadd_			
-7ce6b024c9	InventoryTools/Ui/Windows/FiltersWindow.cs	1948	preserve	-				
-4ae85ba355	InventoryTools/Ui/Windows/FiltersWindow.cs	1954	parser	-				
+68a5cdecf3	InventoryTools/Ui/Windows/FiltersWindow.cs	1515	internal-id	-	craftColumns			
+d829faf536	InventoryTools/Ui/Windows/FiltersWindow.cs	1529	internal-id	-	otherFilters			
+79a15114ce	InventoryTools/Ui/Windows/FiltersWindow.cs	1585	translate	P1	No results found		找不到結果	
+c3d764f01d	InventoryTools/Ui/Windows/FiltersWindow.cs	1598	internal-id	-	BottomBar			
+4f0deae985	InventoryTools/Ui/Windows/FiltersWindow.cs	1603	translate	P1	You are currently editing the list's configuration. Press the tick on the right hand side to save configuration.		你目前正在編輯此列表的設定。按右側的勾號以儲存設定。	
+7b35852848	InventoryTools/Ui/Windows/FiltersWindow.cs	1609	preserve	-	bb_settings			
+389de24f64	InventoryTools/Ui/Windows/FiltersWindow.cs	1614	translate	P1	Return to the filter.		返回篩選。	
+97e5adf440	InventoryTools/Ui/Windows/FiltersWindow.cs	1621	internal-id	-	Main			
+02cc079159	InventoryTools/Ui/Windows/FiltersWindow.cs	1625	internal-id	-	TopBar			
+fc50ddee1c	InventoryTools/Ui/Windows/FiltersWindow.cs	1632	translate	P1	Highlight?	highlight=標示#glossary	標示？	
+64322d4d75	InventoryTools/Ui/Windows/FiltersWindow.cs	1632	internal-id	-				
+3c2321756b	InventoryTools/Ui/Windows/FiltersWindow.cs	1632	preserve	-	VisibilityCheckbox			
+8553556e4b	InventoryTools/Ui/Windows/FiltersWindow.cs	1649	translate	P1	When checked, any items matching the filter will be highlighted once you search in any of the columns.		勾選時，在任一欄位中搜尋後，所有符合篩選的道具都會被標示。	
+8dc55d18e5	InventoryTools/Ui/Windows/FiltersWindow.cs	1654	translate	P1	When checked, any items matching the filter will be highlighted.		勾選時，所有符合篩選的道具都會被標示。	
+95485e1f5d	InventoryTools/Ui/Windows/FiltersWindow.cs	1660	preserve	-	clearSearch			
+f465f80f87	InventoryTools/Ui/Windows/FiltersWindow.cs	1665	translate	P1	Clear the current search.		清除目前的搜尋。	
+16fa515d5a	InventoryTools/Ui/Windows/FiltersWindow.cs	1676	preserve	-	tb_oib			
+187f742d20	InventoryTools/Ui/Windows/FiltersWindow.cs	1681	translate	P1	Toggles the add item side bar.		切換新增道具側邊欄。	
+68e9e7f9e6	InventoryTools/Ui/Windows/FiltersWindow.cs	1687	preserve	-	edit			
+091cc8f6a0	InventoryTools/Ui/Windows/FiltersWindow.cs	1687	preserve	-	tb_edit			
+0db0228fd2	InventoryTools/Ui/Windows/FiltersWindow.cs	1692	translate	P1	Edit the list's configuration.		編輯此列表的設定。	
+3f034e8db1	InventoryTools/Ui/Windows/FiltersWindow.cs	1695	internal-id	-	Content			
+0cceef27f4	InventoryTools/Ui/Windows/FiltersWindow.cs	1716	internal-id	-	BottomBar			
+c6374430c5	InventoryTools/Ui/Windows/FiltersWindow.cs	1721	preserve	-	refresh-web			
+e81e20fd66	InventoryTools/Ui/Windows/FiltersWindow.cs	1721	preserve	-	refreshMarket			
+1a91b3aba1	InventoryTools/Ui/Windows/FiltersWindow.cs	1733	translate	P1	Refresh Market Prices	Market=市場#Addon:6556:0	重新整理市場價格	
+6270c4469e	InventoryTools/Ui/Windows/FiltersWindow.cs	1740	preserve	-	SubmarinePartsMenu			
+5ce7cef8e1	InventoryTools/Ui/Windows/FiltersWindow.cs	1744	translate	P1	Add Company Craft to List	Company=公會#Addon:297:0;Company=所屬軍隊#Addon:102466:0;!Craft=開始製作#Addon:14304:0	將公會製作加入列表	
+733e8305be	InventoryTools/Ui/Windows/FiltersWindow.cs	1768	translate	P1	Pending Market Requests: 	Market=市場#Addon:6556:0	待處理的市場請求：	
+52188af88d	InventoryTools/Ui/Windows/FiltersWindow.cs	1772	translate	P1	Total Cost NQ: 	!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0;NQ=普通#Addon:1434:0	總花費 普通：	
+b59272de08	InventoryTools/Ui/Windows/FiltersWindow.cs	1774	translate	P1	Total Cost HQ: 	!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	總花費 優質：	
+579bdcb5e9	InventoryTools/Ui/Windows/FiltersWindow.cs	1792	preserve	-	menu			
+1b28596b2a	InventoryTools/Ui/Windows/FiltersWindow.cs	1792	preserve	-	openMenu			
+90a6eb07a0	InventoryTools/Ui/Windows/FiltersWindow.cs	1800	preserve	-	openConfig			
+20dda7d8df	InventoryTools/Ui/Windows/FiltersWindow.cs	1805	translate	P1	Open the configuration window.		開啟設定視窗。	
+4986b752c2	InventoryTools/Ui/Windows/FiltersWindow.cs	1811	preserve	-	craft			
+95943d50d5	InventoryTools/Ui/Windows/FiltersWindow.cs	1811	preserve	-	openCraft			
+71d07e948b	InventoryTools/Ui/Windows/FiltersWindow.cs	1816	translate	P1	Open the craft window.		開啟製作視窗。	
+a769e79546	InventoryTools/Ui/Windows/FiltersWindow.cs	1824	preserve	-	clearHistory			
+257613dff8	InventoryTools/Ui/Windows/FiltersWindow.cs	1826	internal-id	-	confirmHistoryDelete			
+21eaf3bbed	InventoryTools/Ui/Windows/FiltersWindow.cs	1829	preserve	-	confirmHistoryDelete			
+13e9c178d0	InventoryTools/Ui/Windows/FiltersWindow.cs	1832	translate	P1	Are you sure you want to clear all your stored history?		確定要清除所有已儲存的歷史記錄嗎？	
+5998fd3286	InventoryTools/Ui/Windows/FiltersWindow.cs	1839	translate	P1	Clear your history.		清除你的歷史記錄。	
+c91af61653	InventoryTools/Ui/Windows/FiltersWindow.cs	1842	translate	P1	 items		 個道具	
+d6cde75c84	InventoryTools/Ui/Windows/FiltersWindow.cs	1846	translate	P1	 items		 個道具	
+b741c83c15	InventoryTools/Ui/Windows/FiltersWindow.cs	1853	translate	P1	 historical records		 筆歷史記錄	
+2b567f4819	InventoryTools/Ui/Windows/FiltersWindow.cs	1857	translate	P1	History tracking is currently disabled		歷史追蹤目前已停用	
+fd08bb14be	InventoryTools/Ui/Windows/FiltersWindow.cs	1863	translate	P1	No List		沒有列表	
+3315dd718f	InventoryTools/Ui/Windows/FiltersWindow.cs	1864	preserve	-	 | 			
+e9ee0c3cc6	InventoryTools/Ui/Windows/FiltersWindow.cs	1892	internal-id	-	RightClick			
+02266eff95	InventoryTools/Ui/Windows/FiltersWindow.cs	1895	preserve	-	RightClick			
+df14e23303	InventoryTools/Ui/Windows/FiltersWindow.cs	1903	internal-id	-	s_			
+3a763d0f4a	InventoryTools/Ui/Windows/FiltersWindow.cs	1905	preserve	-	bbadd_			
+7ce6b024c9	InventoryTools/Ui/Windows/FiltersWindow.cs	1949	preserve	-				
+4ae85ba355	InventoryTools/Ui/Windows/FiltersWindow.cs	1955	parser	-				
 622fe724e1	InventoryTools/Ui/Windows/GenericWindow.cs	10	preserve	-				
 0a4e235876	InventoryTools/Ui/Windows/HelpWindow.cs	18	internal-id	-	Help Window			
 461d25c920	InventoryTools/Ui/Windows/HelpWindow.cs	24	translate	P0	Help		幫助	

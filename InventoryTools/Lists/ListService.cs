@@ -548,6 +548,12 @@ namespace InventoryTools.Lists
                 return _lists.First(c => c.Value.Name == name).Value;
             }
 
+            // A default list keeps its English name and is drawn translated, so under tw the name read off the screen finds it too.
+            if (Loc.IsActive && _lists.Any(c => c.Value.DisplayName == name))
+            {
+                return _lists.First(c => c.Value.DisplayName == name).Value;
+            }
+
             return null;
         }
 
