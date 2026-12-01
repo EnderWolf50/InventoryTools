@@ -759,7 +759,7 @@ e5b8591d89	InventoryTools/Lists/ListService.cs	393	preserve	-	New Curated List		
 51feed4d80	InventoryTools/Lists/ListService.cs	402	preserve	-	 			
 4e92ad6734	InventoryTools/Lists/ListService.cs	877	log	-	Filters invalidated			
 b84c46a2a8	InventoryTools/Lists/ListService.cs	951	log	-	Starting service {type} ({this})			
-0a353e1c63	InventoryTools/Lists/ListService.cs	977	translate	P1	Default Craft List	!Craft=開始製作#Addon:14304:0	預設製作清單	default list name stored in configuration
+0a353e1c63	InventoryTools/Lists/ListService.cs	977	translate	P1	Default Craft List	!Craft=開始製作#Addon:14304:0	預設製作列表	default list name stored in configuration
 673effa8b5	InventoryTools/Lists/ListService.cs	1096	log	-	Stopping service {Type} ({This})			
 c591123794	InventoryTools/Lists/ListService.cs	1106	log	-	Stopped service {Type} ({This})			
 47a4e10a44	InventoryTools/Lists/TableService.cs	49	internal-id	-	Table Queue			
