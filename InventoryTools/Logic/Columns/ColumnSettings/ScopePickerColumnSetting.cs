@@ -1,3 +1,4 @@
+using InventoryTools.Extensions;
 using System.Collections.Generic;
 using System.Linq;
 using System.Numerics;
@@ -104,7 +105,7 @@ public class ScopePickerColumnSetting : ColumnSetting<List<InventorySearchScope>
             ImGui.Text(Loc.T("The following inventories will be searched in: "));
             foreach (var s in _categories)
             {
-                ImGui.TextUnformatted((s.Character?.Name ?? Loc.T("Unknown Character")) + " - " + (string.Join(", ", s.Category.Select(c => c.FormattedDetailedName()).ToList())));
+                ImGui.TextUnformatted((s.Character?.Name ?? Loc.T("Unknown Character")) + " - " + (string.Join(", ", s.Category.Select(c => InventoryNames.DetailedName(c)).ToList())));
             }
         }
 

@@ -1,3 +1,4 @@
+using InventoryTools.Extensions;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -90,7 +91,7 @@ public class RetainerTasksWindow : GenericTabbedTable<RetainerTaskRow>, IMenuWin
                 },
                 Draw = (ex, tabId) =>
                 {
-                    ImGui.TextUnformatted(ex.RetainerTaskType.FormattedName());
+                    ImGui.TextUnformatted(InventoryNames.Name(ex.RetainerTaskType));
                 },
                 AllTabOnly = true
             },
@@ -273,7 +274,7 @@ public class RetainerTasksWindow : GenericTabbedTable<RetainerTaskRow>, IMenuWin
                 }
             },
         };
-        _tabs = Enum.GetValues<RetainerTaskType>().Where(c => c != RetainerTaskType.Unknown).ToDictionary(c => (uint)c, c =>c.FormattedName());
+        _tabs = Enum.GetValues<RetainerTaskType>().Where(c => c != RetainerTaskType.Unknown).ToDictionary(c => (uint)c, c =>InventoryNames.Name(c));
         _items = new Dictionary<uint, List<RetainerTaskRow>>();
         _filteredItems = new Dictionary<uint, List<RetainerTaskRow>>();
     }

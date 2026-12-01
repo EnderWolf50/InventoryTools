@@ -1,3 +1,4 @@
+using InventoryTools.Extensions;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -118,7 +119,7 @@ public class InventoryScopePicker
                     {
                         foreach (var category in searchScope.Categories)
                         {
-                            ImGui.Text(category.FormattedDetailedName());
+                            ImGui.Text(InventoryNames.DetailedName(category));
                         }
                     }
                 }
@@ -177,7 +178,7 @@ public class InventoryScopePicker
                                         {
                                             foreach (var category in searchScope.Categories)
                                             {
-                                                ImGui.Text(category.FormattedDetailedName());
+                                                ImGui.Text(InventoryNames.DetailedName(category));
                                             }
                                         }
                                     }
@@ -323,7 +324,7 @@ public class InventoryScopePicker
                                     string categoryPreview;
                                     if (_selectedScope.Categories != null)
                                     {
-                                        categoryPreview = String.Join(", ", _selectedScope.Categories.Select(c => c.FormattedDetailedName()));
+                                        categoryPreview = String.Join(", ", _selectedScope.Categories.Select(c => InventoryNames.DetailedName(c)));
                                     }
                                     else
                                     {
@@ -347,7 +348,7 @@ public class InventoryScopePicker
                                             }
                                             foreach (var category in inventoryCategories)
                                             {
-                                                if (ImGui.Selectable(category.FormattedDetailedName(), _selectedScope.Categories?.Contains(category) ?? false))
+                                                if (ImGui.Selectable(InventoryNames.DetailedName(category), _selectedScope.Categories?.Contains(category) ?? false))
                                                 {
                                                     if (_selectedScope.Categories == null)
                                                     {

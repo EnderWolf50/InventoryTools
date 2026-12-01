@@ -150,7 +150,7 @@ b104e26ef3	InventoryTools/Debuggers/CharacterDebuggerPane.cs	154	translate	P2	Ha
 8a32b5e1ef	InventoryTools/Debuggers/CharacterDebuggerPane.cs	157	translate	P2	Yes			
 80e6658b1b	InventoryTools/Debuggers/CharacterDebuggerPane.cs	158	translate	P2	No			
 80118ed21f	InventoryTools/Debuggers/CharacterDebuggerPane.cs	164	translate	P2	Worlds			
-9d4eb7da9c	InventoryTools/Debuggers/CharacterDebuggerPane.cs	167	translate	P2	World {0}	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		
+9d4eb7da9c	InventoryTools/Debuggers/CharacterDebuggerPane.cs	167	translate	P2	World {0}	World=伺服器#glossary		
 54ca519a92	InventoryTools/Debuggers/CharacterDebuggerPane.cs	170	translate	P2	Characters	Characters=角色#Addon:9874:0		
 e5bfaa5f95	InventoryTools/Debuggers/CharacterDebuggerPane.cs	173	preserve	-	{0}: {1}			
 2a68566522	InventoryTools/Debuggers/CharacterDebuggerPane.cs	176	translate	P2	Retainers			
@@ -501,7 +501,7 @@ a922dde4fa	InventoryTools/Extensions/FilterCategoryExtensions.cs	18	translate	P1
 2da95ef307	InventoryTools/Extensions/FilterCategoryExtensions.cs	21	translate	P1	Craft Columns	!Craft=開始製作#Addon:14304:0	製作欄位	
 8551712152	InventoryTools/Extensions/FilterCategoryExtensions.cs	22	translate	P1	Ingredient Sourcing		材料來源	glossary: Ingredient Sourcing=材料來源
 2cd2c68825	InventoryTools/Extensions/FilterCategoryExtensions.cs	23	translate	P1	Zone Preference	zone=區域#glossary	區域偏好	glossary: Zone Preference=區域偏好
-6755e0ae95	InventoryTools/Extensions/FilterCategoryExtensions.cs	24	translate	P1	World Price Preference	World=World#Addon:13634:0	World 價格偏好	
+6755e0ae95	InventoryTools/Extensions/FilterCategoryExtensions.cs	24	translate	P1	World Price Preference	World=伺服器#glossary	伺服器價格偏好	
 99a5b2bcd0	InventoryTools/Extensions/FilterCategoryExtensions.cs	25	translate	P1	Sources		來源	
 75b456d477	InventoryTools/Extensions/FilterCategoryExtensions.cs	26	translate	P1	Uses		用途	
 6377bd5123	InventoryTools/Extensions/FilterCategoryExtensions.cs	27	translate	P1	Source (Categories)		來源（分類）	
@@ -542,6 +542,131 @@ dedf94eb33	InventoryTools/Extensions/FilterTypeExtensions.cs	17	translate	P1	Cur
 913d703d1d	InventoryTools/Extensions/ITextureProviderExtensions.cs	13	internal-id	-	ui/uld/{0}.tex			
 2337f2e7b3	InventoryTools/Extensions/ITextureProviderExtensions.cs	19	preserve	-	Images			
 f0d7c484d8	InventoryTools/Extensions/ITextureProviderExtensions.cs	19	preserve	-	{0}.png			
+d9d4c55e71	InventoryTools/Extensions/InventoryNames.cs	15	translate	P1	Bags		物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+bd4a99b5f0	InventoryTools/Extensions/InventoryNames.cs	16	translate	P1	Saddle Bags		陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+938f140bf2	InventoryTools/Extensions/InventoryNames.cs	17	translate	P1	Premium Saddle Bags		額外陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7de2c7090e	InventoryTools/Extensions/InventoryNames.cs	18	translate	P1	Free Company Bags	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會儲物櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+005edad881	InventoryTools/Extensions/InventoryNames.cs	19	translate	P1	Armoury Chest	Armoury Chest=兵裝庫#Addon:1370:0	兵裝庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+2a0cb33d69	InventoryTools/Extensions/InventoryNames.cs	20	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+0a019a47d2	InventoryTools/Extensions/InventoryNames.cs	21	translate	P1	Equipped	Equipped=裝備中#Addon:1391:0	裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+77da3366b3	InventoryTools/Extensions/InventoryNames.cs	22	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c6e853bb88	InventoryTools/Extensions/InventoryNames.cs	23	translate	P1	Bags		物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+29a7dee62f	InventoryTools/Extensions/InventoryNames.cs	24	translate	P1	Market	Market=市場#Addon:6556:0	市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+289c69885a	InventoryTools/Extensions/InventoryNames.cs	25	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+0453051c6d	InventoryTools/Extensions/InventoryNames.cs	26	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fc230f1e19	InventoryTools/Extensions/InventoryNames.cs	27	translate	P1	Housing Exterior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+d68743832d	InventoryTools/Extensions/InventoryNames.cs	28	translate	P1	Housing Exterior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋外部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+2c62a08d7a	InventoryTools/Extensions/InventoryNames.cs	29	translate	P1	Housing Exterior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+589b585f08	InventoryTools/Extensions/InventoryNames.cs	30	translate	P1	Housing Interior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+8b63676444	InventoryTools/Extensions/InventoryNames.cs	31	translate	P1	Housing Interior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋內部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+63a05b0870	InventoryTools/Extensions/InventoryNames.cs	32	translate	P1	Housing Interior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋內部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ec60c1996e	InventoryTools/Extensions/InventoryNames.cs	33	translate	P1	Equipped	Equipped=裝備中#Addon:1391:0	裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+e456f2a98e	InventoryTools/Extensions/InventoryNames.cs	39	translate	P1	Main Bags - 1		主要物品欄 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b90b7ad634	InventoryTools/Extensions/InventoryNames.cs	40	translate	P1	Main Bags - 2		主要物品欄 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ea87544ef8	InventoryTools/Extensions/InventoryNames.cs	41	translate	P1	Main Bags - 3		主要物品欄 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+30cd4141c3	InventoryTools/Extensions/InventoryNames.cs	42	translate	P1	Main Bags - 4		主要物品欄 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+3d9130ef76	InventoryTools/Extensions/InventoryNames.cs	43	translate	P1	Gearset - 1		套裝 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+a3c7305467	InventoryTools/Extensions/InventoryNames.cs	44	translate	P1	Gearset - 2		套裝 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+5d0b548aef	InventoryTools/Extensions/InventoryNames.cs	45	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+528f50edf2	InventoryTools/Extensions/InventoryNames.cs	46	translate	P1	Crystal	CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+8879813d7a	InventoryTools/Extensions/InventoryNames.cs	47	translate	P1	Mail		郵件	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c7c4446438	InventoryTools/Extensions/InventoryNames.cs	48	translate	P1	Key Item	Key Item=任務道具#Action:1:0	任務道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+317bd353e6	InventoryTools/Extensions/InventoryNames.cs	49	translate	P1	Hand-in		遞交	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+6f2efbba5a	InventoryTools/Extensions/InventoryNames.cs	50	translate	P1	Damaged Gear	Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	損壞的裝備	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+62dbfed883	InventoryTools/Extensions/InventoryNames.cs	51	translate	P1	Examine	Examine=查看#Addon:58:0	查看	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+5a05079e2e	InventoryTools/Extensions/InventoryNames.cs	52	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+d63e236f85	InventoryTools/Extensions/InventoryNames.cs	53	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+2743b9c85b	InventoryTools/Extensions/InventoryNames.cs	54	translate	P1	Free Company Currency	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	公會貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+db1ffb4875	InventoryTools/Extensions/InventoryNames.cs	55	translate	P1	Armoury - Off Hand	Armoury=兵裝庫#Addon:775:0;Off Hand=副手#Addon:739:0	兵裝庫 - 副手	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+dde89e5264	InventoryTools/Extensions/InventoryNames.cs	56	translate	P1	Armoury - Head	Armoury=兵裝庫#Addon:775:0;Head=頭部#Addon:740:0;Head=頭部裝備#Addon:4950:0;Head=・頭部#Addon:11983:0	兵裝庫 - 頭部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+19495b2a21	InventoryTools/Extensions/InventoryNames.cs	57	translate	P1	Armoury - Body	Armoury=兵裝庫#Addon:775:0;Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	兵裝庫 - 身體	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c5bcad64d9	InventoryTools/Extensions/InventoryNames.cs	58	translate	P1	Armoury - Hand	Armoury=兵裝庫#Addon:775:0	兵裝庫 - 手臂	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+5f7230e497	InventoryTools/Extensions/InventoryNames.cs	59	translate	P1	Armoury - Waist	Armoury=兵裝庫#Addon:775:0;Waist=腰帶#Addon:743:0	兵裝庫 - 腰帶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c3af8f7793	InventoryTools/Extensions/InventoryNames.cs	60	translate	P1	Armoury - Legs	Armoury=兵裝庫#Addon:775:0;Legs=腿部#Addon:744:0;Legs=腿部裝備#Addon:4954:0;Legs=・腿部#Addon:11986:0	兵裝庫 - 腿部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+1df95fdfed	InventoryTools/Extensions/InventoryNames.cs	61	translate	P1	Armoury - Feet	Armoury=兵裝庫#Addon:775:0;Feet=腳部#Addon:745:0;Feet=・腳部#Addon:11987:0	兵裝庫 - 腳部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+6b011345e7	InventoryTools/Extensions/InventoryNames.cs	62	translate	P1	Armoury - Ears	Armoury=兵裝庫#Addon:775:0;Ears=耳部#Addon:746:0	兵裝庫 - 耳部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c04f771ddd	InventoryTools/Extensions/InventoryNames.cs	63	translate	P1	Armoury - Neck	Armoury=兵裝庫#Addon:775:0;Neck=頸部#Addon:747:0	兵裝庫 - 頸部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7e230ad58f	InventoryTools/Extensions/InventoryNames.cs	64	translate	P1	Armoury - Wrist	Armoury=兵裝庫#Addon:775:0	兵裝庫 - 腕部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+f2f53bfbe3	InventoryTools/Extensions/InventoryNames.cs	65	translate	P1	Armoury - Rings	Armoury=兵裝庫#Addon:775:0;Rings=戒指#Addon:1384:0	兵裝庫 - 戒指	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+342d9dc9a3	InventoryTools/Extensions/InventoryNames.cs	66	translate	P1	Armoury - Soul Crystals	Armoury=兵裝庫#Addon:775:0;Soul Crystals=靈魂水晶#ItemSearchCategory:61:0;Soul Crystals=発掘されたソウルクリスタル(仮)#EventItem:2000936:2	兵裝庫 - 靈魂水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fadb04fd5a	InventoryTools/Extensions/InventoryNames.cs	67	translate	P1	Armoury - Main Hand	Armoury=兵裝庫#Addon:775:0;Main Hand=主手#Addon:738:0;Main Hand=主手分類#Addon:12226:0	兵裝庫 - 主手	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fe664deff6	InventoryTools/Extensions/InventoryNames.cs	68	translate	P1	Saddlebag - 1	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+09976af9ce	InventoryTools/Extensions/InventoryNames.cs	69	translate	P1	Saddlebag - 2	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+10cb0f1e94	InventoryTools/Extensions/InventoryNames.cs	70	translate	P1	Premium Saddlebag - 1	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+8e07131109	InventoryTools/Extensions/InventoryNames.cs	71	translate	P1	Premium Saddlebag - 2	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+729a874f39	InventoryTools/Extensions/InventoryNames.cs	72	translate	P1	Retainer Bag - 1	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+959897e158	InventoryTools/Extensions/InventoryNames.cs	73	translate	P1	Retainer Bag - 2	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+50f73828ad	InventoryTools/Extensions/InventoryNames.cs	74	translate	P1	Retainer Bag - 3	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+05676ba31d	InventoryTools/Extensions/InventoryNames.cs	75	translate	P1	Retainer Bag - 4	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+9e3520be7b	InventoryTools/Extensions/InventoryNames.cs	76	translate	P1	Retainer Bag - 5	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+5df699f7a3	InventoryTools/Extensions/InventoryNames.cs	77	translate	P1	Retainer Bag - 6	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ed2e04e10b	InventoryTools/Extensions/InventoryNames.cs	78	translate	P1	Retainer Bag - 7	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7063c090a2	InventoryTools/Extensions/InventoryNames.cs	79	translate	P1	Retainer Equipped Gear	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Equipped=裝備中#Addon:1391:0;Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	僱員裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b3d06324ca	InventoryTools/Extensions/InventoryNames.cs	80	translate	P1	Retainer Gil	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	僱員 Gil	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+1254939e16	InventoryTools/Extensions/InventoryNames.cs	81	translate	P1	Retainer Crystal	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	僱員水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+991191007f	InventoryTools/Extensions/InventoryNames.cs	82	translate	P1	Retainer Market	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Market=市場#Addon:6556:0	僱員市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+a4508fbbb1	InventoryTools/Extensions/InventoryNames.cs	83	translate	P1	Free Company Bag - 1	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+da42d647a9	InventoryTools/Extensions/InventoryNames.cs	84	translate	P1	Free Company Bag - 2	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c3675a2dd2	InventoryTools/Extensions/InventoryNames.cs	85	translate	P1	Free Company Bag - 3	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+83a1f7d9c3	InventoryTools/Extensions/InventoryNames.cs	86	translate	P1	Free Company Bag - 4	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+27513f7bf5	InventoryTools/Extensions/InventoryNames.cs	87	translate	P1	Free Company Bag - 5	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+dc12a5e933	InventoryTools/Extensions/InventoryNames.cs	88	translate	P1	Free Company Bag - 6	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7464985e73	InventoryTools/Extensions/InventoryNames.cs	89	translate	P1	Free Company Bag - 7	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+3febdac5c8	InventoryTools/Extensions/InventoryNames.cs	90	translate	P1	Free Company Bag - 8	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+e9e1e35018	InventoryTools/Extensions/InventoryNames.cs	91	translate	P1	Free Company Bag - 9	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 9	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fe9bbe30f5	InventoryTools/Extensions/InventoryNames.cs	92	translate	P1	Free Company Bag - 10	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 10	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+69aaeeca82	InventoryTools/Extensions/InventoryNames.cs	93	translate	P1	Free Company Bag - 11	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 11	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+3a8844f7bc	InventoryTools/Extensions/InventoryNames.cs	94	translate	P1	Free Company Bag - Gil	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	公會儲物櫃 - Gil	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+12ba5877b5	InventoryTools/Extensions/InventoryNames.cs	95	translate	P1	Free Company Bag - Crystal	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0;CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	公會儲物櫃 - 水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b886c87e6e	InventoryTools/Extensions/InventoryNames.cs	96	translate	P1	House - Interior Appearance	!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋 - 內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+89767bc794	InventoryTools/Extensions/InventoryNames.cs	97	translate	P1	House - Interior Placed Items - 1	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+4b401de566	InventoryTools/Extensions/InventoryNames.cs	98	translate	P1	House - Interior Placed Items - 2	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+52f9f65794	InventoryTools/Extensions/InventoryNames.cs	99	translate	P1	House - Interior Placed Items - 3	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b8562bc37f	InventoryTools/Extensions/InventoryNames.cs	100	translate	P1	House - Interior Placed Items - 4	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fcb8e88416	InventoryTools/Extensions/InventoryNames.cs	101	translate	P1	House - Interior Placed Items - 5	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+91bd870884	InventoryTools/Extensions/InventoryNames.cs	102	translate	P1	House - Interior Placed Items - 6	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+dcce97d157	InventoryTools/Extensions/InventoryNames.cs	103	translate	P1	House - Interior Placed Items - 7	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+60ff247b44	InventoryTools/Extensions/InventoryNames.cs	104	translate	P1	House - Interior Placed Items - 8	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ede4bbbafe	InventoryTools/Extensions/InventoryNames.cs	105	translate	P1	House - Interior Storeroom - 1	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fd31a476d0	InventoryTools/Extensions/InventoryNames.cs	106	translate	P1	House - Interior Storeroom - 2	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+39e38d8959	InventoryTools/Extensions/InventoryNames.cs	107	translate	P1	House - Interior Storeroom - 3	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+479897c835	InventoryTools/Extensions/InventoryNames.cs	108	translate	P1	House - Interior Storeroom - 4	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ea3effbb3a	InventoryTools/Extensions/InventoryNames.cs	109	translate	P1	House - Interior Storeroom - 5	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+8c61273a7d	InventoryTools/Extensions/InventoryNames.cs	110	translate	P1	House - Interior Storeroom - 6	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+54642316f5	InventoryTools/Extensions/InventoryNames.cs	111	translate	P1	House - Interior Storeroom - 7	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+873c86729f	InventoryTools/Extensions/InventoryNames.cs	112	translate	P1	House - Interior Storeroom - 8	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7fa23544d8	InventoryTools/Extensions/InventoryNames.cs	113	translate	P1	House - Exterior Appearance	!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋 - 外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+acc9bb3cd2	InventoryTools/Extensions/InventoryNames.cs	114	translate	P1	House - Exterior Placed Items	!Exterior=外部裝潢配件#Addon:3583:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 外部已擺設道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b99f6d31e9	InventoryTools/Extensions/InventoryNames.cs	115	translate	P1	House - Exterior Storeroom	!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋 - 外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fd3695570f	InventoryTools/Extensions/InventoryNames.cs	121	translate	P1	Botany	!Botany=採集考察#Addon:2341:0	園藝	CriticalCommonLib name, wrapped at the draw sites through InventoryNames; reject Botany=採集考察: the catalog key Botany is shared with the gathering type (園藝, ItemInfoRenderer.cs:134)
+2c00ed6af6	InventoryTools/Extensions/InventoryNames.cs	122	translate	P1	Field Exploration		探索委託：平地	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+75d015567b	InventoryTools/Extensions/InventoryNames.cs	123	translate	P1	Highland Exploration		探索委託：山岳	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+832297c276	InventoryTools/Extensions/InventoryNames.cs	124	translate	P1	Waterside Exploration		探索委託：水岸	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+4e0b9129bd	InventoryTools/Extensions/InventoryNames.cs	125	translate	P1	Woodland Exploration		探索委託：森林	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c0408b1e4e	InventoryTools/Extensions/InventoryNames.cs	126	translate	P1	Fishing	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	釣魚	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+cc81011fb5	InventoryTools/Extensions/InventoryNames.cs	127	translate	P1	Hunting		狩獵	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+55652a0188	InventoryTools/Extensions/InventoryNames.cs	128	translate	P1	Mining	Mining=採掘考察#Addon:2340:0;Mining=採掘#Addon:4844:0	採掘	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+70810fa2a1	InventoryTools/Extensions/InventoryNames.cs	129	translate	P1	Quick Exploration	Quick Exploration=自由尋寶委託#RetainerTaskRandom:30053:0	自由尋寶委託	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+945a388750	InventoryTools/Extensions/InventoryNames.cs	130	translate	P1	Unknown		未知	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+bdc0ed8edb	InventoryTools/Extensions/InventoryNames.cs	136	translate	P1	Character Bags	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+431a1bf277	InventoryTools/Extensions/InventoryNames.cs	137	translate	P1	Saddle Bags		陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+bf68fa468b	InventoryTools/Extensions/InventoryNames.cs	138	translate	P1	Premium Saddle Bags		額外陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+e5f42c83b2	InventoryTools/Extensions/InventoryNames.cs	139	translate	P1	Free Company Bags	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會儲物櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+0b9a76fc0a	InventoryTools/Extensions/InventoryNames.cs	140	translate	P1	Armoury Chest	Armoury Chest=兵裝庫#Addon:1370:0	兵裝庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+2d56c8e2c4	InventoryTools/Extensions/InventoryNames.cs	141	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+0552895614	InventoryTools/Extensions/InventoryNames.cs	142	translate	P1	Character Equipped	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;Equipped=裝備中#Addon:1391:0	角色裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ef82892174	InventoryTools/Extensions/InventoryNames.cs	143	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+6e2cbb808e	InventoryTools/Extensions/InventoryNames.cs	144	translate	P1	Retainer Bags	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ad14eb4912	InventoryTools/Extensions/InventoryNames.cs	145	translate	P1	Retainer Market	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Market=市場#Addon:6556:0	僱員市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c5af0ec97f	InventoryTools/Extensions/InventoryNames.cs	146	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+cdbaf8f3d4	InventoryTools/Extensions/InventoryNames.cs	147	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+3735b52b83	InventoryTools/Extensions/InventoryNames.cs	148	translate	P1	Housing Exterior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7e338ff437	InventoryTools/Extensions/InventoryNames.cs	149	translate	P1	Housing Exterior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋外部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b793930731	InventoryTools/Extensions/InventoryNames.cs	150	translate	P1	Housing Exterior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+77acecf865	InventoryTools/Extensions/InventoryNames.cs	151	translate	P1	Housing Interior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+344255898b	InventoryTools/Extensions/InventoryNames.cs	152	translate	P1	Housing Interior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋內部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+dff94ae790	InventoryTools/Extensions/InventoryNames.cs	153	translate	P1	Housing Interior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋內部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+a22ce78bd2	InventoryTools/Extensions/InventoryNames.cs	154	translate	P1	Retainer Equipped	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Equipped=裝備中#Addon:1391:0	僱員裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
 18d4d9204e	InventoryTools/Extensions/ItemFlagsExtensions.cs	11	translate	P1	Normal Quality	Quality=品質#Addon:216:0;Quality=初期品質#Addon:1432:0;Quality=加工技能#Addon:13419:0	普通品質	
 ba2be9398b	InventoryTools/Extensions/ItemFlagsExtensions.cs	12	translate	P1	High Quality	!Quality=品質#Addon:216:0;!Quality=初期品質#Addon:1432:0;!Quality=加工技能#Addon:13419:0	優質	
 d73b6b912d	InventoryTools/Extensions/ItemFlagsExtensions.cs	13	translate	P1	Company Crest Applied	Company=公會#Addon:297:0;Company=所屬軍隊#Addon:102466:0;crest=徽章#glossary;!Applied=接受#Addon:2584:0	已套用公會徽章	
@@ -1178,28 +1303,28 @@ a6cada22b4	InventoryTools/Logic/Columns/ColumnSettings/CharacterScopePickerColum
 7aadb10c05	InventoryTools/Logic/Columns/ColumnSettings/CharacterScopePickerColumnSetting.cs	82	preserve	-	?			
 e0b801dfee	InventoryTools/Logic/Columns/ColumnSettings/CharacterScopePickerColumnSetting.cs	89	translate	P1	Test Scopes		測試範圍	
 44e998425b	InventoryTools/Logic/Columns/ColumnSettings/CharacterScopePickerColumnSetting.cs	101	translate	P1	The following characters will be searched in: 		將會在以下角色中搜尋：	
-9660c85295	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	16	translate	P1	Home World	Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	原始 World	
-3ee245710e	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	32	translate	P1	Active World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	目前所在 World	
+9660c85295	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	16	translate	P1	Home World	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	原始伺服器	
+3ee245710e	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	32	translate	P1	Active World	World=伺服器#glossary	目前所在伺服器	
 5f13decbe2	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	72	internal-id	-	MBWorld			
-608f5861f4	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	73	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	wrapped at use (Setting/Filter/Column base draw)
-fff769c2c2	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	74	translate	P1	The world for this column to display?	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	此欄位要顯示哪個 World？	wrapped at use (Setting/Filter/Column base draw)
-24f2bbc97e	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	79	translate	P1	Active World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	目前所在 World	
-75ea4cacfd	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	85	translate	P1	Active World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	目前所在 World	
+608f5861f4	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	73	translate	P1	World	World=伺服器#glossary	伺服器	wrapped at use (Setting/Filter/Column base draw)
+fff769c2c2	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	74	translate	P1	The world for this column to display?	World=伺服器#glossary	此欄位要顯示哪個伺服器？	wrapped at use (Setting/Filter/Column base draw)
+24f2bbc97e	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	79	translate	P1	Active World	World=伺服器#glossary	目前所在伺服器	
+75ea4cacfd	InventoryTools/Logic/Columns/ColumnSettings/MarketboardWorldSetting.cs	85	translate	P1	Active World	World=伺服器#glossary	目前所在伺服器	
 83bfbba95a	InventoryTools/Logic/Columns/ColumnSettings/QualitySelectorSetting.cs	19	translate	P1	All		全部	
 6ea5d0b70e	InventoryTools/Logic/Columns/ColumnSettings/QualitySelectorSetting.cs	48	preserve	-	QualitySelector			
 a20a7202c9	InventoryTools/Logic/Columns/ColumnSettings/QualitySelectorSetting.cs	49	translate	P1	Qualities		品質	wrapped at use (Setting/Filter/Column base draw)
 0318864520	InventoryTools/Logic/Columns/ColumnSettings/QualitySelectorSetting.cs	50	translate	P1	Which quality of items should be counted?		要計算哪種品質的道具？	wrapped at use (Setting/Filter/Column base draw)
-0b4878249a	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	60	preserve	-	ScopePicker			
-bb4ede77d8	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	61	translate	P1	Inventory Search Scope	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	物品欄搜尋範圍	wrapped at use (Setting/Filter/Column base draw)
-74fe3f0e66	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	62	translate	P1	Select the inventories you want to search inside.		選擇要搜尋的物品欄。	wrapped at use (Setting/Filter/Column base draw)
-a0340d9bd8	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	74	internal-id	-	##ScopePicker			
-767c2f67a0	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	85	preserve	-	?			
-5fbf7bc9d9	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	87	translate	P1	Please make sure you include at least one inventory that contains crystals otherwise the craft calculator will not work.		請確認至少包含一個存放水晶的物品欄，否則製作計算機將無法運作。	
-7622823b97	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	92	translate	P1	Test Scopes		測試範圍	
-e717c77bd3	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	104	translate	P1	The following inventories will be searched in: 		將搜尋下列物品欄：	
-c88f2aea00	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	107	translate	P1	Unknown Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	未知角色	
-87045c04c7	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	107	preserve	-	 - 			
-73c3b666de	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	107	preserve	-	, 			
+0b4878249a	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	61	preserve	-	ScopePicker			
+bb4ede77d8	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	62	translate	P1	Inventory Search Scope	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	物品欄搜尋範圍	wrapped at use (Setting/Filter/Column base draw)
+74fe3f0e66	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	63	translate	P1	Select the inventories you want to search inside.		選擇要搜尋的物品欄。	wrapped at use (Setting/Filter/Column base draw)
+a0340d9bd8	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	75	internal-id	-	##ScopePicker			
+767c2f67a0	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	86	preserve	-	?			
+5fbf7bc9d9	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	88	translate	P1	Please make sure you include at least one inventory that contains crystals otherwise the craft calculator will not work.		請確認至少包含一個存放水晶的物品欄，否則製作計算機將無法運作。	
+7622823b97	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	93	translate	P1	Test Scopes		測試範圍	
+e717c77bd3	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	105	translate	P1	The following inventories will be searched in: 		將搜尋下列物品欄：	
+c88f2aea00	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	108	translate	P1	Unknown Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	未知角色	
+87045c04c7	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	108	preserve	-	 - 			
+73c3b666de	InventoryTools/Logic/Columns/ColumnSettings/ScopePickerColumnSetting.cs	108	preserve	-	, 			
 917a37890f	InventoryTools/Logic/Columns/ColumnSettings/SourceCategorySelectorSetting.cs	20	translate	P1	All		全部	
 2372b885a7	InventoryTools/Logic/Columns/ColumnSettings/SourceCategorySelectorSetting.cs	50	preserve	-	SourceCategories			
 a07c55d9bb	InventoryTools/Logic/Columns/ColumnSettings/SourceCategorySelectorSetting.cs	51	translate	P1	Categories		分類	wrapped at use (Setting/Filter/Column base draw)
@@ -1298,7 +1423,7 @@ d546fddf2a	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	134	preserve	-	Co
 c058abff16	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	147	preserve	-	ConfigureRetainerSettings			
 16979f92c8	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	151	translate	P1	Retrieve from Retainer:	Retrieve from Retainer=從僱員處取回#Addon:98:0	從僱員處取回：	
 a39c6f5954	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	160	preserve	-	ConfigureMarketWorldPreference			
-639ff3365b	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	164	translate	P1	Prefer Market World:	!Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	優先查價的 World：	
+639ff3365b	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	164	translate	P1	Prefer Market World:	!Market=市場#Addon:6556:0;World=伺服器#glossary	優先查價的伺服器：	
 e0ab99f526	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	169	preserve	-	ConfigureItemPriceOverride			
 7e06bae0f8	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	173	translate	P1	Market Price:	Market=市場#Addon:6556:0	市場價格：	
 19f2c188fe	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	193	preserve	-	cnf_			
@@ -1312,7 +1437,7 @@ c0446dd3f7	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	195	internal-id	-
 665c595734	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	207	translate	P1	Zone: 	zone=區域#glossary	區域：	
 1dfbae35f3	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	207	translate	P1	Use Default		使用預設值	
 bd688c2898	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	207	translate	P1	Use Default		使用預設值	
-40cdccfe4d	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	210	translate	P1	Market World Preference: 	Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	市場價格來源偏好（World）：	
+40cdccfe4d	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	210	translate	P1	Market World Preference: 	Market=市場#Addon:6556:0;World=伺服器#glossary	市場價格來源偏好（伺服器）：	
 7f77ebb972	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	210	translate	P1	Use Default		使用預設值	
 c3afe97fc5	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	210	translate	P1	Use Default		使用預設值	
 11f3e69396	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	211	translate	P1	Market Price Override: 	Market=市場#Addon:6556:0	覆寫市場價格：	
@@ -1367,8 +1492,8 @@ ddde39766e	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	590	preserve	-
 0dbfeea41c	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	594	internal-id	-				
 ab0f859202	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	596	parser	-				
 aab83e9a4c	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	618	translate	P1	Use Default		使用預設值	
-07a8bf2bbd	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	619	translate	P1	Market World Preference:	Market=市場#Addon:6556:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	市場價格來源偏好（World）：	
-140a1c8222	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	621	translate	P1	Override the market world preferences for this item. If you select a world here, the craft pricer will attempt to take prices from this world first then follow the normal rules for craft pricing.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	覆寫此道具的市場價格來源偏好。若在此選擇一個 World，製作計價會先嘗試採用該 World 的價格，再依照一般的製作計價規則。	
+07a8bf2bbd	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	619	translate	P1	Market World Preference:	Market=市場#Addon:6556:0;World=伺服器#glossary	市場價格來源偏好（伺服器）：	
+140a1c8222	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	621	translate	P1	Override the market world preferences for this item. If you select a world here, the craft pricer will attempt to take prices from this world first then follow the normal rules for craft pricing.	World=伺服器#glossary	覆寫此道具的市場價格來源偏好。若在此選擇一個伺服器，製作計價會先嘗試採用該伺服器的價格，再依照一般的製作計價規則。	
 b39f5d68a7	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	622	internal-id	-				
 a29629f686	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	626	translate	P1	Use Default		使用預設值	
 dd3e5f1567	InventoryTools/Logic/Columns/CraftSettingsColumn.cs	660	translate	P1	Use Default		使用預設值	
@@ -1546,7 +1671,7 @@ dd82f545f5	InventoryTools/Logic/Columns/LeveIsCraftLevelColumn.cs	21	translate	P
 08c6c88288	InventoryTools/Logic/Columns/LocationColumn.cs	29	translate	P1	Inventory Location	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0;Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	物品欄位置	wrapped at use (Setting/Filter/Column base draw)
 a933982a1d	InventoryTools/Logic/Columns/LocationColumn.cs	30	translate	P1	Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	地點	wrapped at use (Setting/Filter/Column base draw)
 36d7c3d63c	InventoryTools/Logic/Columns/LocationColumn.cs	32	translate	P1	Shows the location of the item in your inventory.		顯示道具在物品欄中的位置。	wrapped at use (Setting/Filter/Column base draw)
-fffe112c48	InventoryTools/Logic/Columns/MarketBoardMinPriceColumn.cs	24	translate	P1	Shows the minimum price of both the NQ and HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具普通與優質版本的最低價格。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
+fffe112c48	InventoryTools/Logic/Columns/MarketBoardMinPriceColumn.cs	24	translate	P1	Shows the minimum price of both the NQ and HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具普通與優質版本的最低價格。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
 06171f0f61	InventoryTools/Logic/Columns/MarketBoardMinPriceColumn.cs	71	translate	P1	Market Board Minimum Price NQ/HQ	Market Board=市場佈告板#PlaceName:1281:0;NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場佈告板最低價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
 9547aab3d8	InventoryTools/Logic/Columns/MarketBoardMinPriceColumn.cs	72	translate	P1	MB Min. Price NQ/HQ	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場最低價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
 16214e69f0	InventoryTools/Logic/Columns/MarketBoardMinPriceHQColumn.cs	30	preserve	-	loading...			
@@ -1555,8 +1680,8 @@ fffe112c48	InventoryTools/Logic/Columns/MarketBoardMinPriceColumn.cs	24	translat
 f0639d2a29	InventoryTools/Logic/Columns/MarketBoardMinPriceHQColumn.cs	80	preserve	-	R			
 bd2fabc926	InventoryTools/Logic/Columns/MarketBoardMinPriceHQColumn.cs	121	translate	P1	Market Board Minimum Price HQ	Market Board=市場佈告板#PlaceName:1281:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場佈告板最低價 優質	wrapped at use (Setting/Filter/Column base draw)
 770f9c2b7f	InventoryTools/Logic/Columns/MarketBoardMinPriceHQColumn.cs	122	translate	P1	MB Min. Price HQ	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場最低價 優質	wrapped at use (Setting/Filter/Column base draw)
-3bc159a250	InventoryTools/Logic/Columns/MarketBoardMinPriceHQColumn.cs	126	translate	P1	Shows the minimum price of the HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具優質版本的最低價格。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
-02a2919cf5	InventoryTools/Logic/Columns/MarketBoardMinTotalPriceColumn.cs	23	translate	P1	Shows the minimum price of both the NQ and HQ form of the item and multiplies it by the quantity available. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具普通與優質版本的最低價格，並乘以可用數量。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
+3bc159a250	InventoryTools/Logic/Columns/MarketBoardMinPriceHQColumn.cs	126	translate	P1	Shows the minimum price of the HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具優質版本的最低價格。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
+02a2919cf5	InventoryTools/Logic/Columns/MarketBoardMinTotalPriceColumn.cs	23	translate	P1	Shows the minimum price of both the NQ and HQ form of the item and multiplies it by the quantity available. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具普通與優質版本的最低價格，並乘以可用數量。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
 f1e4e9bfb6	InventoryTools/Logic/Columns/MarketBoardMinTotalPriceColumn.cs	87	translate	P1	Market Board Minimum Total Price(Qty * Price) NQ/HQ	Market Board=市場佈告板#PlaceName:1281:0;Total Price=價格#Addon:955:0;NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場佈告板最低總價（數量 * 價格）普通/優質	wrapped at use (Setting/Filter/Column base draw)
 b86991a5d7	InventoryTools/Logic/Columns/MarketBoardMinTotalPriceColumn.cs	88	translate	P1	MB Min. Total NQ/HQ	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場最低總價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
 43b06eb5d6	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	31	preserve	-	loading...			
@@ -1572,31 +1697,31 @@ cabef9b7a4	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	113	translate	
 ffe622ad79	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	125	preserve	-				
 7e3cf139db	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	164	translate	P1	Market Board Average Price NQ/HQ	Market Board=市場佈告板#PlaceName:1281:0;NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場佈告板平均價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
 2c90f870c0	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	165	translate	P1	MB Avg. Price NQ/HQ	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場平均價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
-e593ced934	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	167	translate	P1	Shows the average price of both the NQ and HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具普通與優質版本的平均價格。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
+e593ced934	InventoryTools/Logic/Columns/MarketBoardPriceColumn.cs	167	translate	P1	Shows the average price of both the NQ and HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具普通與優質版本的平均價格。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
 bbf45eccc8	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	30	preserve	-	loading...			
 ef79689091	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	31	translate	P1	untradable		無法交易	
 5286fd6334	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	103	preserve	-	Market Board 	Market Board=市場佈告板#PlaceName:1281:0		column Name kept English for exports and saved columns; the header draws the wrapped RenderName
 6cf91412bf	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	103	preserve	-	 Day Sale Count			column Name kept English for exports and saved columns; the header draws the wrapped RenderName
 d121096768	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	107	translate	P1	MB {0} Day Sales		市場佈告板近 {0} 天成交筆數	
-0ccd34978f	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	111	translate	P1	Shows the number of sales over a {0} day period for the item. If no world is selected, your home world is used. This data is sourced from universalis.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示此道具在 {0} 天內的成交筆數。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	
+0ccd34978f	InventoryTools/Logic/Columns/MarketBoardSevenDayCountColumn.cs	111	translate	P1	Shows the number of sales over a {0} day period for the item. If no world is selected, your home world is used. This data is sourced from universalis.	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示此道具在 {0} 天內的成交筆數。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	
 dc9eabd96d	InventoryTools/Logic/Columns/MarketBoardTotalPriceColumn.cs	65	translate	P1	Market Board Average Total Price(Qty * Price) NQ/HQ	Market Board=市場佈告板#PlaceName:1281:0;Total Price=價格#Addon:955:0;NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場佈告板平均總價（數量 * 價格）普通/優質	wrapped at use (Setting/Filter/Column base draw)
 27c702d31a	InventoryTools/Logic/Columns/MarketBoardTotalPriceColumn.cs	66	translate	P1	MB Avg. Total NQ/HQ	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場平均總價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
-d09baae972	InventoryTools/Logic/Columns/MarketBoardTotalPriceColumn.cs	68	translate	P1	Shows the average price of both the NQ and HQ form of the item and multiplies it by the quantity available. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具普通與優質版本的平均價格，並乘以可用數量。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
+d09baae972	InventoryTools/Logic/Columns/MarketBoardTotalPriceColumn.cs	68	translate	P1	Shows the average price of both the NQ and HQ form of the item and multiplies it by the quantity available. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具普通與優質版本的平均價格，並乘以可用數量。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
 7f4c67ee1c	InventoryTools/Logic/Columns/MarketboardMinPriceNQColumn.cs	30	preserve	-	loading...			
 e2b3b76ab9	InventoryTools/Logic/Columns/MarketboardMinPriceNQColumn.cs	31	translate	P1	untradable		無法交易	
 5404835933	InventoryTools/Logic/Columns/MarketboardMinPriceNQColumn.cs	104	translate	P1	Market Board Minimum Price NQ	Market Board=市場佈告板#PlaceName:1281:0;NQ=普通#Addon:1434:0	市場佈告板最低價 普通	wrapped at use (Setting/Filter/Column base draw)
 014e5b1023	InventoryTools/Logic/Columns/MarketboardMinPriceNQColumn.cs	105	translate	P1	MB Min. Price NQ	NQ=普通#Addon:1434:0	市場最低價 普通	wrapped at use (Setting/Filter/Column base draw)
-eda78695a5	InventoryTools/Logic/Columns/MarketboardMinPriceNQColumn.cs	107	translate	P1	Shows the minimum price of the NQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具普通版本的最低價格。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
+eda78695a5	InventoryTools/Logic/Columns/MarketboardMinPriceNQColumn.cs	107	translate	P1	Shows the minimum price of the NQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具普通版本的最低價格。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
 e5fabfa86a	InventoryTools/Logic/Columns/MarketboardPriceHQColumn.cs	28	preserve	-	loading...			
 790a1c720c	InventoryTools/Logic/Columns/MarketboardPriceHQColumn.cs	29	translate	P1	untradable		無法交易	
 9d3f70c199	InventoryTools/Logic/Columns/MarketboardPriceHQColumn.cs	101	translate	P1	Market Board Average Price HQ	Market Board=市場佈告板#PlaceName:1281:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場佈告板平均價 優質	wrapped at use (Setting/Filter/Column base draw)
 14d577f3c7	InventoryTools/Logic/Columns/MarketboardPriceHQColumn.cs	102	translate	P1	MB Avg. Price HQ	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場平均價 優質	wrapped at use (Setting/Filter/Column base draw)
-2ddf8ebf2e	InventoryTools/Logic/Columns/MarketboardPriceHQColumn.cs	105	translate	P1	Shows the average price of the HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具優質版本的平均價格。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
+2ddf8ebf2e	InventoryTools/Logic/Columns/MarketboardPriceHQColumn.cs	105	translate	P1	Shows the average price of the HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具優質版本的平均價格。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
 229297891a	InventoryTools/Logic/Columns/MarketboardPriceNQColum.cs	27	preserve	-	loading...			
 028e8e67e9	InventoryTools/Logic/Columns/MarketboardPriceNQColum.cs	28	translate	P1	untradable		無法交易	
 cd85aa48eb	InventoryTools/Logic/Columns/MarketboardPriceNQColum.cs	101	translate	P1	Market Board Average Price NQ	Market Board=市場佈告板#PlaceName:1281:0;NQ=普通#Addon:1434:0	市場佈告板平均價 普通	wrapped at use (Setting/Filter/Column base draw)
 7f3d397a2d	InventoryTools/Logic/Columns/MarketboardPriceNQColum.cs	102	translate	P1	MB Avg. Price NQ	NQ=普通#Addon:1434:0	市場平均價 普通	wrapped at use (Setting/Filter/Column base draw)
-5031a97415	InventoryTools/Logic/Columns/MarketboardPriceNQColum.cs	104	translate	P1	Shows the average price of the NQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	顯示道具普通版本的平均價格。若未選擇 World，會使用你的原始 World。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
+5031a97415	InventoryTools/Logic/Columns/MarketboardPriceNQColum.cs	104	translate	P1	Shows the average price of the NQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具普通版本的平均價格。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
 431a486088	InventoryTools/Logic/Columns/NameColumn.cs	22	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	wrapped at use (Setting/Filter/Column base draw)
 6eed77af95	InventoryTools/Logic/Columns/NameColumn.cs	24	translate	P1	The name of the item.		道具名稱。	wrapped at use (Setting/Filter/Column base draw)
 06e7151dd4	InventoryTools/Logic/Columns/NameIconColumn.cs	38	preserve	-				
@@ -1659,8 +1784,8 @@ dbf6198418	InventoryTools/Logic/Columns/SourceColumn.cs	29	translate	P1	Source		
 f8976a3ea2	InventoryTools/Logic/Columns/SourceWorldColumn.cs	23	preserve	-				
 631a54dbbe	InventoryTools/Logic/Columns/SourceWorldColumn.cs	23	preserve	-				
 cec5b8ab88	InventoryTools/Logic/Columns/SourceWorldColumn.cs	26	preserve	-				
-636ee5bf7e	InventoryTools/Logic/Columns/SourceWorldColumn.cs	29	translate	P1	Source World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	來源 World	wrapped at use (Setting/Filter/Column base draw)
-9715cda694	InventoryTools/Logic/Columns/SourceWorldColumn.cs	33	translate	P1	The world where the item is stored(be it in a character, retainer, free company)	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	道具存放的 World（無論在角色、僱員或公會中）	wrapped at use (Setting/Filter/Column base draw)
+636ee5bf7e	InventoryTools/Logic/Columns/SourceWorldColumn.cs	29	translate	P1	Source World	World=伺服器#glossary	來源伺服器	wrapped at use (Setting/Filter/Column base draw)
+9715cda694	InventoryTools/Logic/Columns/SourceWorldColumn.cs	33	translate	P1	The world where the item is stored(be it in a character, retainer, free company)	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;World=伺服器#glossary	道具存放的伺服器（無論在角色、僱員或公會中）	wrapped at use (Setting/Filter/Column base draw)
 c7fdba8823	InventoryTools/Logic/Columns/SpiritbondColumn.cs	19	preserve	-	%%			Existing filter and CSV data suffix. The displayed value has its own localized suffix.
 053690869a	InventoryTools/Logic/Columns/SpiritbondColumn.cs	28	translate	P1	%%		%	
 f5007a2164	InventoryTools/Logic/Columns/SpiritbondColumn.cs	33	translate	P1	Spiritbond	Spiritbond=精煉度#Addon:499:0	精煉度	wrapped at use (Setting/Filter/Column base draw)
@@ -1755,7 +1880,7 @@ c81f62fb6e	InventoryTools/Logic/Editors/CharacterScopePicker.cs	356	preserve	-
 5fbe03096f	InventoryTools/Logic/Editors/CharacterScopePicker.cs	359	translate	P1	Exclude 		排除 	
 2f057c8fda	InventoryTools/Logic/Editors/CharacterScopePicker.cs	364	translate	P1	Unknown Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	未知角色	
 fb62222a85	InventoryTools/Logic/Editors/CharacterScopePicker.cs	368	translate	P1	Active Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	目前角色	
-de4a1f3c37	InventoryTools/Logic/Editors/CharacterScopePicker.cs	374	translate	P1	Unknown World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	未知 World	
+de4a1f3c37	InventoryTools/Logic/Editors/CharacterScopePicker.cs	374	translate	P1	Unknown World	World=伺服器#glossary	未知伺服器	
 7913845b7d	InventoryTools/Logic/Editors/CharacterScopePicker.cs	377	parser	-				
 6b4ae90589	InventoryTools/Logic/Editors/CharacterScopePicker.cs	379	translate	P1	All		全部	
 d60a686848	InventoryTools/Logic/Editors/CharacterScopePicker.cs	384	translate	P1	 (Invert)		（反轉）	
@@ -1785,78 +1910,78 @@ d4469b50a0	InventoryTools/Logic/Editors/CharacterScopePicker.cs	537	internal-id	
 df3546ffe1	InventoryTools/Logic/Editors/CharacterScopePicker.cs	538	translate	P1	Select Character	Select Character=選擇角色#Addon:9871:0	選擇角色	
 cc50d5827c	InventoryTools/Logic/Editors/CharacterScopePicker.cs	561	translate	P1	Active Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	目前角色	
 6b35fec54a	InventoryTools/Logic/Editors/CharacterScopePicker.cs	567	translate	P1	Match against the currently logged in character.		比對目前登入的角色。	
-e8f92d7c33	InventoryTools/Logic/Editors/CharacterScopePicker.cs	570	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
-164124344a	InventoryTools/Logic/Editors/CharacterScopePicker.cs	576	translate	P1	Match against a specific world	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	比對特定 World	
+e8f92d7c33	InventoryTools/Logic/Editors/CharacterScopePicker.cs	570	translate	P1	World	World=伺服器#glossary	伺服器	
+164124344a	InventoryTools/Logic/Editors/CharacterScopePicker.cs	576	translate	P1	Match against a specific world	World=伺服器#glossary	比對特定伺服器	
 fe0f7670b2	InventoryTools/Logic/Editors/CharacterScopePicker.cs	580	internal-id	-				
-82a518132b	InventoryTools/Logic/Editors/CharacterScopePicker.cs	581	translate	P1	Select World	Select World=選擇 World#Lobby:1158:3	選擇 World	
+82a518132b	InventoryTools/Logic/Editors/CharacterScopePicker.cs	581	translate	P1	Select World	!Select World=選擇 World#Lobby:1158:3	選擇伺服器	
 ff6cd27be9	InventoryTools/Logic/Editors/CharacterScopePicker.cs	601	preserve	-	, 			
 905afa6be8	InventoryTools/Logic/Editors/CharacterScopePicker.cs	606	translate	P1	Select character types	Select Character=選擇角色#Addon:9871:0	選擇角色類型	
 542197f5fe	InventoryTools/Logic/Editors/CharacterScopePicker.cs	609	internal-id	-				
 fed92ac711	InventoryTools/Logic/Editors/CharacterScopePicker.cs	609	translate	P1	Character Types: 	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色類型：	
 7a0ea93c75	InventoryTools/Logic/Editors/CharacterScopePicker.cs	611	internal-id	-				
-191cc5e934	InventoryTools/Logic/Editors/CharacterScopePicker.cs	646	translate	P1	When 'All' or 'World' is selected, choose the types of characters you want to filter against. Select an item again to unselect it.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;!Select an Item=選擇道具#Addon:1818:0	選擇「全部」或「World」時，選擇要篩選的角色類型。再次選擇項目即可取消選擇。	
+191cc5e934	InventoryTools/Logic/Editors/CharacterScopePicker.cs	646	translate	P1	When 'All' or 'World' is selected, choose the types of characters you want to filter against. Select an item again to unselect it.	!Select an Item=選擇道具#Addon:1818:0;World=伺服器#glossary	選擇「全部」或「伺服器」時，選擇要篩選的角色類型。再次選擇項目即可取消選擇。	
 300aa8dd68	InventoryTools/Logic/Editors/CharacterScopePicker.cs	652	translate	P1	Invert		反轉	
 67aaea3c29	InventoryTools/Logic/Editors/CharacterScopePicker.cs	659	translate	P1	When checked, match against the opposite of what is selected.		勾選時，比對與所選相反的項目。	
 78186739f9	InventoryTools/Logic/Editors/CharacterScopePicker.cs	663	internal-id	-	commandBar			
 7214c472df	InventoryTools/Logic/Editors/CharacterScopePicker.cs	667	translate	P1	Save		儲存	
 31de777c38	InventoryTools/Logic/Editors/CharacterScopePicker.cs	673	translate	P1	Delete		刪除	
-61f8a9677c	InventoryTools/Logic/Editors/InventoryScopePicker.cs	29	preserve	-	editButton			
-d06fb32e40	InventoryTools/Logic/Editors/InventoryScopePicker.cs	34	preserve	-				
-15f24e100f	InventoryTools/Logic/Editors/InventoryScopePicker.cs	37	translate	P1	Exclude 		排除 	
-f8fc70a053	InventoryTools/Logic/Editors/InventoryScopePicker.cs	42	translate	P1	Unknown Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	未知角色	
-69b83cefc8	InventoryTools/Logic/Editors/InventoryScopePicker.cs	46	translate	P1	Active Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	目前角色	
-dc52b87ea9	InventoryTools/Logic/Editors/InventoryScopePicker.cs	52	translate	P1	Unknown World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	未知 World	
-c5d008a2b3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	55	parser	-				
-64a97428d7	InventoryTools/Logic/Editors/InventoryScopePicker.cs	57	translate	P1	All		全部	
-3d9e80f68c	InventoryTools/Logic/Editors/InventoryScopePicker.cs	62	translate	P1	 (Invert)		（反轉）	
-cdb96bdf1c	InventoryTools/Logic/Editors/InventoryScopePicker.cs	100	translate	P1	 scopes defined.		 個範圍已定義。	
-2924c0c7c5	InventoryTools/Logic/Editors/InventoryScopePicker.cs	132	translate	P1	 (All Inventories)		（所有物品欄）	
-bb25fec0ff	InventoryTools/Logic/Editors/InventoryScopePicker.cs	141	internal-id	-	edit			
-1a9024a166	InventoryTools/Logic/Editors/InventoryScopePicker.cs	143	internal-id	-	scopePopup			
-c1db773435	InventoryTools/Logic/Editors/InventoryScopePicker.cs	148	preserve	-	scopePopup			
-d3aaafc57c	InventoryTools/Logic/Editors/InventoryScopePicker.cs	152	translate	P1	Inventory Scope Editor	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	物品欄範圍編輯器	
-80ac0b4ee3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	153	internal-id	-	selected			
-2e1a8a368b	InventoryTools/Logic/Editors/InventoryScopePicker.cs	157	internal-id	-	main			
-d4bbd7c4a9	InventoryTools/Logic/Editors/InventoryScopePicker.cs	163	translate	P1	No scopes defined yet. Press add to start.		尚未定義任何範圍。按「新增」開始。	
-041c0b8865	InventoryTools/Logic/Editors/InventoryScopePicker.cs	169	internal-id	-				
-8d660e1c32	InventoryTools/Logic/Editors/InventoryScopePicker.cs	201	internal-id	-	commandBar			
-b5a12ee706	InventoryTools/Logic/Editors/InventoryScopePicker.cs	205	translate	P1	Add		新增	
-b6d0901ed8	InventoryTools/Logic/Editors/InventoryScopePicker.cs	212	translate	P1	Save		儲存	
-8b4ac38f0f	InventoryTools/Logic/Editors/InventoryScopePicker.cs	222	internal-id	-	editor			
-11467f63c3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	226	translate	P1	The inventory scope editor allows you define which inventories you want to search across.		物品欄範圍編輯器可讓你定義要搜尋哪些物品欄。	
-31ab729920	InventoryTools/Logic/Editors/InventoryScopePicker.cs	227	translate	P1	By default, every inventory Allagan Tools knows about is searched.	!Tools=其他#Addon:14286:0	預設會搜尋 Allagan Tools 所知的每個物品欄。	
-b7102f4a87	InventoryTools/Logic/Editors/InventoryScopePicker.cs	228	translate	P1	By providing a set of scopes, you are narrowing down which inventories are displayed.		提供一組範圍即可縮小要顯示的物品欄。	
-b7bd09558f	InventoryTools/Logic/Editors/InventoryScopePicker.cs	234	internal-id	-	main			
-d0cc13a277	InventoryTools/Logic/Editors/InventoryScopePicker.cs	241	translate	P1	Search Scope:		搜尋範圍：	
-808f0a4c79	InventoryTools/Logic/Editors/InventoryScopePicker.cs	243	translate	P1	All		全部	
-96e1c0252f	InventoryTools/Logic/Editors/InventoryScopePicker.cs	248	translate	P1	Match against all inventories		比對所有物品欄	
-accedff548	InventoryTools/Logic/Editors/InventoryScopePicker.cs	251	translate	P1	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色	
-2f0df092f3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	257	translate	P1	Match against a specific character(player character, retainer, free company, etc)	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	比對特定角色（玩家角色、僱員、公會等）	
-00c19806c8	InventoryTools/Logic/Editors/InventoryScopePicker.cs	262	internal-id	-				
-10a32473b3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	263	translate	P1	Select Character	Select Character=選擇角色#Addon:9871:0	選擇角色	
-8fc0818265	InventoryTools/Logic/Editors/InventoryScopePicker.cs	286	translate	P1	Active Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	目前角色	
-f4e5b47030	InventoryTools/Logic/Editors/InventoryScopePicker.cs	292	translate	P1	Match against the currently logged in character. This includes all retainers/free companies/etc owned by the character. Use categories or character types to filter down further.		比對目前登入的角色。這包含該角色擁有的所有僱員／公會等。可使用分類或角色類型進一步篩選。	
-1fd528a090	InventoryTools/Logic/Editors/InventoryScopePicker.cs	295	translate	P1	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World	
-6085052cf7	InventoryTools/Logic/Editors/InventoryScopePicker.cs	301	translate	P1	Match against a specific world	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	比對特定 World	
-44e3b370a0	InventoryTools/Logic/Editors/InventoryScopePicker.cs	305	internal-id	-				
-2db7d2e966	InventoryTools/Logic/Editors/InventoryScopePicker.cs	306	translate	P1	Select World	Select World=選擇 World#Lobby:1158:3	選擇 World	
-5f188dd8d0	InventoryTools/Logic/Editors/InventoryScopePicker.cs	326	preserve	-	, 			
-fcdee6b8fc	InventoryTools/Logic/Editors/InventoryScopePicker.cs	330	translate	P1	Select categories		選擇分類	
-a5caacd0fd	InventoryTools/Logic/Editors/InventoryScopePicker.cs	333	internal-id	-				
-0813d9eb74	InventoryTools/Logic/Editors/InventoryScopePicker.cs	333	translate	P1	Inventory Categories: 	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	物品欄分類：	
-178ccaefb4	InventoryTools/Logic/Editors/InventoryScopePicker.cs	334	internal-id	-				
-62fb2c3a9d	InventoryTools/Logic/Editors/InventoryScopePicker.cs	377	translate	P1	When a category is selected, only items from this category will be shown. Select an item again to unselect it.	!Select an Item=選擇道具#Addon:1818:0	選擇分類時，只會顯示該分類中的道具。再次選擇項目即可取消選擇。	
-6e728384fa	InventoryTools/Logic/Editors/InventoryScopePicker.cs	384	preserve	-	, 			
-48241695e5	InventoryTools/Logic/Editors/InventoryScopePicker.cs	389	translate	P1	Select character types	Select Character=選擇角色#Addon:9871:0	選擇角色類型	
-8f7ab39719	InventoryTools/Logic/Editors/InventoryScopePicker.cs	392	internal-id	-				
-bff17ec44b	InventoryTools/Logic/Editors/InventoryScopePicker.cs	392	translate	P1	Character Types: 	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色類型：	
-02d2462af8	InventoryTools/Logic/Editors/InventoryScopePicker.cs	394	internal-id	-				
-7a6f6980fc	InventoryTools/Logic/Editors/InventoryScopePicker.cs	429	translate	P1	When 'All' or 'World' is selected, choose the types of characters you want to filter against. Select an item again to unselect it.	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0;!Select an Item=選擇道具#Addon:1818:0	選擇「全部」或「World」時，選擇要篩選的角色類型。再次選擇項目即可取消選擇。	
-c2bf64839e	InventoryTools/Logic/Editors/InventoryScopePicker.cs	435	translate	P1	Invert		反轉	
-5eb80b9020	InventoryTools/Logic/Editors/InventoryScopePicker.cs	442	translate	P1	When checked, match against the opposite of what is selected.		勾選時，比對與所選相反的項目。	
-bdd5d6c8f9	InventoryTools/Logic/Editors/InventoryScopePicker.cs	446	internal-id	-	commandBar			
-9269f6ba9a	InventoryTools/Logic/Editors/InventoryScopePicker.cs	450	translate	P1	Save		儲存	
-835213c1b4	InventoryTools/Logic/Editors/InventoryScopePicker.cs	456	translate	P1	Delete		刪除	
+61f8a9677c	InventoryTools/Logic/Editors/InventoryScopePicker.cs	30	preserve	-	editButton			
+d06fb32e40	InventoryTools/Logic/Editors/InventoryScopePicker.cs	35	preserve	-				
+15f24e100f	InventoryTools/Logic/Editors/InventoryScopePicker.cs	38	translate	P1	Exclude 		排除 	
+f8fc70a053	InventoryTools/Logic/Editors/InventoryScopePicker.cs	43	translate	P1	Unknown Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	未知角色	
+69b83cefc8	InventoryTools/Logic/Editors/InventoryScopePicker.cs	47	translate	P1	Active Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	目前角色	
+dc52b87ea9	InventoryTools/Logic/Editors/InventoryScopePicker.cs	53	translate	P1	Unknown World	World=伺服器#glossary	未知伺服器	
+c5d008a2b3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	56	parser	-				
+64a97428d7	InventoryTools/Logic/Editors/InventoryScopePicker.cs	58	translate	P1	All		全部	
+3d9e80f68c	InventoryTools/Logic/Editors/InventoryScopePicker.cs	63	translate	P1	 (Invert)		（反轉）	
+cdb96bdf1c	InventoryTools/Logic/Editors/InventoryScopePicker.cs	101	translate	P1	 scopes defined.		 個範圍已定義。	
+2924c0c7c5	InventoryTools/Logic/Editors/InventoryScopePicker.cs	133	translate	P1	 (All Inventories)		（所有物品欄）	
+bb25fec0ff	InventoryTools/Logic/Editors/InventoryScopePicker.cs	142	internal-id	-	edit			
+1a9024a166	InventoryTools/Logic/Editors/InventoryScopePicker.cs	144	internal-id	-	scopePopup			
+c1db773435	InventoryTools/Logic/Editors/InventoryScopePicker.cs	149	preserve	-	scopePopup			
+d3aaafc57c	InventoryTools/Logic/Editors/InventoryScopePicker.cs	153	translate	P1	Inventory Scope Editor	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	物品欄範圍編輯器	
+80ac0b4ee3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	154	internal-id	-	selected			
+2e1a8a368b	InventoryTools/Logic/Editors/InventoryScopePicker.cs	158	internal-id	-	main			
+d4bbd7c4a9	InventoryTools/Logic/Editors/InventoryScopePicker.cs	164	translate	P1	No scopes defined yet. Press add to start.		尚未定義任何範圍。按「新增」開始。	
+041c0b8865	InventoryTools/Logic/Editors/InventoryScopePicker.cs	170	internal-id	-				
+8d660e1c32	InventoryTools/Logic/Editors/InventoryScopePicker.cs	202	internal-id	-	commandBar			
+b5a12ee706	InventoryTools/Logic/Editors/InventoryScopePicker.cs	206	translate	P1	Add		新增	
+b6d0901ed8	InventoryTools/Logic/Editors/InventoryScopePicker.cs	213	translate	P1	Save		儲存	
+8b4ac38f0f	InventoryTools/Logic/Editors/InventoryScopePicker.cs	223	internal-id	-	editor			
+11467f63c3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	227	translate	P1	The inventory scope editor allows you define which inventories you want to search across.		物品欄範圍編輯器可讓你定義要搜尋哪些物品欄。	
+31ab729920	InventoryTools/Logic/Editors/InventoryScopePicker.cs	228	translate	P1	By default, every inventory Allagan Tools knows about is searched.	!Tools=其他#Addon:14286:0	預設會搜尋 Allagan Tools 所知的每個物品欄。	
+b7102f4a87	InventoryTools/Logic/Editors/InventoryScopePicker.cs	229	translate	P1	By providing a set of scopes, you are narrowing down which inventories are displayed.		提供一組範圍即可縮小要顯示的物品欄。	
+b7bd09558f	InventoryTools/Logic/Editors/InventoryScopePicker.cs	235	internal-id	-	main			
+d0cc13a277	InventoryTools/Logic/Editors/InventoryScopePicker.cs	242	translate	P1	Search Scope:		搜尋範圍：	
+808f0a4c79	InventoryTools/Logic/Editors/InventoryScopePicker.cs	244	translate	P1	All		全部	
+96e1c0252f	InventoryTools/Logic/Editors/InventoryScopePicker.cs	249	translate	P1	Match against all inventories		比對所有物品欄	
+accedff548	InventoryTools/Logic/Editors/InventoryScopePicker.cs	252	translate	P1	Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色	
+2f0df092f3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	258	translate	P1	Match against a specific character(player character, retainer, free company, etc)	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	比對特定角色（玩家角色、僱員、公會等）	
+00c19806c8	InventoryTools/Logic/Editors/InventoryScopePicker.cs	263	internal-id	-				
+10a32473b3	InventoryTools/Logic/Editors/InventoryScopePicker.cs	264	translate	P1	Select Character	Select Character=選擇角色#Addon:9871:0	選擇角色	
+8fc0818265	InventoryTools/Logic/Editors/InventoryScopePicker.cs	287	translate	P1	Active Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	目前角色	
+f4e5b47030	InventoryTools/Logic/Editors/InventoryScopePicker.cs	293	translate	P1	Match against the currently logged in character. This includes all retainers/free companies/etc owned by the character. Use categories or character types to filter down further.		比對目前登入的角色。這包含該角色擁有的所有僱員／公會等。可使用分類或角色類型進一步篩選。	
+1fd528a090	InventoryTools/Logic/Editors/InventoryScopePicker.cs	296	translate	P1	World	World=伺服器#glossary	伺服器	
+6085052cf7	InventoryTools/Logic/Editors/InventoryScopePicker.cs	302	translate	P1	Match against a specific world	World=伺服器#glossary	比對特定伺服器	
+44e3b370a0	InventoryTools/Logic/Editors/InventoryScopePicker.cs	306	internal-id	-				
+2db7d2e966	InventoryTools/Logic/Editors/InventoryScopePicker.cs	307	translate	P1	Select World	!Select World=選擇 World#Lobby:1158:3	選擇伺服器	
+5f188dd8d0	InventoryTools/Logic/Editors/InventoryScopePicker.cs	327	preserve	-	, 			
+fcdee6b8fc	InventoryTools/Logic/Editors/InventoryScopePicker.cs	331	translate	P1	Select categories		選擇分類	
+a5caacd0fd	InventoryTools/Logic/Editors/InventoryScopePicker.cs	334	internal-id	-				
+0813d9eb74	InventoryTools/Logic/Editors/InventoryScopePicker.cs	334	translate	P1	Inventory Categories: 	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0	物品欄分類：	
+178ccaefb4	InventoryTools/Logic/Editors/InventoryScopePicker.cs	335	internal-id	-				
+62fb2c3a9d	InventoryTools/Logic/Editors/InventoryScopePicker.cs	378	translate	P1	When a category is selected, only items from this category will be shown. Select an item again to unselect it.	!Select an Item=選擇道具#Addon:1818:0	選擇分類時，只會顯示該分類中的道具。再次選擇項目即可取消選擇。	
+6e728384fa	InventoryTools/Logic/Editors/InventoryScopePicker.cs	385	preserve	-	, 			
+48241695e5	InventoryTools/Logic/Editors/InventoryScopePicker.cs	390	translate	P1	Select character types	Select Character=選擇角色#Addon:9871:0	選擇角色類型	
+8f7ab39719	InventoryTools/Logic/Editors/InventoryScopePicker.cs	393	internal-id	-				
+bff17ec44b	InventoryTools/Logic/Editors/InventoryScopePicker.cs	393	translate	P1	Character Types: 	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色類型：	
+02d2462af8	InventoryTools/Logic/Editors/InventoryScopePicker.cs	395	internal-id	-				
+7a6f6980fc	InventoryTools/Logic/Editors/InventoryScopePicker.cs	430	translate	P1	When 'All' or 'World' is selected, choose the types of characters you want to filter against. Select an item again to unselect it.	!Select an Item=選擇道具#Addon:1818:0;World=伺服器#glossary	選擇「全部」或「伺服器」時，選擇要篩選的角色類型。再次選擇項目即可取消選擇。	
+c2bf64839e	InventoryTools/Logic/Editors/InventoryScopePicker.cs	436	translate	P1	Invert		反轉	
+5eb80b9020	InventoryTools/Logic/Editors/InventoryScopePicker.cs	443	translate	P1	When checked, match against the opposite of what is selected.		勾選時，比對與所選相反的項目。	
+bdd5d6c8f9	InventoryTools/Logic/Editors/InventoryScopePicker.cs	447	internal-id	-	commandBar			
+9269f6ba9a	InventoryTools/Logic/Editors/InventoryScopePicker.cs	451	translate	P1	Save		儲存	
+835213c1b4	InventoryTools/Logic/Editors/InventoryScopePicker.cs	457	translate	P1	Delete		刪除	
 1bc55ca35f	InventoryTools/Logic/Features/BasicFeature.cs	20	translate	P1	Basic	Basic=基本#Addon:3769:0	基本	
 667d74ed64	InventoryTools/Logic/Features/BasicFeature.cs	21	translate	P1	Configure the basic settings of Allagan Tools	Basic Settings=基本設定#Addon:2684:0;!Tools=其他#Addon:14286:0	設定 Allagan Tools 的基本設定	
 583e3c3944	InventoryTools/Logic/Features/ContextMenuFeature.cs	24	translate	P1	Context Menus		右鍵選單	
@@ -2006,7 +2131,7 @@ c404dbb97a	InventoryTools/Logic/Filters/Abstract/ColorFilter.cs	48	preserve	-	Co
 8499f5ab5b	InventoryTools/Logic/Filters/Abstract/ColorFilter.cs	59	internal-id	-				
 cb3a9e56f7	InventoryTools/Logic/Filters/Abstract/ColorFilter.cs	59	internal-id	-	Color			ImGui ID suffix
 c1a3c22070	InventoryTools/Logic/Filters/Abstract/ColorFilter.cs	69	translate	P1	Clear Color		清除顏色	
-f733a26eeb	InventoryTools/Logic/Filters/Abstract/ColorFilter.cs	77	translate	P1	The alpha is currently set to 0, this will be invisible.		目前 Alpha 設為 0，將會看不見。	
+f733a26eeb	InventoryTools/Logic/Filters/Abstract/ColorFilter.cs	77	translate	P1	The alpha is currently set to 0, this will be invisible.		目前透明度設為 0，將會看不見。	
 e2df7917c9	InventoryTools/Logic/Filters/Abstract/ColorFilter.cs	82	translate	P1	Reset		重設	
 9080687707	InventoryTools/Logic/Filters/Abstract/ColorFilter.cs	82	internal-id	-	Reset			ImGui ID suffix
 1e8efe1558	InventoryTools/Logic/Filters/Abstract/DecimalFilter.cs	25	preserve	-				
@@ -2330,14 +2455,14 @@ cb6035f554	InventoryTools/Logic/Filters/CraftTrackerTrackOtherFilter.cs	23	trans
 502c21f807	InventoryTools/Logic/Filters/CraftTrackerTrackShoppingFilter.cs	19	preserve	-	CraftTrackerTrackShopping			
 b2117f892b	InventoryTools/Logic/Filters/CraftTrackerTrackShoppingFilter.cs	20	translate	P1	Track Shopping?		追蹤購物？	wrapped at use (Setting/Filter/Column base draw)
 b8842be1f6	InventoryTools/Logic/Filters/CraftTrackerTrackShoppingFilter.cs	23	translate	P1	When an item is purchased from a shop and it matches one of the output items in this craft list, should it reduce the quantity of that item? The craft list must be active for this to count.		從商店購買的道具符合此製作列表中的某個成品時，是否要減少該道具的數量？製作列表必須處於啟用中才會計入。	wrapped at use (Setting/Filter/Column base draw)
-69284058b5	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	41	translate	P1	 (Unknown World)	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	（未知 World）	
+69284058b5	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	41	translate	P1	 (Unknown World)	World=伺服器#glossary	（未知伺服器）	
 405fb4571b	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	61	preserve	-	CraftWorldPricePreference			
-60730c2545	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	62	translate	P1	World Price Preference	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World 價格偏好	wrapped at use (Setting/Filter/Column base draw)
-65a5db455c	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	65	translate	P1	Which worlds should prices be sourced from?		價格要從哪些 World 取得？	wrapped at use (Setting/Filter/Column base draw)
+60730c2545	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	62	translate	P1	World Price Preference	World=伺服器#glossary	伺服器價格偏好	wrapped at use (Setting/Filter/Column base draw)
+65a5db455c	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	65	translate	P1	Which worlds should prices be sourced from?		價格要從哪些伺服器取得？	wrapped at use (Setting/Filter/Column base draw)
 65b452a75b	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	100	preserve	-				
 9bfc26ace6	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	115	internal-id	-				
 6b46dee988	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	115	internal-id	-	Label			ImGui ID suffix
-037ba9671c	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	115	translate	P1	Add new world: 	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	新增 World：	
+037ba9671c	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	115	translate	P1	Add new world: 	World=伺服器#glossary	新增伺服器：	
 e2b2174c3e	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	117	preserve	-				
 ecf4b24aed	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	118	internal-id	-				
 9e91a4d2a9	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	123	internal-id	-				
@@ -2346,14 +2471,14 @@ a256a96627	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	130	p
 c1a51acea3	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	146	preserve	-				
 3b9a1358fc	InventoryTools/Logic/Filters/CraftWorldPricePreferenceFilter.cs	152	parser	-				
 87e7d29d47	InventoryTools/Logic/Filters/CraftWorldPriceUseActiveWorldFilter.cs	16	preserve	-	CraftWorldPriceUseActiveWorld			
-545b675272	InventoryTools/Logic/Filters/CraftWorldPriceUseActiveWorldFilter.cs	17	translate	P1	Use Active World?	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	使用目前 World？	wrapped at use (Setting/Filter/Column base draw)
-5f3b13af93	InventoryTools/Logic/Filters/CraftWorldPriceUseActiveWorldFilter.cs	18	translate	P1	Should your currently logged in character's active world be used as a pricing source?	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	是否使用目前登入角色所在的 World 作為價格來源？	wrapped at use (Setting/Filter/Column base draw)
+545b675272	InventoryTools/Logic/Filters/CraftWorldPriceUseActiveWorldFilter.cs	17	translate	P1	Use Active World?	World=伺服器#glossary	使用目前伺服器？	wrapped at use (Setting/Filter/Column base draw)
+5f3b13af93	InventoryTools/Logic/Filters/CraftWorldPriceUseActiveWorldFilter.cs	18	translate	P1	Should your currently logged in character's active world be used as a pricing source?	World=伺服器#glossary	是否使用目前登入角色所在的伺服器作為價格來源？	wrapped at use (Setting/Filter/Column base draw)
 d6602e265b	InventoryTools/Logic/Filters/CraftWorldPriceUseDefaultsFilter.cs	16	preserve	-	CraftWorldPriceUseDefaults			
-02a51b976b	InventoryTools/Logic/Filters/CraftWorldPriceUseDefaultsFilter.cs	17	translate	P1	Use Default Worlds?		使用預設 World？	wrapped at use (Setting/Filter/Column base draw)
-f8a00f36d1	InventoryTools/Logic/Filters/CraftWorldPriceUseDefaultsFilter.cs	20	translate	P1	Should the worlds selected in 'Price Worlds' in the main settings be automatically used for pricing?		是否自動使用主設定中「價格 World」所選的 World 計價？	wrapped at use (Setting/Filter/Column base draw)
+02a51b976b	InventoryTools/Logic/Filters/CraftWorldPriceUseDefaultsFilter.cs	17	translate	P1	Use Default Worlds?		使用預設伺服器？	wrapped at use (Setting/Filter/Column base draw)
+f8a00f36d1	InventoryTools/Logic/Filters/CraftWorldPriceUseDefaultsFilter.cs	20	translate	P1	Should the worlds selected in 'Price Worlds' in the main settings be automatically used for pricing?		是否自動使用主設定中「價格伺服器」所選的伺服器計價？	wrapped at use (Setting/Filter/Column base draw)
 661090838b	InventoryTools/Logic/Filters/CraftWorldPriceUseHomeWorldFilter.cs	16	preserve	-	CraftWorldPriceUseHomeWorld			
-c40e8448d1	InventoryTools/Logic/Filters/CraftWorldPriceUseHomeWorldFilter.cs	17	translate	P1	Use Home World?	Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	使用原始 World？	wrapped at use (Setting/Filter/Column base draw)
-2fa464ed69	InventoryTools/Logic/Filters/CraftWorldPriceUseHomeWorldFilter.cs	18	translate	P1	Should your currently logged in character's home world be used as a pricing source?	Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	是否使用目前登入角色的原始 World 作為價格來源？	wrapped at use (Setting/Filter/Column base draw)
+c40e8448d1	InventoryTools/Logic/Filters/CraftWorldPriceUseHomeWorldFilter.cs	17	translate	P1	Use Home World?	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	使用原始伺服器？	wrapped at use (Setting/Filter/Column base draw)
+2fa464ed69	InventoryTools/Logic/Filters/CraftWorldPriceUseHomeWorldFilter.cs	18	translate	P1	Should your currently logged in character's home world be used as a pricing source?	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	是否使用目前登入角色的原始伺服器作為價格來源？	wrapped at use (Setting/Filter/Column base draw)
 ab6eef096a	InventoryTools/Logic/Filters/DefaultSortColumnDirectionFilter.cs	32	preserve	-	DefaultSortColumnOrder			
 8252595c9e	InventoryTools/Logic/Filters/DefaultSortColumnDirectionFilter.cs	33	translate	P1	Default Sort Column Order		預設排序欄位順序	wrapped at use (Setting/Filter/Column base draw)
 eca2ede0ab	InventoryTools/Logic/Filters/DefaultSortColumnDirectionFilter.cs	34	translate	P1	The direction to sort the list in by default.		列表的預設排序方向。	wrapped at use (Setting/Filter/Column base draw)
@@ -2367,34 +2492,34 @@ f22a412770	InventoryTools/Logic/Filters/DefaultSortColumnFilter.cs	34	translate	
 fbae1d369e	InventoryTools/Logic/Filters/DestinationInventoriesFilter.cs	20	preserve	-	DestinationInventories			
 d891d7915b	InventoryTools/Logic/Filters/DestinationInventoriesFilter.cs	21	translate	P1	Destination Inventories	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地物品欄	wrapped at use (Setting/Filter/Column base draw)
 e71b9fa0ca	InventoryTools/Logic/Filters/DestinationInventoriesFilter.cs	23	translate	P1	Define which inventories you want as destinations, the plugin will attempt try to take the items found in your 'Source Inventories' and sort them into your 'Destination Inventories'. You can see which inventories have been found based on the scope configuration below.	plugin=插件#glossary;!Items Found=獲得道具#Addon:6592:0;Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	定義要作為目的地的物品欄，插件會嘗試將在「來源物品欄」中找到的道具整理到「目的地物品欄」。可依下方的範圍設定查看找到了哪些物品欄。	wrapped at use (Setting/Filter/Column base draw)
-43bd4f3eb8	InventoryTools/Logic/Filters/DestinationsFilter.cs	31	internal-id	-	Destinations			
-b6cd04d90a	InventoryTools/Logic/Filters/DestinationsFilter.cs	32	translate	P1	Destinations		目的地	wrapped at use (Setting/Filter/Column base draw)
-50b49fcc37	InventoryTools/Logic/Filters/DestinationsFilter.cs	35	translate	P1	This lists all the destinations that are applicable given the destinations picked above.		列出依上方所選目的地適用的所有目的地。	wrapped at use (Setting/Filter/Column base draw)
-a8c57f1a61	InventoryTools/Logic/Filters/DestinationsFilter.cs	49	translate	P1	Destination Information: 	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地資訊：	
-9853398a17	InventoryTools/Logic/Filters/DestinationsFilter.cs	76	preserve	-	 - 			
-38b1819abf	InventoryTools/Logic/Filters/DestinationsFilter.cs	89	internal-id	-				
-ac06417917	InventoryTools/Logic/Filters/DestinationsFilter.cs	89	preserve	-	RetainerLabel			
-9ef1bd9bc9	InventoryTools/Logic/Filters/DestinationsFilter.cs	89	translate	P1	Retainer Destinations	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員目的地	
-b218a90036	InventoryTools/Logic/Filters/DestinationsFilter.cs	89	preserve	-	:			
-a9976806e2	InventoryTools/Logic/Filters/DestinationsFilter.cs	95	preserve	-	, 			
-4971514aae	InventoryTools/Logic/Filters/DestinationsFilter.cs	112	preserve	-	 - 			
-4e53b0ded2	InventoryTools/Logic/Filters/DestinationsFilter.cs	125	internal-id	-				
-0b341a1a6e	InventoryTools/Logic/Filters/DestinationsFilter.cs	125	preserve	-	CharacterLabel			
-f151ad6a88	InventoryTools/Logic/Filters/DestinationsFilter.cs	125	translate	P1	Character Destinations	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色目的地	
-4a61d51911	InventoryTools/Logic/Filters/DestinationsFilter.cs	125	preserve	-	:			
-4b8b6fad35	InventoryTools/Logic/Filters/DestinationsFilter.cs	131	preserve	-	, 			
-67f93d20a0	InventoryTools/Logic/Filters/DestinationsFilter.cs	149	preserve	-	 - 			
-132a7fe5c1	InventoryTools/Logic/Filters/DestinationsFilter.cs	161	internal-id	-				
-b008733e56	InventoryTools/Logic/Filters/DestinationsFilter.cs	161	preserve	-	CharacterLabel			
-9b4ad0dcf2	InventoryTools/Logic/Filters/DestinationsFilter.cs	161	translate	P1	Free Company Destinations	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會目的地	
-8c7270f3a0	InventoryTools/Logic/Filters/DestinationsFilter.cs	161	preserve	-	:			
-e7b242db56	InventoryTools/Logic/Filters/DestinationsFilter.cs	167	preserve	-	, 			
-82e909bb62	InventoryTools/Logic/Filters/DestinationsFilter.cs	185	preserve	-	 - 			
-8334d68925	InventoryTools/Logic/Filters/DestinationsFilter.cs	197	internal-id	-				
-e394d403af	InventoryTools/Logic/Filters/DestinationsFilter.cs	197	preserve	-	CharacterLabel			
-cabfe3e858	InventoryTools/Logic/Filters/DestinationsFilter.cs	197	translate	P1	Free Company Destinations	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會目的地	
-f0e80803e6	InventoryTools/Logic/Filters/DestinationsFilter.cs	197	preserve	-	:			
-97a96103ad	InventoryTools/Logic/Filters/DestinationsFilter.cs	203	preserve	-	, 			
+43bd4f3eb8	InventoryTools/Logic/Filters/DestinationsFilter.cs	32	internal-id	-	Destinations			
+b6cd04d90a	InventoryTools/Logic/Filters/DestinationsFilter.cs	33	translate	P1	Destinations		目的地	wrapped at use (Setting/Filter/Column base draw)
+50b49fcc37	InventoryTools/Logic/Filters/DestinationsFilter.cs	36	translate	P1	This lists all the destinations that are applicable given the destinations picked above.		列出依上方所選目的地適用的所有目的地。	wrapped at use (Setting/Filter/Column base draw)
+a8c57f1a61	InventoryTools/Logic/Filters/DestinationsFilter.cs	50	translate	P1	Destination Information: 	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地資訊：	
+9853398a17	InventoryTools/Logic/Filters/DestinationsFilter.cs	77	preserve	-	 - 			
+38b1819abf	InventoryTools/Logic/Filters/DestinationsFilter.cs	90	internal-id	-				
+ac06417917	InventoryTools/Logic/Filters/DestinationsFilter.cs	90	preserve	-	RetainerLabel			
+9ef1bd9bc9	InventoryTools/Logic/Filters/DestinationsFilter.cs	90	translate	P1	Retainer Destinations	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員目的地	
+b218a90036	InventoryTools/Logic/Filters/DestinationsFilter.cs	90	preserve	-	:			
+a9976806e2	InventoryTools/Logic/Filters/DestinationsFilter.cs	96	preserve	-	, 			
+4971514aae	InventoryTools/Logic/Filters/DestinationsFilter.cs	113	preserve	-	 - 			
+4e53b0ded2	InventoryTools/Logic/Filters/DestinationsFilter.cs	126	internal-id	-				
+0b341a1a6e	InventoryTools/Logic/Filters/DestinationsFilter.cs	126	preserve	-	CharacterLabel			
+f151ad6a88	InventoryTools/Logic/Filters/DestinationsFilter.cs	126	translate	P1	Character Destinations	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色目的地	
+4a61d51911	InventoryTools/Logic/Filters/DestinationsFilter.cs	126	preserve	-	:			
+4b8b6fad35	InventoryTools/Logic/Filters/DestinationsFilter.cs	132	preserve	-	, 			
+67f93d20a0	InventoryTools/Logic/Filters/DestinationsFilter.cs	150	preserve	-	 - 			
+132a7fe5c1	InventoryTools/Logic/Filters/DestinationsFilter.cs	162	internal-id	-				
+b008733e56	InventoryTools/Logic/Filters/DestinationsFilter.cs	162	preserve	-	CharacterLabel			
+9b4ad0dcf2	InventoryTools/Logic/Filters/DestinationsFilter.cs	162	translate	P1	Free Company Destinations	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會目的地	
+8c7270f3a0	InventoryTools/Logic/Filters/DestinationsFilter.cs	162	preserve	-	:			
+e7b242db56	InventoryTools/Logic/Filters/DestinationsFilter.cs	168	preserve	-	, 			
+82e909bb62	InventoryTools/Logic/Filters/DestinationsFilter.cs	186	preserve	-	 - 			
+8334d68925	InventoryTools/Logic/Filters/DestinationsFilter.cs	198	internal-id	-				
+e394d403af	InventoryTools/Logic/Filters/DestinationsFilter.cs	198	preserve	-	CharacterLabel			
+cabfe3e858	InventoryTools/Logic/Filters/DestinationsFilter.cs	198	translate	P1	Free Company Destinations	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會目的地	
+f0e80803e6	InventoryTools/Logic/Filters/DestinationsFilter.cs	198	preserve	-	:			
+97a96103ad	InventoryTools/Logic/Filters/DestinationsFilter.cs	204	preserve	-	, 			
 f7f768c7c0	InventoryTools/Logic/Filters/DesynthesisClassFilter.cs	19	preserve	-	DesynthesisClass			
 99b10e72a3	InventoryTools/Logic/Filters/DesynthesisClassFilter.cs	20	translate	P1	Desynth Class	Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	分解職業	wrapped at use (Setting/Filter/Column base draw)
 8d4ed07389	InventoryTools/Logic/Filters/DesynthesisClassFilter.cs	21	translate	P1	What class is related to de-synthesising this item?		與分解此道具相關的職業是什麼？	wrapped at use (Setting/Filter/Column base draw)
@@ -2568,34 +2693,34 @@ f02dc93d64	InventoryTools/Logic/Filters/SourceInventoriesFilter.cs	38	translate	
 9a717893af	InventoryTools/Logic/Filters/SourceInventoriesFilter.cs	50	translate	P1	Define which inventories you want to be searched, these will show up in the list. You can see which inventories have been found based on the scope configuration below.		定義要搜尋的物品欄，這些物品欄會顯示在列表中。可依下方的範圍設定查看找到了哪些物品欄。	
 8b858d7b99	InventoryTools/Logic/Filters/SourceInventoriesFilter.cs	53	translate	P1	Define the scope of inventories you want to see in the historical list of inventory changes.		定義要在物品欄變更歷史列表中查看的物品欄範圍。	
 3543a16057	InventoryTools/Logic/Filters/SourceInventoriesFilter.cs	56	translate	P1	Define which inventories you want to be searched, the plugin will then attempt to show you where to put them in the destinations you have selected. You can see which inventories have been found based on the scope configuration below.	plugin=插件#glossary	定義要搜尋的物品欄，插件會嘗試告訴你要將道具放到你所選目的地的哪裡。可依下方的範圍設定查看找到了哪些物品欄。	
-6681657b71	InventoryTools/Logic/Filters/SourcesFilter.cs	31	internal-id	-	Sources			
-f81537c90d	InventoryTools/Logic/Filters/SourcesFilter.cs	32	translate	P1	Sources		來源	wrapped at use (Setting/Filter/Column base draw)
-fa24360169	InventoryTools/Logic/Filters/SourcesFilter.cs	35	translate	P1	This lists all the sources that are applicable given the sources picked above.		列出依上方所選來源適用的所有來源。	wrapped at use (Setting/Filter/Column base draw)
-d540aa6c1c	InventoryTools/Logic/Filters/SourcesFilter.cs	51	translate	P1	Source Information: 		來源資訊：	
-b9c5f4bd07	InventoryTools/Logic/Filters/SourcesFilter.cs	79	preserve	-	 - 			
-2b3df0ccad	InventoryTools/Logic/Filters/SourcesFilter.cs	91	internal-id	-				
-3d679b399a	InventoryTools/Logic/Filters/SourcesFilter.cs	91	preserve	-	RetainerLabel			
-34e4047174	InventoryTools/Logic/Filters/SourcesFilter.cs	91	translate	P1	Retainer Sources	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員來源	
-0d5d61fd97	InventoryTools/Logic/Filters/SourcesFilter.cs	91	preserve	-	:			
-a8a7aff8c6	InventoryTools/Logic/Filters/SourcesFilter.cs	97	preserve	-	, 			
-45fd65df97	InventoryTools/Logic/Filters/SourcesFilter.cs	116	preserve	-	 - 			
-424ad07dbd	InventoryTools/Logic/Filters/SourcesFilter.cs	128	internal-id	-				
-b270bc1c6e	InventoryTools/Logic/Filters/SourcesFilter.cs	128	preserve	-	CharacterLabel			
-4ddaf7e5ee	InventoryTools/Logic/Filters/SourcesFilter.cs	128	translate	P1	Character Sources	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色來源	
-6180113b6b	InventoryTools/Logic/Filters/SourcesFilter.cs	128	preserve	-	:			
-1200111a9c	InventoryTools/Logic/Filters/SourcesFilter.cs	134	preserve	-	, 			
-f5b3635aa8	InventoryTools/Logic/Filters/SourcesFilter.cs	153	preserve	-	 - 			
-6226c5ef63	InventoryTools/Logic/Filters/SourcesFilter.cs	166	internal-id	-				
-e796698895	InventoryTools/Logic/Filters/SourcesFilter.cs	166	preserve	-	CharacterLabel			
-2a4a135b6e	InventoryTools/Logic/Filters/SourcesFilter.cs	166	translate	P1	Free Company Sources	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會來源	
-ce32fef467	InventoryTools/Logic/Filters/SourcesFilter.cs	166	preserve	-	:			
-e6bcf96028	InventoryTools/Logic/Filters/SourcesFilter.cs	172	preserve	-	, 			
-d77f49267c	InventoryTools/Logic/Filters/SourcesFilter.cs	191	preserve	-	 - 			
-d2511ab99d	InventoryTools/Logic/Filters/SourcesFilter.cs	204	internal-id	-				
-72330d8e54	InventoryTools/Logic/Filters/SourcesFilter.cs	204	preserve	-	CharacterLabel			
-22ef157795	InventoryTools/Logic/Filters/SourcesFilter.cs	204	translate	P1	Housing Sources	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0	房屋來源	
-2c03c8aa59	InventoryTools/Logic/Filters/SourcesFilter.cs	204	preserve	-	:			
-a02ac0662d	InventoryTools/Logic/Filters/SourcesFilter.cs	210	preserve	-	, 			
+6681657b71	InventoryTools/Logic/Filters/SourcesFilter.cs	32	internal-id	-	Sources			
+f81537c90d	InventoryTools/Logic/Filters/SourcesFilter.cs	33	translate	P1	Sources		來源	wrapped at use (Setting/Filter/Column base draw)
+fa24360169	InventoryTools/Logic/Filters/SourcesFilter.cs	36	translate	P1	This lists all the sources that are applicable given the sources picked above.		列出依上方所選來源適用的所有來源。	wrapped at use (Setting/Filter/Column base draw)
+d540aa6c1c	InventoryTools/Logic/Filters/SourcesFilter.cs	52	translate	P1	Source Information: 		來源資訊：	
+b9c5f4bd07	InventoryTools/Logic/Filters/SourcesFilter.cs	80	preserve	-	 - 			
+2b3df0ccad	InventoryTools/Logic/Filters/SourcesFilter.cs	92	internal-id	-				
+3d679b399a	InventoryTools/Logic/Filters/SourcesFilter.cs	92	preserve	-	RetainerLabel			
+34e4047174	InventoryTools/Logic/Filters/SourcesFilter.cs	92	translate	P1	Retainer Sources	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員來源	
+0d5d61fd97	InventoryTools/Logic/Filters/SourcesFilter.cs	92	preserve	-	:			
+a8a7aff8c6	InventoryTools/Logic/Filters/SourcesFilter.cs	98	preserve	-	, 			
+45fd65df97	InventoryTools/Logic/Filters/SourcesFilter.cs	117	preserve	-	 - 			
+424ad07dbd	InventoryTools/Logic/Filters/SourcesFilter.cs	129	internal-id	-				
+b270bc1c6e	InventoryTools/Logic/Filters/SourcesFilter.cs	129	preserve	-	CharacterLabel			
+4ddaf7e5ee	InventoryTools/Logic/Filters/SourcesFilter.cs	129	translate	P1	Character Sources	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色來源	
+6180113b6b	InventoryTools/Logic/Filters/SourcesFilter.cs	129	preserve	-	:			
+1200111a9c	InventoryTools/Logic/Filters/SourcesFilter.cs	135	preserve	-	, 			
+f5b3635aa8	InventoryTools/Logic/Filters/SourcesFilter.cs	154	preserve	-	 - 			
+6226c5ef63	InventoryTools/Logic/Filters/SourcesFilter.cs	167	internal-id	-				
+e796698895	InventoryTools/Logic/Filters/SourcesFilter.cs	167	preserve	-	CharacterLabel			
+2a4a135b6e	InventoryTools/Logic/Filters/SourcesFilter.cs	167	translate	P1	Free Company Sources	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會來源	
+ce32fef467	InventoryTools/Logic/Filters/SourcesFilter.cs	167	preserve	-	:			
+e6bcf96028	InventoryTools/Logic/Filters/SourcesFilter.cs	173	preserve	-	, 			
+d77f49267c	InventoryTools/Logic/Filters/SourcesFilter.cs	192	preserve	-	 - 			
+d2511ab99d	InventoryTools/Logic/Filters/SourcesFilter.cs	205	internal-id	-				
+72330d8e54	InventoryTools/Logic/Filters/SourcesFilter.cs	205	preserve	-	CharacterLabel			
+22ef157795	InventoryTools/Logic/Filters/SourcesFilter.cs	205	translate	P1	Housing Sources	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0	房屋來源	
+2c03c8aa59	InventoryTools/Logic/Filters/SourcesFilter.cs	205	preserve	-	:			
+a02ac0662d	InventoryTools/Logic/Filters/SourcesFilter.cs	211	preserve	-	, 			
 8b0e3c3566	InventoryTools/Logic/Filters/SpiritbondFilter.cs	14	internal-id	-	SB			
 6abeb6b1be	InventoryTools/Logic/Filters/SpiritbondFilter.cs	15	translate	P1	Spirit Bond		精煉度	wrapped at use (Setting/Filter/Column base draw)
 57123f9df5	InventoryTools/Logic/Filters/SpiritbondFilter.cs	16	translate	P1	The spirit bond of the item.		道具的精煉度。	wrapped at use (Setting/Filter/Column base draw)
@@ -3445,7 +3570,7 @@ a9d38f0d35	InventoryTools/Logic/Settings/Abstract/ChoiceSetting.cs	50	parser	-
 dec2f4ed1b	InventoryTools/Logic/Settings/Abstract/ChoiceSetting.cs	68	internal-id	-	Reset			ImGui ID suffix
 4b8280a7d6	InventoryTools/Logic/Settings/Abstract/ColorSetting.cs	19	internal-id	-				
 40bf65268d	InventoryTools/Logic/Settings/Abstract/ColorSetting.cs	19	internal-id	-	Color			ImGui ID suffix
-8d1eae6908	InventoryTools/Logic/Settings/Abstract/ColorSetting.cs	27	translate	P1	The alpha is currently set to 0, this will be invisible.		目前 Alpha 設為 0，將會看不見。	
+8d1eae6908	InventoryTools/Logic/Settings/Abstract/ColorSetting.cs	27	translate	P1	The alpha is currently set to 0, this will be invisible.		目前透明度設為 0，將會看不見。	
 6a95e3147d	InventoryTools/Logic/Settings/Abstract/ColorSetting.cs	33	internal-id	-				
 c47d670812	InventoryTools/Logic/Settings/Abstract/ColorSetting.cs	33	internal-id	-	Label			ImGui ID suffix
 601b6e2d04	InventoryTools/Logic/Settings/Abstract/ColorSetting.cs	38	internal-id	-				
@@ -3784,8 +3909,8 @@ d10cebaf5c	InventoryTools/Logic/Settings/InvertTabHighlightingSetting.cs	22	tran
 cd28e1f4c6	InventoryTools/Logic/Settings/InvertTabHighlightingSetting.cs	25	translate	P1	Should all the tabs not matching a list be highlighted instead? This can be overridden in the list configuration.		是否改為標示所有不符合列表的分頁？可在列表設定中覆寫。	wrapped at use (Setting/Filter/Column base draw)
 57cafb7acf	InventoryTools/Logic/Settings/InvertTabHighlightingSetting.cs	29	preserve	-	1.7.0.0			
 ee8d78b144	InventoryTools/Logic/Settings/MarketBoardExtraWorldsSetting.cs	31	preserve	-	MarketBoardExtraWorlds			
-9e5a079d13	InventoryTools/Logic/Settings/MarketBoardExtraWorldsSetting.cs	32	translate	P1	Price Worlds		價格 World	wrapped at use (Setting/Filter/Column base draw)
-c3eec66911	InventoryTools/Logic/Settings/MarketBoardExtraWorldsSetting.cs	33	translate	P1	A list of extra worlds we should automatically price		要自動計價的額外 World 列表	wrapped at use (Setting/Filter/Column base draw)
+9e5a079d13	InventoryTools/Logic/Settings/MarketBoardExtraWorldsSetting.cs	32	translate	P1	Price Worlds		價格伺服器	wrapped at use (Setting/Filter/Column base draw)
+c3eec66911	InventoryTools/Logic/Settings/MarketBoardExtraWorldsSetting.cs	33	translate	P1	A list of extra worlds we should automatically price		要自動計價的額外伺服器列表	wrapped at use (Setting/Filter/Column base draw)
 47b8256a80	InventoryTools/Logic/Settings/MarketBoardExtraWorldsSetting.cs	36	preserve	-	1.7.0.0			
 00b34e1611	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	31	preserve	-	MBSaleCountLimit			
 a5e76b66d4	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	32	translate	P1	Marketboard Sale History Days	Sale History=出售記錄#Addon:4810:0;!Days=天內#Addon:12861:0;!Days=探索日數#Addon:14346:0	市場佈告板出售記錄天數	wrapped at use (Setting/Filter/Column base draw)
@@ -3793,12 +3918,12 @@ a5e76b66d4	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	32	
 f7e268ea78	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	37	translate	P1	When calculating the total number of sales for an item, this is how many days back should be examined for sales data to calculate that number. If you change this, the existing data will not be wiped, you will need to either manually request a refresh of MB prices OR wait for the marketboard refresh to happen automatically.		計算道具的總成交筆數時，要往回查看多少天的成交紀錄。變更此值不會清除既有資料，你需要手動要求重新整理市場佈告板價格，或等待市場佈告板自動重新整理。	wrapped at use (Setting/Filter/Column base draw)
 de33f00bcf	InventoryTools/Logic/Settings/MarketBoardSaleCountLimitSetting.cs	41	preserve	-	1.7.0.0			
 7395d382f3	InventoryTools/Logic/Settings/MarketBoardUseActiveWorldSetting.cs	20	preserve	-	MarketBoardUseActiveWorld			
-e0e63e62a2	InventoryTools/Logic/Settings/MarketBoardUseActiveWorldSetting.cs	21	translate	P1	Price Active World?	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	查詢目前 World 價格？	wrapped at use (Setting/Filter/Column base draw)
-c40b326757	InventoryTools/Logic/Settings/MarketBoardUseActiveWorldSetting.cs	22	translate	P1	Should the currently active world be automatically priced?	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	是否自動為目前所在的 World 計價？	wrapped at use (Setting/Filter/Column base draw)
+e0e63e62a2	InventoryTools/Logic/Settings/MarketBoardUseActiveWorldSetting.cs	21	translate	P1	Price Active World?	World=伺服器#glossary	查詢目前伺服器價格？	wrapped at use (Setting/Filter/Column base draw)
+c40b326757	InventoryTools/Logic/Settings/MarketBoardUseActiveWorldSetting.cs	22	translate	P1	Should the currently active world be automatically priced?	World=伺服器#glossary	是否自動為目前所在的伺服器計價？	wrapped at use (Setting/Filter/Column base draw)
 a83a3597e3	InventoryTools/Logic/Settings/MarketBoardUseActiveWorldSetting.cs	25	preserve	-	1.7.0.0			
 7cfb106eda	InventoryTools/Logic/Settings/MarketBoardUseHomeWorldSetting.cs	20	preserve	-	MarketBoardUseHomeWorld			
-a4636c4b11	InventoryTools/Logic/Settings/MarketBoardUseHomeWorldSetting.cs	21	translate	P1	Price Home World?	Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	查詢原始 World 價格？	wrapped at use (Setting/Filter/Column base draw)
-349cd1e0a7	InventoryTools/Logic/Settings/MarketBoardUseHomeWorldSetting.cs	22	translate	P1	Should your character's home world be automatically priced?	Home World=原始 World#Addon:4728:0;Home World=按原始 World排序#Addon:10954:0	是否自動為你角色的原始 World 計價？	wrapped at use (Setting/Filter/Column base draw)
+a4636c4b11	InventoryTools/Logic/Settings/MarketBoardUseHomeWorldSetting.cs	21	translate	P1	Price Home World?	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	查詢原始伺服器價格？	wrapped at use (Setting/Filter/Column base draw)
+349cd1e0a7	InventoryTools/Logic/Settings/MarketBoardUseHomeWorldSetting.cs	22	translate	P1	Should your character's home world be automatically priced?	!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0	是否自動為你角色的原始伺服器計價？	wrapped at use (Setting/Filter/Column base draw)
 037b4537f2	InventoryTools/Logic/Settings/MarketBoardUseHomeWorldSetting.cs	25	preserve	-	1.7.0.0			
 e7f72114bc	InventoryTools/Logic/Settings/MarketRefreshTimeHoursSetting.cs	29	preserve	-	MarketRefreshTime			
 8592da0e12	InventoryTools/Logic/Settings/MarketRefreshTimeHoursSetting.cs	30	translate	P1	Keep market prices for X hours		市場價格保留 X 小時	wrapped at use (Setting/Filter/Column base draw)
@@ -4386,27 +4511,27 @@ ac71c34203	InventoryTools/Services/ItemInfoRenderer.cs	711	preserve	-	,
 d1e8d7f8d5	InventoryTools/Services/ItemInfoRenderer.cs	774	translate	P1	Source {0} of {1}		來源 {0}/{1}	
 51f851e4f9	InventoryTools/Services/ItemInfoRenderer.cs	837	translate	P1	No tooltip configured for 		未設定提示：	
 fac2ced623	InventoryTools/Services/ItemInfoRenderer.cs	839	translate	P1	, please report this!		，請回報此問題！	
-e51b475993	InventoryTools/Services/ItemSearchService.cs	57	translate	P1	Searching for 		正在搜尋	
-e71cf91358	InventoryTools/Services/ItemSearchService.cs	64	preserve	-	{0}			
-1ef9984569	InventoryTools/Services/ItemSearchService.cs	72	preserve	-	:			
-537a9f6247	InventoryTools/Services/ItemSearchService.cs	72	preserve	-	\n			
-8f9b7f6b6d	InventoryTools/Services/ItemSearchService.cs	87	preserve	-	  			
-4b70e97941	InventoryTools/Services/ItemSearchService.cs	87	preserve	-	:			
-11a574402c	InventoryTools/Services/ItemSearchService.cs	96	translate	P1	    {0}{1} found in {2}		    {0}{1} 位於 {2}	
-6bead4f4cb	InventoryTools/Services/ItemSearchService.cs	96	preserve	-				
-4f27d8f965	InventoryTools/Services/ItemSearchService.cs	96	preserve	-	,			
-df82bb08de	InventoryTools/Services/ItemSearchService.cs	96	preserve	-				
-4e533f2796	InventoryTools/Services/ItemSearchService.cs	96	preserve	-				
-328fec542f	InventoryTools/Services/ItemSearchService.cs	96	preserve	-				
-6437eac590	InventoryTools/Services/ItemSearchService.cs	102	translate	P1	No results found.		找不到結果。	
-13113e7f6e	InventoryTools/Services/ItemSearchService.cs	106	translate	P1	Total: {0}{1} found.		合計：找到 {0}{1}。	
-7fa3847659	InventoryTools/Services/ItemSearchService.cs	106	preserve	-				
-ff4637b2b7	InventoryTools/Services/ItemSearchService.cs	106	preserve	-	,			
-a4bfd2f58e	InventoryTools/Services/ItemSearchService.cs	106	preserve	-				
-bed3ff912f	InventoryTools/Services/ItemSearchService.cs	106	preserve	-				
-58ac60e573	InventoryTools/Services/ItemSearchService.cs	109	preserve	-	\n			
-b23de04c41	InventoryTools/Services/ItemSearchService.cs	117	log	-	Stopping service {Type} ({This})			
-954bee0e16	InventoryTools/Services/ItemSearchService.cs	119	log	-	Stopped service {Type} ({This})			
+e51b475993	InventoryTools/Services/ItemSearchService.cs	58	translate	P1	Searching for 		正在搜尋	
+e71cf91358	InventoryTools/Services/ItemSearchService.cs	65	preserve	-	{0}			
+1ef9984569	InventoryTools/Services/ItemSearchService.cs	73	preserve	-	:			
+537a9f6247	InventoryTools/Services/ItemSearchService.cs	73	preserve	-	\n			
+8f9b7f6b6d	InventoryTools/Services/ItemSearchService.cs	88	preserve	-	  			
+4b70e97941	InventoryTools/Services/ItemSearchService.cs	88	preserve	-	:			
+11a574402c	InventoryTools/Services/ItemSearchService.cs	97	translate	P1	    {0}{1} found in {2}		    {0}{1} 位於 {2}	
+6bead4f4cb	InventoryTools/Services/ItemSearchService.cs	97	preserve	-				
+4f27d8f965	InventoryTools/Services/ItemSearchService.cs	97	preserve	-	,			
+df82bb08de	InventoryTools/Services/ItemSearchService.cs	97	preserve	-				
+4e533f2796	InventoryTools/Services/ItemSearchService.cs	97	preserve	-				
+328fec542f	InventoryTools/Services/ItemSearchService.cs	97	preserve	-				
+6437eac590	InventoryTools/Services/ItemSearchService.cs	103	translate	P1	No results found.		找不到結果。	
+13113e7f6e	InventoryTools/Services/ItemSearchService.cs	107	translate	P1	Total: {0}{1} found.		合計：找到 {0}{1}。	
+7fa3847659	InventoryTools/Services/ItemSearchService.cs	107	preserve	-				
+ff4637b2b7	InventoryTools/Services/ItemSearchService.cs	107	preserve	-	,			
+a4bfd2f58e	InventoryTools/Services/ItemSearchService.cs	107	preserve	-				
+bed3ff912f	InventoryTools/Services/ItemSearchService.cs	107	preserve	-				
+58ac60e573	InventoryTools/Services/ItemSearchService.cs	110	preserve	-	\n			
+b23de04c41	InventoryTools/Services/ItemSearchService.cs	118	log	-	Stopping service {Type} ({This})			
+954bee0e16	InventoryTools/Services/ItemSearchService.cs	120	log	-	Stopped service {Type} ({This})			
 a0484ef907	InventoryTools/Services/LaunchButtonService.cs	41	preserve	-	Images			
 d3f60b6de9	InventoryTools/Services/LaunchButtonService.cs	41	preserve	-	menu-icon.png			
 a0440414e2	InventoryTools/Services/LaunchButtonService.cs	53	preserve	-	Allagan Tools	Tools=其他#Addon:14286:0		plugin name
@@ -4516,39 +4641,39 @@ e8fb512575	InventoryTools/Services/PopupService.cs	191	translate	P1	OK		確定
 83cbc31d07	InventoryTools/Services/WindowService.cs	608	log	-	Starting service {type} ({this})			
 bdfc704d8c	InventoryTools/Services/WindowService.cs	686	log	-	Stopping service {Type} ({This})			
 c511118961	InventoryTools/Services/WindowService.cs	688	log	-	Stopped service {Type} ({This})			
-d323f9c9ba	InventoryTools/Tooltips/AmountOwnedTooltip.cs	37	preserve	-	      			
-a19f38def1	InventoryTools/Tooltips/AmountOwnedTooltip.cs	133	preserve	-	 (			
-ab342eb73a	InventoryTools/Tooltips/AmountOwnedTooltip.cs	133	preserve	-	)			
-ee483a5836	InventoryTools/Tooltips/AmountOwnedTooltip.cs	136	preserve	-				
-13fb4db6b1	InventoryTools/Tooltips/AmountOwnedTooltip.cs	139	preserve	-				
-b7b6ccc0a5	InventoryTools/Tooltips/AmountOwnedTooltip.cs	143	preserve	-				
-c34d3e7680	InventoryTools/Tooltips/AmountOwnedTooltip.cs	146	preserve	-	{0} - {1} 			
-1531b18946	InventoryTools/Tooltips/AmountOwnedTooltip.cs	150	translate	P1	 other locations.		 個其他位置。	
-7cd03a957e	InventoryTools/Tooltips/AmountOwnedTooltip.cs	169	preserve	-	 (			
-ace1357a08	InventoryTools/Tooltips/AmountOwnedTooltip.cs	169	preserve	-	)			
-4ab1044e94	InventoryTools/Tooltips/AmountOwnedTooltip.cs	172	preserve	-	{0} - {1} - {2} 			
-d4c26097fd	InventoryTools/Tooltips/AmountOwnedTooltip.cs	176	translate	P1	 other locations.		 個其他位置。	
-4b3ed0d6f5	InventoryTools/Tooltips/AmountOwnedTooltip.cs	196	preserve	-	 (			
-6d17835b79	InventoryTools/Tooltips/AmountOwnedTooltip.cs	196	preserve	-	)			
-ca98eef0e5	InventoryTools/Tooltips/AmountOwnedTooltip.cs	199	preserve	-				
-68a0f1ff10	InventoryTools/Tooltips/AmountOwnedTooltip.cs	202	preserve	-				
-5e912be083	InventoryTools/Tooltips/AmountOwnedTooltip.cs	206	preserve	-				
-629424f203	InventoryTools/Tooltips/AmountOwnedTooltip.cs	209	preserve	-	{0} - {1} - 			
-0b8e9558f3	InventoryTools/Tooltips/AmountOwnedTooltip.cs	209	preserve	-	 			
-2455ed212e	InventoryTools/Tooltips/AmountOwnedTooltip.cs	213	translate	P1	 other locations.		 個其他位置。	
-4cd14546fe	InventoryTools/Tooltips/AmountOwnedTooltip.cs	233	preserve	-	 (			
-e40b818873	InventoryTools/Tooltips/AmountOwnedTooltip.cs	233	preserve	-	)			
-7a1252259b	InventoryTools/Tooltips/AmountOwnedTooltip.cs	236	preserve	-				
-80e2279540	InventoryTools/Tooltips/AmountOwnedTooltip.cs	239	preserve	-				
-35e9f1ab5a	InventoryTools/Tooltips/AmountOwnedTooltip.cs	243	preserve	-				
-ff4aa32ad0	InventoryTools/Tooltips/AmountOwnedTooltip.cs	246	preserve	-	{0} - 			
-742a8901b0	InventoryTools/Tooltips/AmountOwnedTooltip.cs	246	preserve	-	 			
-3bd4066d6a	InventoryTools/Tooltips/AmountOwnedTooltip.cs	250	translate	P1	 other locations.		 個其他位置。	
-8c57db8a3a	InventoryTools/Tooltips/AmountOwnedTooltip.cs	256	translate	P1	Owned: {0}\n		持有：{0}\n	
-f72c583cc8	InventoryTools/Tooltips/AmountOwnedTooltip.cs	257	translate	P1	Locations:\n		位置：\n	
-3409724723	InventoryTools/Tooltips/AmountOwnedTooltip.cs	261	preserve	-	{0}{1}\n			
-b5145a47a8	InventoryTools/Tooltips/AmountOwnedTooltip.cs	265	preserve	-	\n			
-4e42e7cb88	InventoryTools/Tooltips/AmountOwnedTooltip.cs	275	parser	-				
+d323f9c9ba	InventoryTools/Tooltips/AmountOwnedTooltip.cs	38	preserve	-	      			
+a19f38def1	InventoryTools/Tooltips/AmountOwnedTooltip.cs	134	preserve	-	 (			
+ab342eb73a	InventoryTools/Tooltips/AmountOwnedTooltip.cs	134	preserve	-	)			
+ee483a5836	InventoryTools/Tooltips/AmountOwnedTooltip.cs	137	preserve	-				
+13fb4db6b1	InventoryTools/Tooltips/AmountOwnedTooltip.cs	140	preserve	-				
+b7b6ccc0a5	InventoryTools/Tooltips/AmountOwnedTooltip.cs	144	preserve	-				
+c34d3e7680	InventoryTools/Tooltips/AmountOwnedTooltip.cs	147	preserve	-	{0} - {1} 			
+1531b18946	InventoryTools/Tooltips/AmountOwnedTooltip.cs	151	translate	P1	 other locations.		 個其他位置。	
+7cd03a957e	InventoryTools/Tooltips/AmountOwnedTooltip.cs	170	preserve	-	 (			
+ace1357a08	InventoryTools/Tooltips/AmountOwnedTooltip.cs	170	preserve	-	)			
+4ab1044e94	InventoryTools/Tooltips/AmountOwnedTooltip.cs	173	preserve	-	{0} - {1} - {2} 			
+d4c26097fd	InventoryTools/Tooltips/AmountOwnedTooltip.cs	177	translate	P1	 other locations.		 個其他位置。	
+4b3ed0d6f5	InventoryTools/Tooltips/AmountOwnedTooltip.cs	197	preserve	-	 (			
+6d17835b79	InventoryTools/Tooltips/AmountOwnedTooltip.cs	197	preserve	-	)			
+ca98eef0e5	InventoryTools/Tooltips/AmountOwnedTooltip.cs	200	preserve	-				
+68a0f1ff10	InventoryTools/Tooltips/AmountOwnedTooltip.cs	203	preserve	-				
+5e912be083	InventoryTools/Tooltips/AmountOwnedTooltip.cs	207	preserve	-				
+629424f203	InventoryTools/Tooltips/AmountOwnedTooltip.cs	210	preserve	-	{0} - {1} - 			
+0b8e9558f3	InventoryTools/Tooltips/AmountOwnedTooltip.cs	210	preserve	-	 			
+2455ed212e	InventoryTools/Tooltips/AmountOwnedTooltip.cs	214	translate	P1	 other locations.		 個其他位置。	
+4cd14546fe	InventoryTools/Tooltips/AmountOwnedTooltip.cs	234	preserve	-	 (			
+e40b818873	InventoryTools/Tooltips/AmountOwnedTooltip.cs	234	preserve	-	)			
+7a1252259b	InventoryTools/Tooltips/AmountOwnedTooltip.cs	237	preserve	-				
+80e2279540	InventoryTools/Tooltips/AmountOwnedTooltip.cs	240	preserve	-				
+35e9f1ab5a	InventoryTools/Tooltips/AmountOwnedTooltip.cs	244	preserve	-				
+ff4aa32ad0	InventoryTools/Tooltips/AmountOwnedTooltip.cs	247	preserve	-	{0} - 			
+742a8901b0	InventoryTools/Tooltips/AmountOwnedTooltip.cs	247	preserve	-	 			
+3bd4066d6a	InventoryTools/Tooltips/AmountOwnedTooltip.cs	251	translate	P1	 other locations.		 個其他位置。	
+8c57db8a3a	InventoryTools/Tooltips/AmountOwnedTooltip.cs	257	translate	P1	Owned: {0}\n		持有：{0}\n	
+f72c583cc8	InventoryTools/Tooltips/AmountOwnedTooltip.cs	258	translate	P1	Locations:\n		位置：\n	
+3409724723	InventoryTools/Tooltips/AmountOwnedTooltip.cs	262	preserve	-	{0}{1}\n			
+b5145a47a8	InventoryTools/Tooltips/AmountOwnedTooltip.cs	266	preserve	-	\n			
+4e42e7cb88	InventoryTools/Tooltips/AmountOwnedTooltip.cs	276	parser	-				
 f051141472	InventoryTools/Tooltips/DisplayMarketPriceTooltip.cs	30	preserve	-	      			
 466e0c980f	InventoryTools/Tooltips/DisplayMarketPriceTooltip.cs	92	translate	P1	Market Board Data:\n	Market Board=市場佈告板#PlaceName:1281:0	市場佈告板資料：\n	
 f9e96b933a	InventoryTools/Tooltips/DisplayMarketPriceTooltip.cs	96	translate	P1	{0}Average Price: {1}\n		{0}平均價：{1}\n	
@@ -4609,90 +4734,90 @@ c721d2e5d6	InventoryTools/Ui/GenericTabbedTable.cs	154	internal-id	-
 90d4eca518	InventoryTools/Ui/InventoryToolsUi.cs	75	log	-	Starting service {type} ({this})			
 f9801a0b0a	InventoryTools/Ui/InventoryToolsUi.cs	84	log	-	Stopping service {Type} ({This})			
 548a4c3303	InventoryTools/Ui/InventoryToolsUi.cs	88	log	-	Stopped service {Type} ({This})			
-481acad445	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	40	translate	P1	Characters/Retainers	Characters=角色#Addon:9874:0	角色／僱員	
-9a226310b7	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	46	preserve	-				
-2e5196dbd9	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	55	preserve	-	cm_			
-556917b74d	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	58	translate	P1	Clear Inventories		清除物品欄	wrapped at use (PopupMenu draw)
-6f73d94c7f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	58	preserve	-	ci_			
-7b6eb2f3f2	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	58	translate	P1	Are you sure you want to clear the inventories of this 		確定要清除此項目的物品欄嗎：	wrapped at use (PopupMenu draw)
-28e9e584f5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	58	preserve	-	?			
-a98ac7f791	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	58	translate	P1	Clear the inventories of this 		清除此項目的物品欄：	wrapped at use (PopupMenu draw)
-c656d11d50	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	58	preserve	-	?			
-1592faa915	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	translate	P1	Delete 		刪除	wrapped at use (PopupMenu draw)
-299504f6e4	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	preserve	-	dc_			
-8f218deed5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	translate	P1	Are you sure you want to delete this 		確定要刪除此項目嗎：	wrapped at use (PopupMenu draw)
-13ce9ba21e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	preserve	-	?			
-15c4cd6b9f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	translate	P1	Delete the 		刪除	wrapped at use (PopupMenu draw)
-477d074bd5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	preserve	-	?			
-016408dd16	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	71	preserve	-	dc_			
-be226e7d45	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	81	preserve	-	ci_			
-a866cb39df	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	89	internal-id	-	charactersBar			
-03e4a8624f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	95	translate	P1	Characters (	Characters=角色#Addon:9874:0	角色（	
-40a4a6b2ef	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	95	preserve	-	)			
-c13b5dc968	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	109	internal-id	-	cm_			
-2e67dd0738	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	117	preserve	-	\n			
-d214e30692	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	120	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
-d5be603db4	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	133	translate	P1	Free Companies (		公會（	
-eeaa00db93	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	133	preserve	-	)			
-27e9093885	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	145	internal-id	-	cm_			
-db90a499a9	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	151	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
-1f644a0942	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	163	translate	P1	Residences (		住宅（	
-19810adbf3	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	163	preserve	-	)			
-471c4487a0	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	174	internal-id	-	cm_			
-1a7d429804	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	179	preserve	-	\n			
-4b3ec8f1ea	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	181	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
-6d685fe464	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	194	translate	P1	Retainers (		僱員（	
-64f7808a97	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	194	preserve	-	)			
-3dec197063	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	201	preserve	-	 (			
-9a1d5c8372	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	201	preserve	-	)			
-11fc14a0ec	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	213	internal-id	-	cm_			
-8980237231	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	220	preserve	-	\n			
-9c1d1c178e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	223	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
-f710bfc4ec	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	237	translate	P1	Orphaned Retainers:		未對應至角色的僱員：	
-4e1e3a62fe	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	249	internal-id	-	cm_			
-b5b6012ae9	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	256	preserve	-	\n			
-7810816c7c	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	259	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
-6f3d09cdd8	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	278	translate	P1	World: 	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World：	
-52d9b1130b	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	279	internal-id	-				
-128aaf1419	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	279	translate	P1	All		全部	
-71fddea0b3	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	282	translate	P1	All		全部	
-71fc9fa6fd	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	300	internal-id	-	characterMain			
-bd0e6d86d4	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	319	internal-id	-	edit			
-22d39dca93	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	319	preserve	-	editName			
-1ed141b8aa	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	322	preserve	-				
-819739401a	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	325	translate	P1	Edit name, set the name to blank to return it to the original name.	!Edit Name=更改戰隊名#Addon:11817:0	編輯名稱，將名稱留白即可恢復原始名稱。	
-a8afe43948	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	330	translate	P1	Custom Name: 		自訂名稱：	
-67d8077d77	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	332	internal-id	-				
-1ab6dd3c1f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	339	translate	P1	Original Name: 		原始名稱：	
-c4a3948570	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	342	translate	P1	Save		儲存	
-c7025a3c7f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	344	parser	-				
-2e0430b12e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	363	translate	P1	Level: 		等級：	
-0ec3582a1d	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	364	translate	P1	Gil: 	Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	Gil：	
-b78a8a1f35	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	365	translate	P1	Gender: 	Gender=性別#Addon:15606:0	性別：	
-629e458781	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	366	translate	P1	Free Company: 	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會：	
-d22689b126	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	367	translate	P1	World: 	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World：	
-6e22b34d49	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	367	translate	P1	Unknown		未知	
-5e00eb9218	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	368	translate	P1	Class/Job: 	Class/Job=職業#Addon:294:0;Class/Job=按職業排序#Addon:13992:0;Class/Job=職業名#Addon:14108:0	職業：	
-621ad31742	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	369	translate	P1	Unknown		未知	
-c8bcb0776f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	373	translate	P1	World: 	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World：	
-9100cfa542	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	373	translate	P1	Unknown		未知	
-5fa639b735	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	374	translate	P1	Plot Size: 	!Plot Size=尺寸#Addon:6370:0	房屋大小：	
-bff15b07f5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	375	translate	P1	Location: 	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	地點：	
-386712de4d	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	376	translate	P1	Owners: 		擁有者：	
-7bf80f6dc5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	380	translate	P1	Missing Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色遺失	
-0971e21819	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	386	translate	P1	World: 	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0	World：	
-afac044bbb	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	386	translate	P1	Unknown		未知	
-f09000a44e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	387	translate	P1	Related Characters: 	Characters=角色#Addon:9874:0	相關角色：	
-050d7af81c	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	396	translate	P1	Inventories: 		物品欄：	
-06a9fdc2da	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	406	internal-id	-	categories			
-fa811958e4	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	417	internal-id	-	types			
-e9c189e41f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	452	preserve	-	 - 			
-965aaa1424	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	452	translate	P1	 in slot 		 於欄位	
-28f3108ea2	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	464	internal-id	-	RightClick			
-d688f8d872	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	472	preserve	-	RightClick			
-1b9d1cb890	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	474	internal-id	-	RightClick			
-930408e4fa	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	502	translate	P1	No inventories found.		找不到物品欄。	
-ffba983695	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	508	translate	P1	Invalid character selected.		選擇的角色無效。	
+481acad445	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	41	translate	P1	Characters/Retainers	Characters=角色#Addon:9874:0	角色／僱員	
+9a226310b7	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	47	preserve	-				
+2e5196dbd9	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	56	preserve	-	cm_			
+556917b74d	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	translate	P1	Clear Inventories		清除物品欄	wrapped at use (PopupMenu draw)
+6f73d94c7f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	preserve	-	ci_			
+7b6eb2f3f2	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	translate	P1	Are you sure you want to clear the inventories of this 		確定要清除此項目的物品欄嗎：	wrapped at use (PopupMenu draw)
+28e9e584f5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	preserve	-	?			
+a98ac7f791	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	translate	P1	Clear the inventories of this 		清除此項目的物品欄：	wrapped at use (PopupMenu draw)
+c656d11d50	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	59	preserve	-	?			
+1592faa915	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	60	translate	P1	Delete 		刪除	wrapped at use (PopupMenu draw)
+299504f6e4	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	60	preserve	-	dc_			
+8f218deed5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	60	translate	P1	Are you sure you want to delete this 		確定要刪除此項目嗎：	wrapped at use (PopupMenu draw)
+13ce9ba21e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	60	preserve	-	?			
+15c4cd6b9f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	60	translate	P1	Delete the 		刪除	wrapped at use (PopupMenu draw)
+477d074bd5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	60	preserve	-	?			
+016408dd16	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	72	preserve	-	dc_			
+be226e7d45	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	82	preserve	-	ci_			
+a866cb39df	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	90	internal-id	-	charactersBar			
+03e4a8624f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	96	translate	P1	Characters (	Characters=角色#Addon:9874:0	角色（	
+40a4a6b2ef	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	96	preserve	-	)			
+c13b5dc968	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	110	internal-id	-	cm_			
+2e67dd0738	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	118	preserve	-	\n			
+d214e30692	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	121	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
+d5be603db4	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	134	translate	P1	Free Companies (		公會（	
+eeaa00db93	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	134	preserve	-	)			
+27e9093885	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	146	internal-id	-	cm_			
+db90a499a9	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	152	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
+1f644a0942	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	164	translate	P1	Residences (		住宅（	
+19810adbf3	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	164	preserve	-	)			
+471c4487a0	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	175	internal-id	-	cm_			
+1a7d429804	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	180	preserve	-	\n			
+4b3ec8f1ea	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	182	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
+6d685fe464	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	195	translate	P1	Retainers (		僱員（	
+64f7808a97	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	195	preserve	-	)			
+3dec197063	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	202	preserve	-	 (			
+9a1d5c8372	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	202	preserve	-	)			
+11fc14a0ec	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	214	internal-id	-	cm_			
+8980237231	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	221	preserve	-	\n			
+9c1d1c178e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	224	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
+f710bfc4ec	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	238	translate	P1	Orphaned Retainers:		未對應至角色的僱員：	
+4e1e3a62fe	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	250	internal-id	-	cm_			
+b5b6012ae9	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	257	preserve	-	\n			
+7810816c7c	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	260	translate	P1	\n\nRight Click: Options		\n\n右鍵：選項	
+6f3d09cdd8	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	279	translate	P1	World: 	World=伺服器#glossary	伺服器：	
+52d9b1130b	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	280	internal-id	-				
+128aaf1419	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	280	translate	P1	All		全部	
+71fddea0b3	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	283	translate	P1	All		全部	
+71fc9fa6fd	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	301	internal-id	-	characterMain			
+bd0e6d86d4	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	320	internal-id	-	edit			
+22d39dca93	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	320	preserve	-	editName			
+1ed141b8aa	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	323	preserve	-				
+819739401a	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	326	translate	P1	Edit name, set the name to blank to return it to the original name.	!Edit Name=更改戰隊名#Addon:11817:0	編輯名稱，將名稱留白即可恢復原始名稱。	
+a8afe43948	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	331	translate	P1	Custom Name: 		自訂名稱：	
+67d8077d77	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	333	internal-id	-				
+1ab6dd3c1f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	340	translate	P1	Original Name: 		原始名稱：	
+c4a3948570	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	343	translate	P1	Save		儲存	
+c7025a3c7f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	345	parser	-				
+2e0430b12e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	364	translate	P1	Level: 		等級：	
+0ec3582a1d	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	365	translate	P1	Gil: 	Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	Gil：	
+b78a8a1f35	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	366	translate	P1	Gender: 	Gender=性別#Addon:15606:0	性別：	
+629e458781	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	367	translate	P1	Free Company: 	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會：	
+d22689b126	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	368	translate	P1	World: 	World=伺服器#glossary	伺服器：	
+6e22b34d49	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	368	translate	P1	Unknown		未知	
+5e00eb9218	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	369	translate	P1	Class/Job: 	Class/Job=職業#Addon:294:0;Class/Job=按職業排序#Addon:13992:0;Class/Job=職業名#Addon:14108:0	職業：	
+621ad31742	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	370	translate	P1	Unknown		未知	
+c8bcb0776f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	374	translate	P1	World: 	World=伺服器#glossary	伺服器：	
+9100cfa542	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	374	translate	P1	Unknown		未知	
+5fa639b735	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	375	translate	P1	Plot Size: 	!Plot Size=尺寸#Addon:6370:0	房屋大小：	
+bff15b07f5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	376	translate	P1	Location: 	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	地點：	
+386712de4d	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	377	translate	P1	Owners: 		擁有者：	
+7bf80f6dc5	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	381	translate	P1	Missing Character	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色遺失	
+0971e21819	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	387	translate	P1	World: 	World=伺服器#glossary	伺服器：	
+afac044bbb	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	387	translate	P1	Unknown		未知	
+f09000a44e	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	388	translate	P1	Related Characters: 	Characters=角色#Addon:9874:0	相關角色：	
+050d7af81c	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	397	translate	P1	Inventories: 		物品欄：	
+06a9fdc2da	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	407	internal-id	-	categories			
+fa811958e4	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	418	internal-id	-	types			
+e9c189e41f	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	453	preserve	-	 - 			
+965aaa1424	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	453	translate	P1	 in slot 		 於欄位	
+28f3108ea2	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	465	internal-id	-	RightClick			
+d688f8d872	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	473	preserve	-	RightClick			
+1b9d1cb890	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	475	internal-id	-	RightClick			
+930408e4fa	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	503	translate	P1	No inventories found.		找不到物品欄。	
+ffba983695	InventoryTools/Ui/Pages/CharacterRetainerPage.cs	509	translate	P1	Invalid character selected.		選擇的角色無效。	
 2097227fc8	InventoryTools/Ui/Pages/CraftFiltersPage.cs	43	internal-id	-	fm			
 9bfb8a80cc	InventoryTools/Ui/Pages/CraftFiltersPage.cs	46	translate	P1	Duplicate		複製	wrapped at use (PopupMenu draw)
 4ab5d1e47d	InventoryTools/Ui/Pages/CraftFiltersPage.cs	46	preserve	-	df_			
@@ -4910,7 +5035,7 @@ b2a02aa9a7	InventoryTools/Ui/Windows/BNpcWindow.cs	32	internal-id	-	Mob Window	m
 3ec8a91068	InventoryTools/Ui/Windows/BNpcWindow.cs	48	preserve	-	bNpc_			
 67ddff31e4	InventoryTools/Ui/Windows/BNpcWindow.cs	54	translate	P0	Unknown Mob	mob=魔物#glossary	未知的魔物	
 dd2370056e	InventoryTools/Ui/Windows/BNpcWindow.cs	64	translate	P1	Mob	mob=魔物#glossary	魔物	wrapped at use (GenericName: window menu items in ConfigurationWindow/CraftsWindow/FiltersWindow/EquipmentSuggestWindow, WindowIgnoreEscapeSetting)
-3e836bc88b	InventoryTools/Ui/Windows/BNpcWindow.cs	75	translate	P1	bNpc with the ID {0} could not be found.	ID=編號#Addon:1897:0	找不到編號為 {0} 的 bNpc。	
+3e836bc88b	InventoryTools/Ui/Windows/BNpcWindow.cs	75	translate	P1	bNpc with the ID {0} could not be found.	ID=編號#Addon:1897:0	找不到編號為 {0} 的戰鬥 NPC。	
 1312fe3bb2	InventoryTools/Ui/Windows/BNpcWindow.cs	79	translate	P1	Type: 		類型：	
 f8944153c2	InventoryTools/Ui/Windows/BNpcWindow.cs	79	preserve	-	, 			
 0633abb941	InventoryTools/Ui/Windows/BNpcWindow.cs	83	translate	P1	Rank: 		等級：	
@@ -4932,7 +5057,7 @@ c0e573d840	InventoryTools/Ui/Windows/BNpcWindow.cs	192	translate	P1	Unknown		未
 b6fcb1efa2	InventoryTools/Ui/Windows/BNpcWindow.cs	192	preserve	-	 - 			
 6ca4a7e8da	InventoryTools/Ui/Windows/BNpcWindow.cs	194	preserve	-	 : 			
 02d84a3684	InventoryTools/Ui/Windows/BNpcWindow.cs	210	translate	P1	Debug		除錯	
-c5fc83819a	InventoryTools/Ui/Windows/BNpcWindow.cs	212	translate	P1	bNpc ID: 	ID=編號#Addon:1897:0	bNpc 編號：	
+c5fc83819a	InventoryTools/Ui/Windows/BNpcWindow.cs	212	translate	P1	bNpc ID: 	ID=編號#Addon:1897:0	戰鬥 NPC 編號：	
 f344f3f6d2	InventoryTools/Ui/Windows/BNpcWindow.cs	213	translate	P1	Copy		複製	
 1f758d9d82	InventoryTools/Ui/Windows/BNpcWindow.cs	237	preserve	-	bNpc			
 a68239aae8	InventoryTools/Ui/Windows/BNpcsWindow.cs	45	internal-id	-	Mobs Window			
@@ -5122,47 +5247,47 @@ cd11843fea	InventoryTools/Ui/Windows/ConfigurationWizard.cs	213	translate	P1	Clo
 a71802edcb	InventoryTools/Ui/Windows/ConfigurationWizard.cs	225	translate	P1	Previous		上一步	
 69fad0a432	InventoryTools/Ui/Windows/ConfigurationWizard.cs	235	translate	P1	Next		下一步	
 f13e4494f8	InventoryTools/Ui/Windows/ConfigurationWizard.cs	240	translate	P1	Finish		完成	
-8b6f8c1dd3	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	86	internal-id	-	Craft Overlay	Craft=開始製作#Addon:14304:0;overlay=覆蓋層#glossary		window name
-1c07e614c4	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	162	preserve	-				
-f7a63392ee	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	166	translate	P1	Expand		展開	
-2dcee8b7b2	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	169	translate	P1	Show More		顯示更多	
-450cede1e7	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	172	translate	P1	Collapse		收合	
-d6ee1c748c	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	175	translate	P1	Left Click: {0}		左鍵：{0}	
-9aa124e4e1	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	176	translate	P1	Right Click: Menu		右鍵點擊：選單	
-2913dcd68a	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	182	internal-id	-	RightClick			
-c910c4a022	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	186	preserve	-	RightClick			
-65a3092fc6	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	190	translate	P1	Close	Close=關閉#Addon:1219:0	關閉	
-f33d87d258	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	273	preserve	-	 ({0}/{1})			
-bebb84ec78	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	277	translate	P1	Nothing to do.		沒有需要做的事。	
-cefcce5b95	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	289	translate	P1	Open the Allagan Tools crafts window.	!Tools=其他#Addon:14286:0	開啟 Allagan Tools 製作視窗。	
-d806aedabf	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	301	translate	P1	Open the Allagan Tools configuration window.	!Tools=其他#Addon:14286:0	開啟 Allagan Tools 設定視窗。	
-a73819446f	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	312	translate	P1	Toggle highlighting.		切換標示。	
-679623ff56	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	327	translate	P1	Select active craft list		選擇啟用中的製作列表	
-47d0a9d47c	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	330	internal-id	-	SelectCraftList			
-6cf241c07b	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	333	preserve	-	SelectCraftList			
-97b071e7f7	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	340	preserve	-				
-672e19fe9a	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	352	translate	P1	No craft list active.		沒有啟用中的製作列表。	
-2460cd2e21	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	358	internal-id	-	CraftList			
-d9125b3e9c	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	360	translate	P1	Icon		圖示	
-6bad8dcbb6	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	362	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	
-b4bfa059be	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	364	translate	P1	Step		步驟	
-b4cc273d1c	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	366	translate	P1	Icon		圖示	
-7ec00ff161	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	368	translate	P1	Bell	!Bell=鬧鈴#Addon:16282:0	傳喚鈴	
-2cb15cda65	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	370	translate	P1	Action		動作	
-ce8c69cb95	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	377	preserve	-	MoreInfo			
-1de1f678d7	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	394	internal-id	-	MoreInfo			
-b5729b675d	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	399	preserve	-	{0}. {1}			
-65f5219d20	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	414	preserve	-	 {0}			
-01a6f20628	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	420	preserve	-	 {0}			
-5500f01767	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	438	translate	P1	{0} available to retrieve from {1} in {2} at {3}/{4}		{0} 可從 {1} 的 {2} 於 {3}/{4} 取出	
-12d3e85dff	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	438	translate	P1	Unknown Retainer	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	未知的僱員	
-5225930512	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	452	internal-id	-	ItemAction			
-d39faacffa	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	465	translate	P1	 Up for 		 持續	
-7c5f48d38a	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	467	translate	P1	 Up in 		 出現於	
-f57014f5b2	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	482	preserve	-	ItemAction			
-e7e57eb47d	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	486	translate	P1	More Information		更多資訊	
-a4f1e61069	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	519	preserve	-	CraftOverlay			
-6d5dfb2397	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	520	translate	P1	Craft Overlay	!Craft=開始製作#Addon:14304:0;overlay=覆蓋層#glossary	製作覆蓋層	
+8b6f8c1dd3	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	87	internal-id	-	Craft Overlay	Craft=開始製作#Addon:14304:0;overlay=覆蓋層#glossary		window name
+1c07e614c4	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	163	preserve	-				
+f7a63392ee	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	167	translate	P1	Expand		展開	
+2dcee8b7b2	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	170	translate	P1	Show More		顯示更多	
+450cede1e7	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	173	translate	P1	Collapse		收合	
+d6ee1c748c	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	176	translate	P1	Left Click: {0}		左鍵：{0}	
+9aa124e4e1	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	177	translate	P1	Right Click: Menu		右鍵點擊：選單	
+2913dcd68a	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	183	internal-id	-	RightClick			
+c910c4a022	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	187	preserve	-	RightClick			
+65a3092fc6	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	191	translate	P1	Close	Close=關閉#Addon:1219:0	關閉	
+f33d87d258	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	274	preserve	-	 ({0}/{1})			
+bebb84ec78	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	278	translate	P1	Nothing to do.		沒有需要做的事。	
+cefcce5b95	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	290	translate	P1	Open the Allagan Tools crafts window.	!Tools=其他#Addon:14286:0	開啟 Allagan Tools 製作視窗。	
+d806aedabf	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	302	translate	P1	Open the Allagan Tools configuration window.	!Tools=其他#Addon:14286:0	開啟 Allagan Tools 設定視窗。	
+a73819446f	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	313	translate	P1	Toggle highlighting.		切換標示。	
+679623ff56	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	328	translate	P1	Select active craft list		選擇啟用中的製作列表	
+47d0a9d47c	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	331	internal-id	-	SelectCraftList			
+6cf241c07b	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	334	preserve	-	SelectCraftList			
+97b071e7f7	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	341	preserve	-				
+672e19fe9a	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	353	translate	P1	No craft list active.		沒有啟用中的製作列表。	
+2460cd2e21	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	359	internal-id	-	CraftList			
+d9125b3e9c	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	361	translate	P1	Icon		圖示	
+6bad8dcbb6	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	363	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	
+b4bfa059be	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	365	translate	P1	Step		步驟	
+b4cc273d1c	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	367	translate	P1	Icon		圖示	
+7ec00ff161	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	369	translate	P1	Bell	!Bell=鬧鈴#Addon:16282:0	傳喚鈴	
+2cb15cda65	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	371	translate	P1	Action		動作	
+ce8c69cb95	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	378	preserve	-	MoreInfo			
+1de1f678d7	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	395	internal-id	-	MoreInfo			
+b5729b675d	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	400	preserve	-	{0}. {1}			
+65f5219d20	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	415	preserve	-	 {0}			
+01a6f20628	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	421	preserve	-	 {0}			
+5500f01767	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	439	translate	P1	{0} available to retrieve from {1} in {2} at {3}/{4}		{0} 可從 {1} 的 {2} 於 {3}/{4} 取出	
+12d3e85dff	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	439	translate	P1	Unknown Retainer	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	未知的僱員	
+5225930512	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	453	internal-id	-	ItemAction			
+d39faacffa	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	466	translate	P1	 Up for 		 持續	
+7c5f48d38a	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	468	translate	P1	 Up in 		 出現於	
+f57014f5b2	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	483	preserve	-	ItemAction			
+e7e57eb47d	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	487	translate	P1	More Information		更多資訊	
+a4f1e61069	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	520	preserve	-	CraftOverlay			
+6d5dfb2397	InventoryTools/Ui/Windows/CraftOverlayWindow.cs	521	translate	P1	Craft Overlay	!Craft=開始製作#Addon:14304:0;overlay=覆蓋層#glossary	製作覆蓋層	
 351c2f0910	InventoryTools/Ui/Windows/CraftsWindow.cs	103	internal-id	-	Crafts Window			window name
 d13e4022e8	InventoryTools/Ui/Windows/CraftsWindow.cs	133	translate	P0	Crafts		製作	
 05f997deac	InventoryTools/Ui/Windows/CraftsWindow.cs	134	internal-id	-	crafts			
@@ -5622,7 +5747,7 @@ ff78ebc0e3	InventoryTools/Ui/Windows/ENpcWindow.cs	36	internal-id	-	NPC Window	N
 9ae8688327	InventoryTools/Ui/Windows/ENpcWindow.cs	59	translate	P0	Invalid NPC	NPC=NPC#glossary	無效的 NPC	
 29d38d657d	InventoryTools/Ui/Windows/ENpcWindow.cs	60	preserve	-	enpc_unknown			
 6e5bdb8e37	InventoryTools/Ui/Windows/ENpcWindow.cs	68	translate	P1	Npcs	NPCs=NPC#glossary	NPC	wrapped at use (GenericName: window menu items in ConfigurationWindow/CraftsWindow/FiltersWindow/EquipmentSuggestWindow, WindowIgnoreEscapeSetting)
-449673d2d7	InventoryTools/Ui/Windows/ENpcWindow.cs	79	translate	P1	eNpc with the ID {0} could not be found.	ID=編號#Addon:1897:0	找不到編號為 {0} 的 eNpc。	
+449673d2d7	InventoryTools/Ui/Windows/ENpcWindow.cs	79	translate	P1	eNpc with the ID {0} could not be found.	ID=編號#Addon:1897:0	找不到編號為 {0} 的事件 NPC。	
 38916559db	InventoryTools/Ui/Windows/ENpcWindow.cs	83	preserve	-	garlandtools			
 ff85a99089	InventoryTools/Ui/Windows/ENpcWindow.cs	86	preserve	-	https://www.garlandtools.org/db/#eNpc/{0}			
 f74a9857b8	InventoryTools/Ui/Windows/ENpcWindow.cs	88	translate	P1	Open in Garland Tools	!Tools=其他#Addon:14286:0	在 Garland Tools 中開啟	
@@ -5637,7 +5762,7 @@ c57a8c8536	InventoryTools/Ui/Windows/ENpcWindow.cs	110	internal-id	-	Listing
 0aec257ead	InventoryTools/Ui/Windows/ENpcWindow.cs	138	preserve	-	RightClickUse			
 dc1f1793b5	InventoryTools/Ui/Windows/ENpcWindow.cs	168	translate	P1	No information available.		沒有可用的資訊。	
 e83c024105	InventoryTools/Ui/Windows/ENpcWindow.cs	172	translate	P1	Debug		除錯	
-4d6d81070e	InventoryTools/Ui/Windows/ENpcWindow.cs	174	translate	P1	eNpc ID: 	ID=編號#Addon:1897:0	eNpc 編號：	
+4d6d81070e	InventoryTools/Ui/Windows/ENpcWindow.cs	174	translate	P1	eNpc ID: 	ID=編號#Addon:1897:0	事件 NPC 編號：	
 051b604be9	InventoryTools/Ui/Windows/ENpcWindow.cs	175	translate	P1	Copy		複製	
 f15f48ac3e	InventoryTools/Ui/Windows/ENpcWindow.cs	199	preserve	-	eNpc			
 af197e2dc3	InventoryTools/Ui/Windows/ENpcsWindow.cs	35	internal-id	-	NPCs Window	NPCs=NPC#glossary		
@@ -6229,7 +6354,7 @@ d05dbd1942	InventoryTools/Ui/Windows/ItemWindow.cs	929	preserve	-
 b2c96e2353	InventoryTools/Ui/Windows/ItemWindow.cs	936	translate	P1	This is a vendor that can be placed inside your house/apartment.		這是可擺設於你的房屋／公寓內的商人。	
 5c2213b4ae	InventoryTools/Ui/Windows/ItemWindow.cs	952	translate	P1	Market Pricing	Market=市場#Addon:6556:0	市場價格	
 6bacd970d9	InventoryTools/Ui/Windows/ItemWindow.cs	964	internal-id	-	hai			
-742eb7eb69	InventoryTools/Ui/Windows/ItemWindow.cs	972	translate	P1	Worlds		World	
+742eb7eb69	InventoryTools/Ui/Windows/ItemWindow.cs	972	translate	P1	Worlds		伺服器	
 7fcd1b66d1	InventoryTools/Ui/Windows/ItemWindow.cs	972	preserve	-				
 32ffb696eb	InventoryTools/Ui/Windows/ItemWindow.cs	972	preserve	-				
 0381b4320f	InventoryTools/Ui/Windows/ItemWindow.cs	995	preserve	-	 X			
@@ -6306,33 +6431,33 @@ f6183d220b	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	82	preserve	-	)
 8edbb022a0	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	102	preserve	-	RightClickUse			
 3489347ff8	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	127	translate	P1	Debug		除錯	
 46d4e61b23	InventoryTools/Ui/Windows/RetainerTaskWindow.cs	129	translate	P1	Duty ID: 	Duty=任務#Addon:2225:0;Duty=副本任務專用#Addon:3770:0;Duty=項目#Addon:15903:0;Duty=任務輔助#MainCommand:43:5;Duty=任務情報#MainCommandCategory:2:1;ID=編號#Addon:1897:0	任務編號：	
-a4b4e25b5c	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	26	internal-id	-	Retainer Ventures	Retainer Ventures=僱員#ContentType:18:0		
-235101fa70	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	32	translate	P0	Retainer Ventures	Retainer Ventures=僱員#ContentType:18:0	僱員探險	
-b41d62ec08	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	33	preserve	-	retainerTasks			
-a880be378c	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	36	translate	P1	Icon		圖示	wrapped at use (TableColumn name, GenericTabbedTable header)
-1a788f3307	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	48	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	wrapped at use (TableColumn name, GenericTabbedTable header)
-2e517ba869	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	65	parser	-				
-876f7461f8	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	72	translate	P1	Task Type		委託類型	wrapped at use (TableColumn name, GenericTabbedTable header)
-b834507d57	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	89	parser	-				
-078eab4d47	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	97	translate	P1	Level		等級	wrapped at use (TableColumn name, GenericTabbedTable header)
-bd64901958	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	114	parser	-				
-cf1943f20f	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	121	translate	P1	Duration	Duration=委託時間#Addon:2334:0	委託時間	wrapped at use (TableColumn name, GenericTabbedTable header)
-e86f41e5b0	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	138	parser	-				
-50fe6d3ad5	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	145	translate	P1	Experience	Experience=經驗值#Addon:2326:0	經驗值	wrapped at use (TableColumn name, GenericTabbedTable header)
-102c1caddb	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	162	parser	-				
-9036fc5ebf	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	169	translate	P1	Venture Cost	Venture=探險#Addon:2322:0;!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0	探險幣花費	wrapped at use (TableColumn name, GenericTabbedTable header)
-d2c6405141	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	186	parser	-				
-3358068ff0	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	193	translate	P1	Average iLvl		平均物品品級	wrapped at use (TableColumn name, GenericTabbedTable header)
-59f8d7fbb2	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	210	parser	-				
-5162b2070b	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	217	translate	P1	Drops		掉落	wrapped at use (TableColumn name, GenericTabbedTable header)
-dd1e01a44f	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	235	translate	P1	Drops		掉落	
-c8e7086153	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	248	internal-id	-	RightClick			
-826e9466f1	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	261	preserve	-	RightClickUse			
-f275ef74b9	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	287	preserve	-	retainerTasks			
-8d64b9cee1	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	288	translate	P1	Retainer Tasks	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員探險委託	wrapped at use (GenericName: window menu items in ConfigurationWindow/CraftsWindow/FiltersWindow/EquipmentSuggestWindow, WindowIgnoreEscapeSetting)
-8a7f86db9c	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	342	parser	-				
-a13151cfa0	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	357	parser	-				
-49ef489397	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	378	preserve	-	retainerTasks			
+a4b4e25b5c	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	27	internal-id	-	Retainer Ventures	Retainer Ventures=僱員#ContentType:18:0		
+235101fa70	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	33	translate	P0	Retainer Ventures	Retainer Ventures=僱員#ContentType:18:0	僱員探險	
+b41d62ec08	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	34	preserve	-	retainerTasks			
+a880be378c	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	37	translate	P1	Icon		圖示	wrapped at use (TableColumn name, GenericTabbedTable header)
+1a788f3307	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	49	translate	P1	Name	Name=名稱#Addon:6382:0	名稱	wrapped at use (TableColumn name, GenericTabbedTable header)
+2e517ba869	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	66	parser	-				
+876f7461f8	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	73	translate	P1	Task Type		委託類型	wrapped at use (TableColumn name, GenericTabbedTable header)
+b834507d57	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	90	parser	-				
+078eab4d47	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	98	translate	P1	Level		等級	wrapped at use (TableColumn name, GenericTabbedTable header)
+bd64901958	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	115	parser	-				
+cf1943f20f	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	122	translate	P1	Duration	Duration=委託時間#Addon:2334:0	委託時間	wrapped at use (TableColumn name, GenericTabbedTable header)
+e86f41e5b0	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	139	parser	-				
+50fe6d3ad5	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	146	translate	P1	Experience	Experience=經驗值#Addon:2326:0	經驗值	wrapped at use (TableColumn name, GenericTabbedTable header)
+102c1caddb	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	163	parser	-				
+9036fc5ebf	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	170	translate	P1	Venture Cost	Venture=探險#Addon:2322:0;!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0	探險幣花費	wrapped at use (TableColumn name, GenericTabbedTable header)
+d2c6405141	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	187	parser	-				
+3358068ff0	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	194	translate	P1	Average iLvl		平均物品品級	wrapped at use (TableColumn name, GenericTabbedTable header)
+59f8d7fbb2	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	211	parser	-				
+5162b2070b	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	218	translate	P1	Drops		掉落	wrapped at use (TableColumn name, GenericTabbedTable header)
+dd1e01a44f	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	236	translate	P1	Drops		掉落	
+c8e7086153	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	249	internal-id	-	RightClick			
+826e9466f1	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	262	preserve	-	RightClickUse			
+f275ef74b9	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	288	preserve	-	retainerTasks			
+8d64b9cee1	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	289	translate	P1	Retainer Tasks	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員探險委託	wrapped at use (GenericName: window menu items in ConfigurationWindow/CraftsWindow/FiltersWindow/EquipmentSuggestWindow, WindowIgnoreEscapeSetting)
+8a7f86db9c	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	343	parser	-				
+a13151cfa0	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	358	parser	-				
+49ef489397	InventoryTools/Ui/Windows/RetainerTasksWindow.cs	379	preserve	-	retainerTasks			
 da5120233f	InventoryTools/Ui/Windows/SubmarineWindow.cs	30	internal-id	-	Submarine Window			
 c9645a70d0	InventoryTools/Ui/Windows/SubmarineWindow.cs	45	preserve	-	sepid_			
 5b7a98cad7	InventoryTools/Ui/Windows/SubmarineWindow.cs	46	preserve	-				
@@ -6385,7 +6510,7 @@ da7c0d26f8	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	31	translate	P1	Te
 35dd7b7d54	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	43	translate	P1	Import to Craft List: 	!Craft=開始製作#Addon:14304:0	匯入至製作列表：	
 862183a918	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	45	translate	P1	Guide to importing lists.\n\n		匯入列表指南。\n\n	
 6819cd119d	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	46	translate	P1	Step 1. Open a list on Teamcraft with the items you wish to craft.\n\n		步驟 1. 在 Teamcraft 開啟含有你想製作之道具的列表。\n\n	
-5498ee457a	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	47	translate	P1	"Step 2. Find the 'Items' ""Copy as Text"" button. You only want to copy the output items.\n\n"	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	步驟 2. 找到「Items」的「Copy as Text」按鈕。只需要複製成品。\n\n	
+5498ee457a	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	47	translate	P1	"Step 2. Find the 'Items' ""Copy as Text"" button. You only want to copy the output items.\n\n"	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	步驟 2. 找到「道具」的「複製為文字」按鈕。只需要複製成品。\n\n	
 66aa06fac6	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	48	translate	P1	Step 3. Paste into the text box below in this window.\n\n		步驟 3. 貼到此視窗下方的文字方塊中。\n\n	
 6fc0010f5a	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	49	translate	P1	Step 4. Click import.		步驟 4. 點擊匯入。	
 e2a459da23	InventoryTools/Ui/Windows/TeamCraftImportWindow.cs	50	translate	P1	Paste text here		在此貼上文字	

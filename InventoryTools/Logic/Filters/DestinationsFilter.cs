@@ -1,3 +1,4 @@
+using InventoryTools.Extensions;
 using System;
 using System.Collections.Generic;
 using CriticalCommonLib.Extensions;
@@ -73,7 +74,7 @@ namespace InventoryTools.Logic.Filters
                         }
                         if (_scopeCalculator.Filter(destinationInventories, retainer.Key, category))
                         {
-                            var formattedName = retainer.Value.FormattedName + " - " + category.FormattedName();
+                            var formattedName = retainer.Value.FormattedName + " - " + InventoryNames.Name(category);
                             destinations.Add(formattedName);
                         }
                     }
@@ -109,7 +110,7 @@ namespace InventoryTools.Logic.Filters
                         }
                         if (_scopeCalculator.Filter(destinationInventories, retainer.Key, category))
                         {
-                            var formattedName = retainer.Value.FormattedName + " - " + category.FormattedName();
+                            var formattedName = retainer.Value.FormattedName + " - " + InventoryNames.Name(category);
                             destinations.Add(formattedName);
                         }
                     }
@@ -146,7 +147,7 @@ namespace InventoryTools.Logic.Filters
                         }
                         if (_scopeCalculator.Filter(destinationInventories, retainer.Key, category))
                         {
-                            var formattedName = retainer.Value.FormattedName + " - " + category.FormattedName();
+                            var formattedName = retainer.Value.FormattedName + " - " + InventoryNames.Name(category);
                             destinations.Add(formattedName);
                         }
                     }
@@ -182,7 +183,7 @@ namespace InventoryTools.Logic.Filters
                         }
                         if (_scopeCalculator.Filter(destinationInventories, retainer.Key, category))
                         {
-                            var formattedName = retainer.Value.FormattedName + " - " + category.FormattedName();
+                            var formattedName = retainer.Value.FormattedName + " - " + InventoryNames.Name(category);
                             destinations.Add(formattedName);
                         }
                     }

@@ -1,3 +1,4 @@
+using InventoryTools.Extensions;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -435,7 +436,7 @@ public class CraftOverlayWindow : OverlayWindow
                                                 .Distinct().ToList();
                                             foreach (var result in sortingResults)
                                             {
-                                                ImGui.Text(Loc.F("{0} available to retrieve from {1} in {2} at {3}/{4}", result.Quantity, _characterMonitor.GetCharacterById(result.SourceRetainerId)?.FormattedName ?? Loc.T("Unknown Retainer"), result.SourceBag.FormattedName(), result.BagLocation.X + 1, result.BagLocation.Y + 1));
+                                                ImGui.Text(Loc.F("{0} available to retrieve from {1} in {2} at {3}/{4}", result.Quantity, _characterMonitor.GetCharacterById(result.SourceRetainerId)?.FormattedName ?? Loc.T("Unknown Retainer"), InventoryNames.Name(result.SourceBag), result.BagLocation.X + 1, result.BagLocation.Y + 1));
                                             }
                                         }
                                     }

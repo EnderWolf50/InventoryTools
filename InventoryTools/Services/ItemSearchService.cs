@@ -1,3 +1,4 @@
+using InventoryTools.Extensions;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -93,7 +94,7 @@ public class ItemSearchService(MediatorService mediatorService, IClientState cli
 
                 normalTotal = (uint)(normalTotal + normalQuantity);
                 hqTotal = (uint)(hqTotal + hqQuantity);
-                searchResults.Add(Loc.F("    {0}{1} found in {2}", normalQuantity != 0 ? normalQuantity.ToString() :  "", hqQuantity != 0 ? (normalQuantity != 0 ? "," : "") + hqQuantity + "\uE03c" : "", itemByCategory.Key.FormattedName()));
+                searchResults.Add(Loc.F("    {0}{1} found in {2}", normalQuantity != 0 ? normalQuantity.ToString() :  "", hqQuantity != 0 ? (normalQuantity != 0 ? "," : "") + hqQuantity + "\uE03c" : "", InventoryNames.Name(itemByCategory.Key)));
             }
         }
 

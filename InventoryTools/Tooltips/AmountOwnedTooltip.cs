@@ -1,3 +1,4 @@
+using InventoryTools.Extensions;
 using System.Collections.Generic;
 using System.Linq;
 using AllaganLib.GameSheets.Sheets;
@@ -206,7 +207,7 @@ public class AmountOwnedTooltip : BaseTooltip
                         typeIcon = "\uE03d";
                     }
 
-                    locations.Add($"{name} - {oGroup.Key.SortedCategory.FormattedName()} - " + quantity + " " + typeIcon);
+                    locations.Add($"{name} - {InventoryNames.Name(oGroup.Key.SortedCategory)} - " + quantity + " " + typeIcon);
                 }
                 if (groupedItems.Count > Configuration.TooltipLocationLimit)
                 {

@@ -1,3 +1,4 @@
+using InventoryTools.Extensions;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -410,7 +411,7 @@ namespace InventoryTools.Ui.Pages
                                         foreach (var category in categories)
                                         {
                                             var inventoryWidth = 5;
-                                            using (var tabItem = ImRaii.TabItem(category.Key.FormattedName()))
+                                            using (var tabItem = ImRaii.TabItem(InventoryNames.Name(category.Key)))
                                             {
                                                 if (tabItem.Success)
                                                 {
@@ -421,7 +422,7 @@ namespace InventoryTools.Ui.Pages
                                                             var itemsByType = category.Value.GroupBy(c => c.SortedContainer);
                                                             foreach (var type in itemsByType)
                                                             {
-                                                                using (var typeChild = ImRaii.TabItem(type.Key.FormattedName()))
+                                                                using (var typeChild = ImRaii.TabItem(InventoryNames.Name(type.Key)))
                                                                 {
                                                                     if (typeChild.Success)
                                                                     {
