@@ -48,7 +48,7 @@ internal static class InventoryNames
         InventoryType.KeyItem => Loc.T("Key Item"),
         InventoryType.HandIn => Loc.T("Hand-in"),
         InventoryType.DamagedGear => Loc.T("Damaged Gear"),
-        InventoryType.UNKNOWN_2008 or InventoryType.Examine => Loc.T("Examine"),
+        InventoryType.Examine => Loc.T("Examine"),
         InventoryType.Armoire => Loc.T("Armoire"),
         InventoryType.GlamourChest => Loc.T("Glamour Chest"),
         InventoryType.FreeCompanyCurrency => Loc.T("Free Company Currency"),
