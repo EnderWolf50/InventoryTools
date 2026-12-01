@@ -2993,7 +2993,7 @@ baf83929e6	InventoryTools/Logic/ItemRenderers/ItemFurnitureSourceRenderer.cs	23	
 12dcd151e0	InventoryTools/Logic/ItemRenderers/ItemFurnitureSourceRenderer.cs	31	translate	P1	N/A		N/A	
 d23da70b1f	InventoryTools/Logic/ItemRenderers/ItemFurnitureSourceRenderer.cs	43	translate	P1	Can be placed inside a house.		可擺設於房屋內。	
 f4c0a70110	InventoryTools/Logic/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	21	translate	P1	Grand Company Expert Delivery	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Expert Delivery=籌備稀有品#Addon:4574:0	軍隊籌備稀有品	
-2490a7b0aa	InventoryTools/Logic/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	22	translate	P1	Can the item be handed in for 'Expert Delivery' at your grand company?	Expert Delivery=籌備稀有品#Addon:4574:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	此道具能否在所屬軍隊的「籌備稀有品」中遞交？	
+2490a7b0aa	InventoryTools/Logic/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	22	translate	P1	Can the item be handed in for 'Expert Delivery' at your grand company?	Expert Delivery=籌備稀有品#Addon:4574:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	此道具能否在所屬軍隊的「籌備稀有品」中繳交？	
 f98cc8b2b6	InventoryTools/Logic/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	29	translate	P1	Seals rewarded: 	Seals=軍票#Addon:3284:0;Seals=軍票報酬#Addon:4579:0	獎勵軍票：	
 0267f72259	InventoryTools/Logic/ItemRenderers/ItemGCExpertDeliverySourceRenderer.cs	34	preserve	-				
 26299cecb1	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	28	translate	P1	Can the item be spent at a grand company shop?	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	此道具能否在軍隊商店使用？	
@@ -3014,7 +3014,7 @@ ec8989ac8c	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	126	pr
 bf77a54638	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	126	preserve	-				
 7227b2a2fa	InventoryTools/Logic/ItemRenderers/ItemGCShopSourceRenderer.cs	127	translate	P1	{0} ({1}) for ({2})		{0}（{1}）換取（{2}）	
 f825078b63	InventoryTools/Logic/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	21	translate	P1	Grand Company Supply & Provisioning	Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64;Supply=籌備軍需品#Addon:4572:0;Supply=目前市場需求#Addon:15169:0;Provisioning=籌備補給品#Addon:4573:0	軍隊籌備軍需品／籌備補給品	
-4b689c6fe8	InventoryTools/Logic/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	22	translate	P1	Can the item be handed in for 'Supply & Provisioning' at your grand company?	Supply=籌備軍需品#Addon:4572:0;Supply=目前市場需求#Addon:15169:0;Provisioning=籌備補給品#Addon:4573:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	此道具能否在所屬軍隊的「籌備軍需品／籌備補給品」中遞交？	
+4b689c6fe8	InventoryTools/Logic/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	22	translate	P1	Can the item be handed in for 'Supply & Provisioning' at your grand company?	Supply=籌備軍需品#Addon:4572:0;Supply=目前市場需求#Addon:15169:0;Provisioning=籌備補給品#Addon:4573:0;Grand Company=軍隊#Addon:337:0;Grand Company=大國防聯軍#ContentType:11:0;Grand Company=參加軍隊#CustomTalk:720942:64	此道具能否在所屬軍隊的「籌備軍需品／籌備補給品」中繳交？	
 35af538556	InventoryTools/Logic/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	33	translate	P1	Level: 		等級：	
 83b2d5ac2b	InventoryTools/Logic/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	34	translate	P1	Exp: 		經驗值：	
 4ec3e6df7f	InventoryTools/Logic/ItemRenderers/ItemGCSupplyDutySourceRenderer.cs	35	translate	P1	Seals: 	Seals=軍票#Addon:3284:0;Seals=軍票報酬#Addon:4579:0	軍票：	
@@ -3200,8 +3200,8 @@ b023139ebb	InventoryTools/Logic/ItemRenderers/ItemQuickVentureSourceRenderer.cs	
 7582f2eabd	InventoryTools/Logic/ItemRenderers/ItemQuickVentureSourceRenderer.cs	34	translate	P1	Venture Cost: {0}	Venture=探險#Addon:2322:0;!Cost=費用#Addon:857:0;!Cost=所需探險幣#Addon:2335:0;!Cost=召喚點#Addon:9603:0;!Cost=必要經費#Addon:14348:0	探險幣花費：{0}	
 66b1ad5530	InventoryTools/Logic/ItemRenderers/ItemQuickVentureSourceRenderer.cs	36	translate	P1	Time: {0}		時間：{0}	
 1f3c3e0efb	InventoryTools/Logic/ItemRenderers/ItemQuickVentureSourceRenderer.cs	51	translate	P1	{0} ({1} ventures, {2})		{0}（{1} 探險幣，{2}）	
-939e8d6fdd	InventoryTools/Logic/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	25	translate	P1	Sky Builder Hand In		蒼天街遞交	
-3b36244ef5	InventoryTools/Logic/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	26	translate	P1	Can the item be handed in at the firmament for skybuilders' scrip?	The Firmament=蒼天街#PlaceName:3435:0;skybuilders' scrip=蒼天街振興票#Item:28063:0	此道具能否在蒼天街遞交以換取蒼天街振興票？	
+939e8d6fdd	InventoryTools/Logic/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	25	translate	P1	Sky Builder Hand In		蒼天街繳交	
+3b36244ef5	InventoryTools/Logic/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	26	translate	P1	Can the item be handed in at the firmament for skybuilders' scrip?	The Firmament=蒼天街#PlaceName:3435:0;skybuilders' scrip=蒼天街振興票#Item:28063:0	此道具能否在蒼天街繳交以換取蒼天街振興票？	
 579f6fd6d3	InventoryTools/Logic/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	35	translate	P1	Level: 		等級：	
 66a392616a	InventoryTools/Logic/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	36	translate	P1	Max Level: 		最高等級：	
 3bee15d65a	InventoryTools/Logic/ItemRenderers/ItemSkybuilderHandInSourceRenderer.cs	38	translate	P1	Rewards:	Rewards=報酬#Addon:11429:0;Rewards=獎勵#Addon:15887:0	獎勵：	
