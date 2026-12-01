@@ -306,7 +306,7 @@ public class ContextMenuService : DisposableMediatorSubscriberBase, IHostedServi
             {
                 menuItem.PrefixChar = 'E';
             }
-            menuItem.Name = craftList.Name;
+            menuItem.Name = craftList.DisplayName;
             menuItem.OnClicked += args =>
             {
                 AddToCraftList(craftList, args, itemId);
@@ -333,7 +333,7 @@ public class ContextMenuService : DisposableMediatorSubscriberBase, IHostedServi
         foreach (var curatedList in curatedLists)
         {
             var menuItem = new MenuItem();
-            menuItem.Name = curatedList.Name;
+            menuItem.Name = curatedList.DisplayName;
             menuItem.OnClicked += args =>
             {
                 AddToCuratedList(curatedList, args, itemId);

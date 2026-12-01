@@ -18,6 +18,16 @@ public class DesynthesisClassColumn : TextColumn
             return null;
         }
 
+        return searchResult.Item.Base.ClassJobRepair.ValueNullable?.Name.ToString().ToTitleCase() ?? "Unknown";
+    }
+
+    public override string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult)
+    {
+        if (!searchResult.Item.CanBeDesynthed || searchResult.Item.Base.ClassJobRepair.RowId == 0)
+        {
+            return null;
+        }
+
         return searchResult.Item.Base.ClassJobRepair.ValueNullable?.Name.ToString().ToTitleCase() ?? Loc.T("Unknown");
     }
     public override string Name { get; set; } = "Desynthesis Class";

@@ -21,6 +21,18 @@ namespace InventoryTools.Logic.Columns
             {
                 return _characterMonitor.Characters.TryGetValue(searchResult.InventoryItem.RetainerId, out var character)
                     ? character.FormattedName
+                    : "Unknown (" + searchResult.InventoryItem.RetainerId + ")";
+            }
+
+            return null;
+        }
+
+        public override string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult)
+        {
+            if (searchResult.InventoryItem != null)
+            {
+                return _characterMonitor.Characters.TryGetValue(searchResult.InventoryItem.RetainerId, out var character)
+                    ? character.FormattedName
                     : Loc.T("Unknown (") + searchResult.InventoryItem.RetainerId + ")";
             }
 

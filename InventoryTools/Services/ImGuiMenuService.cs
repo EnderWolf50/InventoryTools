@@ -93,7 +93,7 @@ public class ImGuiMenuService
             {
                 foreach (var filter in curatedLists)
                 {
-                    if (!ImGui.MenuItem(filter.Name)) continue;
+                    if (!ImGui.MenuItem(filter.DisplayName)) continue;
                     filter.AddCuratedItem(new CuratedItem(searchResult.Item.RowId));
                     messages.Add(new FocusListMessage(typeof(FiltersWindow), filter));
                     filter.NeedsRefresh = true;
@@ -126,7 +126,7 @@ public class ImGuiMenuService
             {
                 foreach (var filter in craftFilters)
                 {
-                    if (!ImGui.MenuItem(filter.Name)) continue;
+                    if (!ImGui.MenuItem(filter.DisplayName)) continue;
                     filter.CraftList.AddCraftItem(searchResult.Item.RowId);
                     messages.Add(new OpenGenericWindowMessage(typeof(CraftsWindow)));
                     messages.Add(new FocusListMessage(typeof(CraftsWindow), filter));
@@ -208,7 +208,7 @@ public class ImGuiMenuService
                         {
                             foreach (var filter in craftFilters)
                             {
-                                if (!ImGui.MenuItem(filter.Name)) continue;
+                                if (!ImGui.MenuItem(filter.DisplayName)) continue;
                                 filter.CraftList.AddCraftItem(searchResult.Item.RowId,
                                     searchResult.CraftItem.QuantityNeeded,
                                     InventoryItem.ItemFlags.None);

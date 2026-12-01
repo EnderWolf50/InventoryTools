@@ -33,7 +33,7 @@ public class DefaultFilterFavourites : ISampleFilter
     }
 
     public string Name => "Favourites";
-    public string SampleDefaultName => Loc.T("Favourites");
+    public string SampleDefaultName => "Favourites";
 
     public string SampleDescription =>
         Loc.T("This will show all the items you have favourited.");

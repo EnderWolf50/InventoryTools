@@ -53,7 +53,9 @@ namespace InventoryTools.Ui
             if (SelectedConfiguration != null)
             {
                 Key = "filter_" + filterKey;
-                WindowName = "Allagan Tools - " + SelectedConfiguration.Name;
+                WindowName = SelectedConfiguration.DisplayName == SelectedConfiguration.Name
+                    ? "Allagan Tools - " + SelectedConfiguration.Name
+                    : "Allagan Tools - " + SelectedConfiguration.DisplayName + "###Allagan Tools - " + SelectedConfiguration.Name;
             }
             else
             {

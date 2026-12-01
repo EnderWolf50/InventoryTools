@@ -19,7 +19,9 @@ public class CraftGroupingLocalizer
         var name = craftGrouping.CraftGroupType.FormattedName();
         if (craftGrouping.Depth != null)
         {
-            name = craftGrouping.Depth.Value.ConvertToOrdinal() + Loc.T(" Tier ") + name;
+            name = Loc.IsActive
+                ? Loc.F("Tier {0} ", craftGrouping.Depth.Value) + name
+                : craftGrouping.Depth.Value.ConvertToOrdinal() + " Tier " + name;
         }
 
         if (craftGrouping.CraftTypeId != null)

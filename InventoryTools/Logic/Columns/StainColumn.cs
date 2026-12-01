@@ -34,12 +34,25 @@ public class StainColumn : TextColumn
             case StainColumnSettingEnum.SecondStain:
                 return item.Stain2Entry?.Name.ExtractText() ?? "";
             case StainColumnSettingEnum.Both:
-                var firstStain = item.StainEntry?.Name.ExtractText() ?? Loc.T("No Dye");
-                var secondStain = item.Stain2Entry?.Name.ExtractText() ?? Loc.T("No Dye");
+                var firstStain = item.StainEntry?.Name.ExtractText() ?? "No Dye";
+                var secondStain = item.Stain2Entry?.Name.ExtractText() ?? "No Dye";
                 return firstStain + " / " + secondStain;
         }
 
         return "";
+    }
+
+    public override string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult)
+    {
+        if (searchResult.InventoryItem != null && _stainColumnSetting.CurrentValue(columnConfiguration) == StainColumnSettingEnum.Both)
+        {
+            var item = searchResult.InventoryItem;
+            var firstStain = item.StainEntry?.Name.ExtractText() ?? Loc.T("No Dye");
+            var secondStain = item.Stain2Entry?.Name.ExtractText() ?? Loc.T("No Dye");
+            return firstStain + " / " + secondStain;
+        }
+
+        return CurrentValue(columnConfiguration, searchResult);
     }
 
     public override List<MessageBase>? DrawEditor(ColumnConfiguration columnConfiguration,

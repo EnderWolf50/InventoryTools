@@ -131,6 +131,29 @@ internal static class InventoryNames
         _ => value.FormattedName(),
     };
 
+    public static string Name(CharacterRace value) => value switch
+    {
+        CharacterRace.Hyur => Loc.T("Hyur"),
+        CharacterRace.Elezen => Loc.T("Elezen"),
+        CharacterRace.Lalafell => Loc.T("Lalafell"),
+        CharacterRace.Miqote => Loc.T("Miqote"),
+        CharacterRace.Roegadyn => Loc.T("Roegadyn"),
+        CharacterRace.AuRa => Loc.T("AuRa"),
+        CharacterRace.Hrothgar => Loc.T("Hrothgar"),
+        CharacterRace.Viera => Loc.T("Viera"),
+        _ => value.ToString(),
+    };
+
+    public static string Name(CharacterSex value) => value switch
+    {
+        CharacterSex.Male => Loc.T("Male"),
+        CharacterSex.Female => Loc.T("Female"),
+        CharacterSex.Either => Loc.T("Either"),
+        CharacterSex.MaleOnly => Loc.T("MaleOnly"),
+        CharacterSex.FemaleOnly => Loc.T("FemaleOnly"),
+        _ => value.ToString(),
+    };
+
     public static string DetailedName(InventoryCategory value) => value switch
     {
         InventoryCategory.CharacterBags => Loc.T("Character Bags"),

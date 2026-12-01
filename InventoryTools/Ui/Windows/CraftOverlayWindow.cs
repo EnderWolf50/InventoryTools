@@ -338,7 +338,7 @@ public class CraftOverlayWindow : OverlayWindow
                 foreach (var c in _listService.Lists.Where(c =>
                              c is { FilterType: FilterType.CraftFilter, CraftListDefault: false }))
                 {
-                    if (ImGui.MenuItem(c.Name, "", c == SelectedConfiguration))
+                    if (ImGui.MenuItem(c.DisplayName, "", c == SelectedConfiguration))
                     {
                         _listService.ToggleActiveCraftList(c);
                     }

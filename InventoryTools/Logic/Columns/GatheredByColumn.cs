@@ -19,6 +19,17 @@ public class GatheredByColumn : TextColumn
         var currentValue = searchResult.Item.GatheringTypes.Select(c => c.Base.Name.ExtractText()).ToList();
         if (searchResult.Item.ObtainedFishing)
         {
+            currentValue.Add("Fishing");
+        }
+
+        return string.Join(",", currentValue);
+    }
+
+    public override string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult)
+    {
+        var currentValue = searchResult.Item.GatheringTypes.Select(c => c.Base.Name.ExtractText()).ToList();
+        if (searchResult.Item.ObtainedFishing)
+        {
             currentValue.Add(Loc.T("Fishing"));
         }
 

@@ -665,7 +665,7 @@ namespace InventoryTools.Ui
 
                                         foreach (var craft in craftLists)
                                         {
-                                            using (var menu = ImRaii.Menu(craft.Name))
+                                            using (var menu = ImRaii.Menu(craft.DisplayName))
                                             {
                                                 if (menu)
                                                 {
@@ -1155,7 +1155,7 @@ namespace InventoryTools.Ui
 
                                         foreach (var curatedList in curatedLists)
                                         {
-                                            if (ImGui.MenuItem(curatedList.Name))
+                                            if (ImGui.MenuItem(curatedList.DisplayName))
                                             {
                                                 if (ImGui.MenuItem(Loc.T("Craft List (All)")))
                                                 {
@@ -1617,7 +1617,7 @@ namespace InventoryTools.Ui
                                 foreach (var window in windowGroup.OrderBy(c => c.CraftListDefault)
                                              .ThenBy(c => c.Order))
                                 {
-                                    if (ImGui.MenuItem(window.Name, "",
+                                    if (ImGui.MenuItem(window.DisplayName, "",
                                             SelectedConfiguration == window ||
                                             (SelectedConfiguration == null && window.CraftListDefault)))
                                     {
@@ -2225,7 +2225,7 @@ namespace InventoryTools.Ui
                             for (var index = 0; index < filterConfigurations.Count; index++)
                             {
                                 var filterConfiguration = filterConfigurations[index];
-                                var actualName = filterConfiguration.Name;
+                                var actualName = filterConfiguration.DisplayName;
                                 if (filterConfiguration.IsEphemeralCraftList)
                                 {
                                     actualName += " (*)";
@@ -2403,7 +2403,7 @@ namespace InventoryTools.Ui
                             foreach (var filter in _listService.Lists.Where(c =>
                                          c.FilterType == FilterType.CraftFilter && !c.CraftListDefault))
                             {
-                                if (ImGui.Selectable(filter.Name + "##" + filter.Key))
+                                if (ImGui.Selectable(filter.DisplayName + "##" + filter.Key))
                                 {
                                     _listService.SetActiveCraftList(filter);
                                 }
@@ -2907,7 +2907,7 @@ namespace InventoryTools.Ui
                             var filterConfigurations = Filters.Where(c => c != SelectedConfiguration).ToList();
                             foreach (var filter in filterConfigurations)
                             {
-                                if (ImGui.Selectable(Loc.T("Copy configuration from '") + filter.Name + "'"))
+                                if (ImGui.Selectable(Loc.T("Copy configuration from '") + filter.DisplayName + "'"))
                                 {
                                     _listService.ResetFilter(_filterService.AvailableFilters, filterConfiguration, filter);
                                 }

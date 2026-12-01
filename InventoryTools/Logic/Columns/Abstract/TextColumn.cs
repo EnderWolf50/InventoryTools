@@ -30,11 +30,16 @@ namespace InventoryTools.Logic.Columns.Abstract
                 return Loc.T("N/A");
             }
         }
+        public virtual string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult)
+        {
+            return CurrentValue(columnConfiguration, searchResult);
+        }
+
         public override List<MessageBase>? Draw(FilterConfiguration configuration,
             ColumnConfiguration columnConfiguration,
             SearchResult searchResult, int rowIndex, int columnIndex)
         {
-            return DoDraw(searchResult, CurrentValue(columnConfiguration, searchResult), rowIndex, configuration, columnConfiguration);
+            return DoDraw(searchResult, DisplayValue(columnConfiguration, searchResult), rowIndex, configuration, columnConfiguration);
         }
 
         public override IEnumerable<SearchResult> Filter(ColumnConfiguration columnConfiguration, IEnumerable<SearchResult> searchResults)

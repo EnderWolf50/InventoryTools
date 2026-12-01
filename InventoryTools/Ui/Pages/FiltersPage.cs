@@ -150,7 +150,7 @@ namespace InventoryTools.Ui.Pages
                             ImGui.TableNextColumn();
                             if (filterConfiguration.Name != "")
                             {
-                                ImGui.TextUnformatted(filterConfiguration.Name);
+                                ImGui.TextUnformatted(filterConfiguration.DisplayName);
                                 ImGui.SameLine();
                             }
 

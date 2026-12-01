@@ -51,7 +51,7 @@ public class CharacterOwnerColumn : TextColumn
 
         if (character == null)
         {
-            characterOwners[item.RetainerId] = Loc.T("Unknown");
+            characterOwners[item.RetainerId] = "Unknown";
             return null;
         }
 
@@ -99,6 +99,12 @@ public class CharacterOwnerColumn : TextColumn
         }
 
         return characterOwners[item.RetainerId];
+    }
+
+    public override string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult)
+    {
+        var value = CurrentValue(columnConfiguration, searchResult);
+        return value == "Unknown" ? Loc.T("Unknown") : value;
     }
 
     public override void Dispose()

@@ -670,7 +670,7 @@ namespace InventoryTools.Ui
                                             .ToList();
                                         foreach (var craft in craftLists)
                                         {
-                                            if (ImGui.MenuItem(craft.Name))
+                                            if (ImGui.MenuItem(craft.DisplayName))
                                             {
                                                 var searchResults = _tableService.GetListTable(SelectedConfiguration)
                                                     .SearchResults;
@@ -762,7 +762,7 @@ namespace InventoryTools.Ui
                                             .ToList();
                                         foreach (var curatedList in curatedLists)
                                         {
-                                            if (ImGui.MenuItem(curatedList.Name))
+                                            if (ImGui.MenuItem(curatedList.DisplayName))
                                             {
                                                 var searchResults = _tableService.GetListTable(SelectedConfiguration)
                                                     .SearchResults;
@@ -1028,7 +1028,7 @@ namespace InventoryTools.Ui
                                 ImGui.Separator();
                                 foreach (var window in windowGroup)
                                 {
-                                    if (ImGui.MenuItem(window.Name, "", SelectedConfiguration == window))
+                                    if (ImGui.MenuItem(window.DisplayName, "", SelectedConfiguration == window))
                                     {
                                         if (window.FilterType == FilterType.CraftFilter)
                                         {
@@ -1224,7 +1224,7 @@ namespace InventoryTools.Ui
                             for (var index = 0; index < filterConfigurations.Count; index++)
                             {
                                 var filterConfiguration = filterConfigurations[index];
-                                if (ImGui.Selectable(filterConfiguration.Name + "###fl" + filterConfiguration.Key,
+                                if (ImGui.Selectable(filterConfiguration.DisplayName + "###fl" + filterConfiguration.Key,
                                         index == _selectedFilterTab))
                                 {
                                     _selectedFilterTab = index;
@@ -1333,7 +1333,7 @@ namespace InventoryTools.Ui
                                     {
                                         var filterConfiguration = filterConfigurations[index];
                                         if (ImGui.Selectable(
-                                                filterConfiguration.Name + "###fl" + filterConfiguration.Key,
+                                                filterConfiguration.DisplayName + "###fl" + filterConfiguration.Key,
                                                 index == _selectedFilterTab))
                                         {
                                             if (_configuration.SwitchFiltersAutomatically &&
@@ -1859,7 +1859,7 @@ namespace InventoryTools.Ui
 
                     if (this.Configuration.FiltersLayout == WindowLayout.Single)
                     {
-                        var currentList = this.SelectedConfiguration?.Name ?? Loc.T("No List");
+                        var currentList = this.SelectedConfiguration?.DisplayName ?? Loc.T("No List");
                         currentList += " | ";
                         totalItems = currentList + totalItems;
                     }

@@ -40,7 +40,7 @@ public class DefaultFilterRetainers : ISampleFilter
     }
 
     public string Name => "Retainers";
-    public string SampleDefaultName => Loc.T("Retainers");
+    public string SampleDefaultName => "Retainers";
 
     public string SampleDescription =>
         Loc.T("This will add a list that will be preconfigured to show items across all retainer inventories.");

@@ -427,7 +427,7 @@ namespace InventoryTools.Ui
                             {
                                 using (ImRaii.PushId(filter.Key))
                                 {
-                                    if (ImGui.Selectable(Loc.T("Add item to craft list - ") + filter.Name))
+                                    if (ImGui.Selectable(Loc.T("Add item to craft list - ") + filter.DisplayName))
                                     {
                                         _framework.RunOnFrameworkThread(() =>
                                         {

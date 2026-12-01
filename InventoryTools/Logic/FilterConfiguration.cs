@@ -337,12 +337,33 @@ namespace InventoryTools.Logic
             }
         }
 
+        public static string TranslateDefaultName(string name) => name switch
+        {
+            "Default Craft List" => Loc.T("Default Craft List"),
+            "All" => Loc.T("All"),
+            "Full Item Catalog" => Loc.T("Full Item Catalog"),
+            "Character" => Loc.T("Character"),
+            "Favourites" => Loc.T("Favourites"),
+            "Free Company" => Loc.T("Free Company"),
+            "History" => Loc.T("History"),
+            "Housing" => Loc.T("Housing"),
+            "Retainers" => Loc.T("Retainers"),
+            "100 gil or less" => Loc.T("100 gil or less"),
+            "Duplicate Items" => Loc.T("Duplicate Items"),
+            "Duplicated items" => Loc.T("Duplicated items"),
+            "Material clean-up" => Loc.T("Material clean-up"),
+            _ => name,
+        };
+
+        [JsonIgnore]
+        public string DisplayName => TranslateDefaultName(Name);
+
         [JsonIgnore]
         public string NameFormatted
         {
             get
             {
-                var actualName = Name == "" ? Loc.T("Untitled") : Name;
+                var actualName = Name == "" ? Loc.T("Untitled") : DisplayName;
                 if (IsEphemeralCraftList)
                 {
                     actualName += " (*)";

@@ -8,6 +8,7 @@ using Dalamud.Game.ClientState.Keys;
 using Dalamud.Interface.Colors;
 using Dalamud.Plugin.Services;
 using Dalamud.Bindings.ImGui;
+using InventoryTools.Extensions;
 using InventoryTools.Logic;
 using OtterGui.Raii;
 
@@ -210,12 +211,12 @@ public class ImGuiTooltipService
 
         if (item.EquipRace != CharacterRace.Any && item.EquipRace != CharacterRace.None)
         {
-            ImGui.TextUnformatted(Loc.F("Only equippable by {0}", item.EquipRace));
+            ImGui.TextUnformatted(Loc.F("Only equippable by {0}", InventoryNames.Name(item.EquipRace)));
         }
 
         if (item.EquippableByGender != CharacterSex.Both && item.EquippableByGender != CharacterSex.NotApplicable)
         {
-            ImGui.TextUnformatted(Loc.F("Only equippable by {0}", item.EquippableByGender.ToString()));
+            ImGui.TextUnformatted(Loc.F("Only equippable by {0}", InventoryNames.Name(item.EquippableByGender)));
         }
 
         if (item.Base.CanBeHq)

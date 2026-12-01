@@ -47,7 +47,7 @@ public class SampleFilterMaterialCleanup : BooleanSetting, ISampleFilter
     public override string Key { get; set; } = "sample3";
     public override string Name { get; set; } = "Material clean-up";
     public override string HelpText { get; set; } = Loc.T("Finds all gatherable items in your characters inventory and attempts to show you where to put them in your retainers.");
-    public string SampleDefaultName => Loc.T("100 gil or less");
+    public string SampleDefaultName => "100 gil or less";
     public string SampleDescription =>
         Loc.T("This will add a list that will be setup to quickly put away any excess materials. It will have all the material categories automatically added. When calculating where to put items it will try to prioritise existing stacks of items.");
     public SampleFilterType SampleFilterType => SampleFilterType.Sample;
@@ -58,7 +58,7 @@ public class SampleFilterMaterialCleanup : BooleanSetting, ISampleFilter
     public FilterConfiguration AddFilter()
     {
         var sampleFilter = _filterConfigFactory.Invoke();
-        sampleFilter.Name = Loc.T(Name);
+        sampleFilter.Name = Name;
         sampleFilter.FilterType = FilterType.SortingFilter;
         sampleFilter.DisplayInTabs = true;
         _sourceInventoriesFilter.UpdateFilterConfiguration(sampleFilter, [

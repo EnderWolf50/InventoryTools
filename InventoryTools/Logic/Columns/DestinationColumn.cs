@@ -19,14 +19,20 @@ namespace InventoryTools.Logic.Columns
         }
         public override ColumnCategory ColumnCategory => ColumnCategory.Inventory;
 
-        public override string? CurrentValue(ColumnConfiguration columnConfiguration, SearchResult searchResult)
+        public override string? CurrentValue(ColumnConfiguration columnConfiguration, SearchResult searchResult) =>
+            GetValue(searchResult, "Unknown");
+
+        public override string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult) =>
+            GetValue(searchResult, Loc.T("Unknown"));
+
+        private string? GetValue(SearchResult searchResult, string unknown)
         {
             if (searchResult.InventoryChange != null)
             {
                 var toItem = searchResult.InventoryChange.ToItem;
                 var destination = toItem != null
                     ? _characterMonitor.Characters.ContainsKey(toItem.RetainerId) ? _characterMonitor.Characters[toItem.RetainerId].FormattedName : ""
-                    : Loc.T("Unknown");
+                    : unknown;
                 var destinationBag = toItem != null ? _itemLocalizer.FormattedBagLocation(toItem) : "";
                 return destination + " - " + destinationBag;
             }
@@ -39,7 +45,7 @@ namespace InventoryTools.Logic.Columns
                         .Value)
                         ? _characterMonitor.Characters[searchResult.SortingResult.DestinationRetainerId.Value].FormattedName
                         : ""
-                    : Loc.T("Unknown");
+                    : unknown;
                 var destinationBag = searchResult.SortingResult.DestinationBag?.ToInventoryCategory().FormattedName() ??
                                      "";
                 return destination + " - " + destinationBag;
