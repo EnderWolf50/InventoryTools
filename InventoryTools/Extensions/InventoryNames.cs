@@ -1,4 +1,5 @@
 using AllaganLib.GameSheets.Model;
+using CriticalCommonLib.Crafting;
 using CriticalCommonLib.Enums;
 using CriticalCommonLib.Extensions;
 using CriticalCommonLib.Models;
@@ -152,6 +153,18 @@ internal static class InventoryNames
         CharacterSex.MaleOnly => Loc.T("MaleOnly"),
         CharacterSex.FemaleOnly => Loc.T("FemaleOnly"),
         _ => value.ToString(),
+    };
+
+    public static string Name(CraftGroupType value) => value switch
+    {
+        CraftGroupType.Crystals => Loc.T("Crystals"),
+        CraftGroupType.Currency => Loc.T("Currency"),
+        CraftGroupType.Output => Loc.T("Output"),
+        CraftGroupType.Precraft => Loc.T("Precraft"),
+        CraftGroupType.EverythingElse => Loc.T("Gather/Buy"),
+        CraftGroupType.Retrieve => Loc.T("Retrieve"),
+        CraftGroupType.HouseVendors => Loc.T("House Vendor"),
+        _ => value.FormattedName(),
     };
 
     public static string DetailedName(InventoryCategory value) => value switch

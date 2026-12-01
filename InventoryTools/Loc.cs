@@ -58,6 +58,8 @@ internal static class Loc
         return suffix < 0 ? translated : translated + english[suffix..];
     }
 
+    public static string T(string english, bool localize) => localize ? T(english) : english;
+
     public static string F(string englishTemplate, params object?[] args) =>
         string.Format(CultureInfo.CurrentCulture, T(englishTemplate), args);
 

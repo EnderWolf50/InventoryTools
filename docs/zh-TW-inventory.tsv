@@ -542,144 +542,151 @@ dedf94eb33	InventoryTools/Extensions/FilterTypeExtensions.cs	17	translate	P1	Cur
 913d703d1d	InventoryTools/Extensions/ITextureProviderExtensions.cs	13	internal-id	-	ui/uld/{0}.tex			
 2337f2e7b3	InventoryTools/Extensions/ITextureProviderExtensions.cs	19	preserve	-	Images			
 f0d7c484d8	InventoryTools/Extensions/ITextureProviderExtensions.cs	19	preserve	-	{0}.png			
-d9d4c55e71	InventoryTools/Extensions/InventoryNames.cs	15	translate	P1	Bags		物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-bd4a99b5f0	InventoryTools/Extensions/InventoryNames.cs	16	translate	P1	Saddle Bags		陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-938f140bf2	InventoryTools/Extensions/InventoryNames.cs	17	translate	P1	Premium Saddle Bags		額外陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-7de2c7090e	InventoryTools/Extensions/InventoryNames.cs	18	translate	P1	Free Company Bags	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會儲物櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-005edad881	InventoryTools/Extensions/InventoryNames.cs	19	translate	P1	Armoury Chest	Armoury Chest=兵裝庫#Addon:1370:0	兵裝庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-2a0cb33d69	InventoryTools/Extensions/InventoryNames.cs	20	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-0a019a47d2	InventoryTools/Extensions/InventoryNames.cs	21	translate	P1	Equipped	Equipped=裝備中#Addon:1391:0	裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-77da3366b3	InventoryTools/Extensions/InventoryNames.cs	22	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-c6e853bb88	InventoryTools/Extensions/InventoryNames.cs	23	translate	P1	Bags		物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-29a7dee62f	InventoryTools/Extensions/InventoryNames.cs	24	translate	P1	Market	Market=市場#Addon:6556:0	市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-289c69885a	InventoryTools/Extensions/InventoryNames.cs	25	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-0453051c6d	InventoryTools/Extensions/InventoryNames.cs	26	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-fc230f1e19	InventoryTools/Extensions/InventoryNames.cs	27	translate	P1	Housing Exterior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-d68743832d	InventoryTools/Extensions/InventoryNames.cs	28	translate	P1	Housing Exterior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋外部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-2c62a08d7a	InventoryTools/Extensions/InventoryNames.cs	29	translate	P1	Housing Exterior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-589b585f08	InventoryTools/Extensions/InventoryNames.cs	30	translate	P1	Housing Interior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-8b63676444	InventoryTools/Extensions/InventoryNames.cs	31	translate	P1	Housing Interior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋內部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-63a05b0870	InventoryTools/Extensions/InventoryNames.cs	32	translate	P1	Housing Interior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋內部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-ec60c1996e	InventoryTools/Extensions/InventoryNames.cs	33	translate	P1	Equipped	Equipped=裝備中#Addon:1391:0	裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-e456f2a98e	InventoryTools/Extensions/InventoryNames.cs	39	translate	P1	Main Bags - 1		主要物品欄 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-b90b7ad634	InventoryTools/Extensions/InventoryNames.cs	40	translate	P1	Main Bags - 2		主要物品欄 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-ea87544ef8	InventoryTools/Extensions/InventoryNames.cs	41	translate	P1	Main Bags - 3		主要物品欄 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-30cd4141c3	InventoryTools/Extensions/InventoryNames.cs	42	translate	P1	Main Bags - 4		主要物品欄 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-3d9130ef76	InventoryTools/Extensions/InventoryNames.cs	43	translate	P1	Gearset - 1		套裝 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-a3c7305467	InventoryTools/Extensions/InventoryNames.cs	44	translate	P1	Gearset - 2		套裝 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-5d0b548aef	InventoryTools/Extensions/InventoryNames.cs	45	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-528f50edf2	InventoryTools/Extensions/InventoryNames.cs	46	translate	P1	Crystal	CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-8879813d7a	InventoryTools/Extensions/InventoryNames.cs	47	translate	P1	Mail		郵件	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-c7c4446438	InventoryTools/Extensions/InventoryNames.cs	48	translate	P1	Key Item	Key Item=任務道具#Action:1:0	任務道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-317bd353e6	InventoryTools/Extensions/InventoryNames.cs	49	translate	P1	Hand-in		遞交	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-6f2efbba5a	InventoryTools/Extensions/InventoryNames.cs	50	translate	P1	Damaged Gear	Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	損壞的裝備	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-62dbfed883	InventoryTools/Extensions/InventoryNames.cs	51	translate	P1	Examine	Examine=查看#Addon:58:0	查看	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-5a05079e2e	InventoryTools/Extensions/InventoryNames.cs	52	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-d63e236f85	InventoryTools/Extensions/InventoryNames.cs	53	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-2743b9c85b	InventoryTools/Extensions/InventoryNames.cs	54	translate	P1	Free Company Currency	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	公會貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-db1ffb4875	InventoryTools/Extensions/InventoryNames.cs	55	translate	P1	Armoury - Off Hand	Armoury=兵裝庫#Addon:775:0;Off Hand=副手#Addon:739:0	兵裝庫 - 副手	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-dde89e5264	InventoryTools/Extensions/InventoryNames.cs	56	translate	P1	Armoury - Head	Armoury=兵裝庫#Addon:775:0;Head=頭部#Addon:740:0;Head=頭部裝備#Addon:4950:0;Head=・頭部#Addon:11983:0	兵裝庫 - 頭部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-19495b2a21	InventoryTools/Extensions/InventoryNames.cs	57	translate	P1	Armoury - Body	Armoury=兵裝庫#Addon:775:0;Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	兵裝庫 - 身體	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-c5bcad64d9	InventoryTools/Extensions/InventoryNames.cs	58	translate	P1	Armoury - Hand	Armoury=兵裝庫#Addon:775:0	兵裝庫 - 手臂	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-5f7230e497	InventoryTools/Extensions/InventoryNames.cs	59	translate	P1	Armoury - Waist	Armoury=兵裝庫#Addon:775:0;Waist=腰帶#Addon:743:0	兵裝庫 - 腰帶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-c3af8f7793	InventoryTools/Extensions/InventoryNames.cs	60	translate	P1	Armoury - Legs	Armoury=兵裝庫#Addon:775:0;Legs=腿部#Addon:744:0;Legs=腿部裝備#Addon:4954:0;Legs=・腿部#Addon:11986:0	兵裝庫 - 腿部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-1df95fdfed	InventoryTools/Extensions/InventoryNames.cs	61	translate	P1	Armoury - Feet	Armoury=兵裝庫#Addon:775:0;Feet=腳部#Addon:745:0;Feet=・腳部#Addon:11987:0	兵裝庫 - 腳部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-6b011345e7	InventoryTools/Extensions/InventoryNames.cs	62	translate	P1	Armoury - Ears	Armoury=兵裝庫#Addon:775:0;Ears=耳部#Addon:746:0	兵裝庫 - 耳部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-c04f771ddd	InventoryTools/Extensions/InventoryNames.cs	63	translate	P1	Armoury - Neck	Armoury=兵裝庫#Addon:775:0;Neck=頸部#Addon:747:0	兵裝庫 - 頸部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-7e230ad58f	InventoryTools/Extensions/InventoryNames.cs	64	translate	P1	Armoury - Wrist	Armoury=兵裝庫#Addon:775:0	兵裝庫 - 腕部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-f2f53bfbe3	InventoryTools/Extensions/InventoryNames.cs	65	translate	P1	Armoury - Rings	Armoury=兵裝庫#Addon:775:0;Rings=戒指#Addon:1384:0	兵裝庫 - 戒指	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-342d9dc9a3	InventoryTools/Extensions/InventoryNames.cs	66	translate	P1	Armoury - Soul Crystals	Armoury=兵裝庫#Addon:775:0;Soul Crystals=靈魂水晶#ItemSearchCategory:61:0;Soul Crystals=発掘されたソウルクリスタル(仮)#EventItem:2000936:2	兵裝庫 - 靈魂水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-fadb04fd5a	InventoryTools/Extensions/InventoryNames.cs	67	translate	P1	Armoury - Main Hand	Armoury=兵裝庫#Addon:775:0;Main Hand=主手#Addon:738:0;Main Hand=主手分類#Addon:12226:0	兵裝庫 - 主手	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-fe664deff6	InventoryTools/Extensions/InventoryNames.cs	68	translate	P1	Saddlebag - 1	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-09976af9ce	InventoryTools/Extensions/InventoryNames.cs	69	translate	P1	Saddlebag - 2	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-10cb0f1e94	InventoryTools/Extensions/InventoryNames.cs	70	translate	P1	Premium Saddlebag - 1	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-8e07131109	InventoryTools/Extensions/InventoryNames.cs	71	translate	P1	Premium Saddlebag - 2	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-729a874f39	InventoryTools/Extensions/InventoryNames.cs	72	translate	P1	Retainer Bag - 1	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-959897e158	InventoryTools/Extensions/InventoryNames.cs	73	translate	P1	Retainer Bag - 2	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-50f73828ad	InventoryTools/Extensions/InventoryNames.cs	74	translate	P1	Retainer Bag - 3	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-05676ba31d	InventoryTools/Extensions/InventoryNames.cs	75	translate	P1	Retainer Bag - 4	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-9e3520be7b	InventoryTools/Extensions/InventoryNames.cs	76	translate	P1	Retainer Bag - 5	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-5df699f7a3	InventoryTools/Extensions/InventoryNames.cs	77	translate	P1	Retainer Bag - 6	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-ed2e04e10b	InventoryTools/Extensions/InventoryNames.cs	78	translate	P1	Retainer Bag - 7	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-7063c090a2	InventoryTools/Extensions/InventoryNames.cs	79	translate	P1	Retainer Equipped Gear	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Equipped=裝備中#Addon:1391:0;Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	僱員裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-b3d06324ca	InventoryTools/Extensions/InventoryNames.cs	80	translate	P1	Retainer Gil	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	僱員 Gil	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-1254939e16	InventoryTools/Extensions/InventoryNames.cs	81	translate	P1	Retainer Crystal	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	僱員水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-991191007f	InventoryTools/Extensions/InventoryNames.cs	82	translate	P1	Retainer Market	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Market=市場#Addon:6556:0	僱員市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-a4508fbbb1	InventoryTools/Extensions/InventoryNames.cs	83	translate	P1	Free Company Bag - 1	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-da42d647a9	InventoryTools/Extensions/InventoryNames.cs	84	translate	P1	Free Company Bag - 2	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-c3675a2dd2	InventoryTools/Extensions/InventoryNames.cs	85	translate	P1	Free Company Bag - 3	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-83a1f7d9c3	InventoryTools/Extensions/InventoryNames.cs	86	translate	P1	Free Company Bag - 4	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-27513f7bf5	InventoryTools/Extensions/InventoryNames.cs	87	translate	P1	Free Company Bag - 5	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-dc12a5e933	InventoryTools/Extensions/InventoryNames.cs	88	translate	P1	Free Company Bag - 6	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-7464985e73	InventoryTools/Extensions/InventoryNames.cs	89	translate	P1	Free Company Bag - 7	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-3febdac5c8	InventoryTools/Extensions/InventoryNames.cs	90	translate	P1	Free Company Bag - 8	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-e9e1e35018	InventoryTools/Extensions/InventoryNames.cs	91	translate	P1	Free Company Bag - 9	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 9	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-fe9bbe30f5	InventoryTools/Extensions/InventoryNames.cs	92	translate	P1	Free Company Bag - 10	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 10	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-69aaeeca82	InventoryTools/Extensions/InventoryNames.cs	93	translate	P1	Free Company Bag - 11	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 11	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-3a8844f7bc	InventoryTools/Extensions/InventoryNames.cs	94	translate	P1	Free Company Bag - Gil	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	公會儲物櫃 - Gil	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-12ba5877b5	InventoryTools/Extensions/InventoryNames.cs	95	translate	P1	Free Company Bag - Crystal	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0;CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	公會儲物櫃 - 水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-b886c87e6e	InventoryTools/Extensions/InventoryNames.cs	96	translate	P1	House - Interior Appearance	!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋 - 內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-89767bc794	InventoryTools/Extensions/InventoryNames.cs	97	translate	P1	House - Interior Placed Items - 1	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-4b401de566	InventoryTools/Extensions/InventoryNames.cs	98	translate	P1	House - Interior Placed Items - 2	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-52f9f65794	InventoryTools/Extensions/InventoryNames.cs	99	translate	P1	House - Interior Placed Items - 3	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-b8562bc37f	InventoryTools/Extensions/InventoryNames.cs	100	translate	P1	House - Interior Placed Items - 4	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-fcb8e88416	InventoryTools/Extensions/InventoryNames.cs	101	translate	P1	House - Interior Placed Items - 5	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-91bd870884	InventoryTools/Extensions/InventoryNames.cs	102	translate	P1	House - Interior Placed Items - 6	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-dcce97d157	InventoryTools/Extensions/InventoryNames.cs	103	translate	P1	House - Interior Placed Items - 7	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-60ff247b44	InventoryTools/Extensions/InventoryNames.cs	104	translate	P1	House - Interior Placed Items - 8	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-ede4bbbafe	InventoryTools/Extensions/InventoryNames.cs	105	translate	P1	House - Interior Storeroom - 1	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-fd31a476d0	InventoryTools/Extensions/InventoryNames.cs	106	translate	P1	House - Interior Storeroom - 2	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-39e38d8959	InventoryTools/Extensions/InventoryNames.cs	107	translate	P1	House - Interior Storeroom - 3	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-479897c835	InventoryTools/Extensions/InventoryNames.cs	108	translate	P1	House - Interior Storeroom - 4	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-ea3effbb3a	InventoryTools/Extensions/InventoryNames.cs	109	translate	P1	House - Interior Storeroom - 5	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-8c61273a7d	InventoryTools/Extensions/InventoryNames.cs	110	translate	P1	House - Interior Storeroom - 6	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-54642316f5	InventoryTools/Extensions/InventoryNames.cs	111	translate	P1	House - Interior Storeroom - 7	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-873c86729f	InventoryTools/Extensions/InventoryNames.cs	112	translate	P1	House - Interior Storeroom - 8	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-7fa23544d8	InventoryTools/Extensions/InventoryNames.cs	113	translate	P1	House - Exterior Appearance	!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋 - 外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-acc9bb3cd2	InventoryTools/Extensions/InventoryNames.cs	114	translate	P1	House - Exterior Placed Items	!Exterior=外部裝潢配件#Addon:3583:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 外部已擺設道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-b99f6d31e9	InventoryTools/Extensions/InventoryNames.cs	115	translate	P1	House - Exterior Storeroom	!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋 - 外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-fd3695570f	InventoryTools/Extensions/InventoryNames.cs	121	translate	P1	Botany	!Botany=採集考察#Addon:2341:0	園藝	CriticalCommonLib name, wrapped at the draw sites through InventoryNames; reject Botany=採集考察: the catalog key Botany is shared with the gathering type (園藝, ItemInfoRenderer.cs:134)
-2c00ed6af6	InventoryTools/Extensions/InventoryNames.cs	122	translate	P1	Field Exploration		探索委託：平地	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-75d015567b	InventoryTools/Extensions/InventoryNames.cs	123	translate	P1	Highland Exploration		探索委託：山岳	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-832297c276	InventoryTools/Extensions/InventoryNames.cs	124	translate	P1	Waterside Exploration		探索委託：水岸	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-4e0b9129bd	InventoryTools/Extensions/InventoryNames.cs	125	translate	P1	Woodland Exploration		探索委託：森林	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-c0408b1e4e	InventoryTools/Extensions/InventoryNames.cs	126	translate	P1	Fishing	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	釣魚	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-cc81011fb5	InventoryTools/Extensions/InventoryNames.cs	127	translate	P1	Hunting		狩獵	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-55652a0188	InventoryTools/Extensions/InventoryNames.cs	128	translate	P1	Mining	Mining=採掘考察#Addon:2340:0;Mining=採掘#Addon:4844:0	採掘	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-70810fa2a1	InventoryTools/Extensions/InventoryNames.cs	129	translate	P1	Quick Exploration	Quick Exploration=自由尋寶委託#RetainerTaskRandom:30053:0	自由尋寶委託	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-945a388750	InventoryTools/Extensions/InventoryNames.cs	130	translate	P1	Unknown		未知	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-44472f4d43	InventoryTools/Extensions/InventoryNames.cs	136	translate	P1	Hyur	Hyur=人族#Race:1:0	人族	
-d8641393f5	InventoryTools/Extensions/InventoryNames.cs	137	translate	P1	Elezen	Elezen=精靈族#Race:2:0	精靈族	
-a842e3e178	InventoryTools/Extensions/InventoryNames.cs	138	translate	P1	Lalafell	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族	
-472299a5b9	InventoryTools/Extensions/InventoryNames.cs	139	translate	P1	Miqote	Miqo'te=貓魅族#Race:4:0	貓魅族	
-be9170113a	InventoryTools/Extensions/InventoryNames.cs	140	translate	P1	Roegadyn	Roegadyn=魯加族#Race:5:0	魯加族	
-c0e62cf871	InventoryTools/Extensions/InventoryNames.cs	141	translate	P1	AuRa	Au Ra=敖龍族#Race:6:0	敖龍族	
-fbffcf6dd8	InventoryTools/Extensions/InventoryNames.cs	142	translate	P1	Hrothgar	Hrothgar=硌獅族#Race:7:0	硌獅族	
-27d78f8c13	InventoryTools/Extensions/InventoryNames.cs	143	translate	P1	Viera	Viera=維艾拉族#Race:8:0	維艾拉族	
-f1ecff225b	InventoryTools/Extensions/InventoryNames.cs	149	translate	P1	Male	Male=男性#Addon:15608:0	男性	
-197d576093	InventoryTools/Extensions/InventoryNames.cs	150	translate	P1	Female	Female=女性#Addon:15609:0	女性	
-1e7738c176	InventoryTools/Extensions/InventoryNames.cs	151	translate	P1	Either		任一性別	
-2ebbc86f93	InventoryTools/Extensions/InventoryNames.cs	152	translate	P1	MaleOnly		男性	
-3dabf8625a	InventoryTools/Extensions/InventoryNames.cs	153	translate	P1	FemaleOnly		女性	
-bdc0ed8edb	InventoryTools/Extensions/InventoryNames.cs	159	translate	P1	Character Bags	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-431a1bf277	InventoryTools/Extensions/InventoryNames.cs	160	translate	P1	Saddle Bags		陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-bf68fa468b	InventoryTools/Extensions/InventoryNames.cs	161	translate	P1	Premium Saddle Bags		額外陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-e5f42c83b2	InventoryTools/Extensions/InventoryNames.cs	162	translate	P1	Free Company Bags	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會儲物櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-0b9a76fc0a	InventoryTools/Extensions/InventoryNames.cs	163	translate	P1	Armoury Chest	Armoury Chest=兵裝庫#Addon:1370:0	兵裝庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-2d56c8e2c4	InventoryTools/Extensions/InventoryNames.cs	164	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-0552895614	InventoryTools/Extensions/InventoryNames.cs	165	translate	P1	Character Equipped	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;Equipped=裝備中#Addon:1391:0	角色裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-ef82892174	InventoryTools/Extensions/InventoryNames.cs	166	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-6e2cbb808e	InventoryTools/Extensions/InventoryNames.cs	167	translate	P1	Retainer Bags	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-ad14eb4912	InventoryTools/Extensions/InventoryNames.cs	168	translate	P1	Retainer Market	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Market=市場#Addon:6556:0	僱員市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-c5af0ec97f	InventoryTools/Extensions/InventoryNames.cs	169	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-cdbaf8f3d4	InventoryTools/Extensions/InventoryNames.cs	170	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-3735b52b83	InventoryTools/Extensions/InventoryNames.cs	171	translate	P1	Housing Exterior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-7e338ff437	InventoryTools/Extensions/InventoryNames.cs	172	translate	P1	Housing Exterior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋外部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-b793930731	InventoryTools/Extensions/InventoryNames.cs	173	translate	P1	Housing Exterior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-77acecf865	InventoryTools/Extensions/InventoryNames.cs	174	translate	P1	Housing Interior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-344255898b	InventoryTools/Extensions/InventoryNames.cs	175	translate	P1	Housing Interior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋內部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-dff94ae790	InventoryTools/Extensions/InventoryNames.cs	176	translate	P1	Housing Interior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋內部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
-a22ce78bd2	InventoryTools/Extensions/InventoryNames.cs	177	translate	P1	Retainer Equipped	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Equipped=裝備中#Addon:1391:0	僱員裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+d9d4c55e71	InventoryTools/Extensions/InventoryNames.cs	16	translate	P1	Bags		物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+bd4a99b5f0	InventoryTools/Extensions/InventoryNames.cs	17	translate	P1	Saddle Bags		陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+938f140bf2	InventoryTools/Extensions/InventoryNames.cs	18	translate	P1	Premium Saddle Bags		額外陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7de2c7090e	InventoryTools/Extensions/InventoryNames.cs	19	translate	P1	Free Company Bags	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會儲物櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+005edad881	InventoryTools/Extensions/InventoryNames.cs	20	translate	P1	Armoury Chest	Armoury Chest=兵裝庫#Addon:1370:0	兵裝庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+2a0cb33d69	InventoryTools/Extensions/InventoryNames.cs	21	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+0a019a47d2	InventoryTools/Extensions/InventoryNames.cs	22	translate	P1	Equipped	Equipped=裝備中#Addon:1391:0	裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+77da3366b3	InventoryTools/Extensions/InventoryNames.cs	23	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c6e853bb88	InventoryTools/Extensions/InventoryNames.cs	24	translate	P1	Bags		物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+29a7dee62f	InventoryTools/Extensions/InventoryNames.cs	25	translate	P1	Market	Market=市場#Addon:6556:0	市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+289c69885a	InventoryTools/Extensions/InventoryNames.cs	26	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+0453051c6d	InventoryTools/Extensions/InventoryNames.cs	27	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fc230f1e19	InventoryTools/Extensions/InventoryNames.cs	28	translate	P1	Housing Exterior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+d68743832d	InventoryTools/Extensions/InventoryNames.cs	29	translate	P1	Housing Exterior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋外部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+2c62a08d7a	InventoryTools/Extensions/InventoryNames.cs	30	translate	P1	Housing Exterior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+589b585f08	InventoryTools/Extensions/InventoryNames.cs	31	translate	P1	Housing Interior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+8b63676444	InventoryTools/Extensions/InventoryNames.cs	32	translate	P1	Housing Interior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋內部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+63a05b0870	InventoryTools/Extensions/InventoryNames.cs	33	translate	P1	Housing Interior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋內部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ec60c1996e	InventoryTools/Extensions/InventoryNames.cs	34	translate	P1	Equipped	Equipped=裝備中#Addon:1391:0	裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+e456f2a98e	InventoryTools/Extensions/InventoryNames.cs	40	translate	P1	Main Bags - 1		主要物品欄 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b90b7ad634	InventoryTools/Extensions/InventoryNames.cs	41	translate	P1	Main Bags - 2		主要物品欄 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ea87544ef8	InventoryTools/Extensions/InventoryNames.cs	42	translate	P1	Main Bags - 3		主要物品欄 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+30cd4141c3	InventoryTools/Extensions/InventoryNames.cs	43	translate	P1	Main Bags - 4		主要物品欄 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+3d9130ef76	InventoryTools/Extensions/InventoryNames.cs	44	translate	P1	Gearset - 1		套裝 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+a3c7305467	InventoryTools/Extensions/InventoryNames.cs	45	translate	P1	Gearset - 2		套裝 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+5d0b548aef	InventoryTools/Extensions/InventoryNames.cs	46	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+528f50edf2	InventoryTools/Extensions/InventoryNames.cs	47	translate	P1	Crystal	CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+8879813d7a	InventoryTools/Extensions/InventoryNames.cs	48	translate	P1	Mail		郵件	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c7c4446438	InventoryTools/Extensions/InventoryNames.cs	49	translate	P1	Key Item	Key Item=任務道具#Action:1:0	任務道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+317bd353e6	InventoryTools/Extensions/InventoryNames.cs	50	translate	P1	Hand-in		遞交	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+6f2efbba5a	InventoryTools/Extensions/InventoryNames.cs	51	translate	P1	Damaged Gear	Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	損壞的裝備	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+62dbfed883	InventoryTools/Extensions/InventoryNames.cs	52	translate	P1	Examine	Examine=查看#Addon:58:0	查看	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+5a05079e2e	InventoryTools/Extensions/InventoryNames.cs	53	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+d63e236f85	InventoryTools/Extensions/InventoryNames.cs	54	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+2743b9c85b	InventoryTools/Extensions/InventoryNames.cs	55	translate	P1	Free Company Currency	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	公會貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+db1ffb4875	InventoryTools/Extensions/InventoryNames.cs	56	translate	P1	Armoury - Off Hand	Armoury=兵裝庫#Addon:775:0;Off Hand=副手#Addon:739:0	兵裝庫 - 副手	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+dde89e5264	InventoryTools/Extensions/InventoryNames.cs	57	translate	P1	Armoury - Head	Armoury=兵裝庫#Addon:775:0;Head=頭部#Addon:740:0;Head=頭部裝備#Addon:4950:0;Head=・頭部#Addon:11983:0	兵裝庫 - 頭部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+19495b2a21	InventoryTools/Extensions/InventoryNames.cs	58	translate	P1	Armoury - Body	Armoury=兵裝庫#Addon:775:0;Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	兵裝庫 - 身體	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c5bcad64d9	InventoryTools/Extensions/InventoryNames.cs	59	translate	P1	Armoury - Hand	Armoury=兵裝庫#Addon:775:0	兵裝庫 - 手臂	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+5f7230e497	InventoryTools/Extensions/InventoryNames.cs	60	translate	P1	Armoury - Waist	Armoury=兵裝庫#Addon:775:0;Waist=腰帶#Addon:743:0	兵裝庫 - 腰帶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c3af8f7793	InventoryTools/Extensions/InventoryNames.cs	61	translate	P1	Armoury - Legs	Armoury=兵裝庫#Addon:775:0;Legs=腿部#Addon:744:0;Legs=腿部裝備#Addon:4954:0;Legs=・腿部#Addon:11986:0	兵裝庫 - 腿部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+1df95fdfed	InventoryTools/Extensions/InventoryNames.cs	62	translate	P1	Armoury - Feet	Armoury=兵裝庫#Addon:775:0;Feet=腳部#Addon:745:0;Feet=・腳部#Addon:11987:0	兵裝庫 - 腳部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+6b011345e7	InventoryTools/Extensions/InventoryNames.cs	63	translate	P1	Armoury - Ears	Armoury=兵裝庫#Addon:775:0;Ears=耳部#Addon:746:0	兵裝庫 - 耳部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c04f771ddd	InventoryTools/Extensions/InventoryNames.cs	64	translate	P1	Armoury - Neck	Armoury=兵裝庫#Addon:775:0;Neck=頸部#Addon:747:0	兵裝庫 - 頸部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7e230ad58f	InventoryTools/Extensions/InventoryNames.cs	65	translate	P1	Armoury - Wrist	Armoury=兵裝庫#Addon:775:0	兵裝庫 - 腕部	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+f2f53bfbe3	InventoryTools/Extensions/InventoryNames.cs	66	translate	P1	Armoury - Rings	Armoury=兵裝庫#Addon:775:0;Rings=戒指#Addon:1384:0	兵裝庫 - 戒指	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+342d9dc9a3	InventoryTools/Extensions/InventoryNames.cs	67	translate	P1	Armoury - Soul Crystals	Armoury=兵裝庫#Addon:775:0;Soul Crystals=靈魂水晶#ItemSearchCategory:61:0;Soul Crystals=発掘されたソウルクリスタル(仮)#EventItem:2000936:2	兵裝庫 - 靈魂水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fadb04fd5a	InventoryTools/Extensions/InventoryNames.cs	68	translate	P1	Armoury - Main Hand	Armoury=兵裝庫#Addon:775:0;Main Hand=主手#Addon:738:0;Main Hand=主手分類#Addon:12226:0	兵裝庫 - 主手	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fe664deff6	InventoryTools/Extensions/InventoryNames.cs	69	translate	P1	Saddlebag - 1	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+09976af9ce	InventoryTools/Extensions/InventoryNames.cs	70	translate	P1	Saddlebag - 2	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+10cb0f1e94	InventoryTools/Extensions/InventoryNames.cs	71	translate	P1	Premium Saddlebag - 1	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+8e07131109	InventoryTools/Extensions/InventoryNames.cs	72	translate	P1	Premium Saddlebag - 2	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+729a874f39	InventoryTools/Extensions/InventoryNames.cs	73	translate	P1	Retainer Bag - 1	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+959897e158	InventoryTools/Extensions/InventoryNames.cs	74	translate	P1	Retainer Bag - 2	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+50f73828ad	InventoryTools/Extensions/InventoryNames.cs	75	translate	P1	Retainer Bag - 3	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+05676ba31d	InventoryTools/Extensions/InventoryNames.cs	76	translate	P1	Retainer Bag - 4	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+9e3520be7b	InventoryTools/Extensions/InventoryNames.cs	77	translate	P1	Retainer Bag - 5	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+5df699f7a3	InventoryTools/Extensions/InventoryNames.cs	78	translate	P1	Retainer Bag - 6	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ed2e04e10b	InventoryTools/Extensions/InventoryNames.cs	79	translate	P1	Retainer Bag - 7	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	僱員物品欄 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7063c090a2	InventoryTools/Extensions/InventoryNames.cs	80	translate	P1	Retainer Equipped Gear	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Equipped=裝備中#Addon:1391:0;Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	僱員裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b3d06324ca	InventoryTools/Extensions/InventoryNames.cs	81	translate	P1	Retainer Gil	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	僱員 Gil	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+1254939e16	InventoryTools/Extensions/InventoryNames.cs	82	translate	P1	Retainer Crystal	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	僱員水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+991191007f	InventoryTools/Extensions/InventoryNames.cs	83	translate	P1	Retainer Market	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Market=市場#Addon:6556:0	僱員市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+a4508fbbb1	InventoryTools/Extensions/InventoryNames.cs	84	translate	P1	Free Company Bag - 1	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+da42d647a9	InventoryTools/Extensions/InventoryNames.cs	85	translate	P1	Free Company Bag - 2	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c3675a2dd2	InventoryTools/Extensions/InventoryNames.cs	86	translate	P1	Free Company Bag - 3	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+83a1f7d9c3	InventoryTools/Extensions/InventoryNames.cs	87	translate	P1	Free Company Bag - 4	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+27513f7bf5	InventoryTools/Extensions/InventoryNames.cs	88	translate	P1	Free Company Bag - 5	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+dc12a5e933	InventoryTools/Extensions/InventoryNames.cs	89	translate	P1	Free Company Bag - 6	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7464985e73	InventoryTools/Extensions/InventoryNames.cs	90	translate	P1	Free Company Bag - 7	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+3febdac5c8	InventoryTools/Extensions/InventoryNames.cs	91	translate	P1	Free Company Bag - 8	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+e9e1e35018	InventoryTools/Extensions/InventoryNames.cs	92	translate	P1	Free Company Bag - 9	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 9	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fe9bbe30f5	InventoryTools/Extensions/InventoryNames.cs	93	translate	P1	Free Company Bag - 10	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 10	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+69aaeeca82	InventoryTools/Extensions/InventoryNames.cs	94	translate	P1	Free Company Bag - 11	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	公會儲物櫃 - 11	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+3a8844f7bc	InventoryTools/Extensions/InventoryNames.cs	95	translate	P1	Free Company Bag - Gil	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	公會儲物櫃 - Gil	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+12ba5877b5	InventoryTools/Extensions/InventoryNames.cs	96	translate	P1	Free Company Bag - Crystal	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0;CRYSTAL=CRYSTAL#Addon:11206:0;CRYSTAL=水晶#Addon:14899:0	公會儲物櫃 - 水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b886c87e6e	InventoryTools/Extensions/InventoryNames.cs	97	translate	P1	House - Interior Appearance	!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋 - 內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+89767bc794	InventoryTools/Extensions/InventoryNames.cs	98	translate	P1	House - Interior Placed Items - 1	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+4b401de566	InventoryTools/Extensions/InventoryNames.cs	99	translate	P1	House - Interior Placed Items - 2	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+52f9f65794	InventoryTools/Extensions/InventoryNames.cs	100	translate	P1	House - Interior Placed Items - 3	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b8562bc37f	InventoryTools/Extensions/InventoryNames.cs	101	translate	P1	House - Interior Placed Items - 4	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fcb8e88416	InventoryTools/Extensions/InventoryNames.cs	102	translate	P1	House - Interior Placed Items - 5	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+91bd870884	InventoryTools/Extensions/InventoryNames.cs	103	translate	P1	House - Interior Placed Items - 6	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+dcce97d157	InventoryTools/Extensions/InventoryNames.cs	104	translate	P1	House - Interior Placed Items - 7	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+60ff247b44	InventoryTools/Extensions/InventoryNames.cs	105	translate	P1	House - Interior Placed Items - 8	!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 內部已擺設道具 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ede4bbbafe	InventoryTools/Extensions/InventoryNames.cs	106	translate	P1	House - Interior Storeroom - 1	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 1	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fd31a476d0	InventoryTools/Extensions/InventoryNames.cs	107	translate	P1	House - Interior Storeroom - 2	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 2	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+39e38d8959	InventoryTools/Extensions/InventoryNames.cs	108	translate	P1	House - Interior Storeroom - 3	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 3	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+479897c835	InventoryTools/Extensions/InventoryNames.cs	109	translate	P1	House - Interior Storeroom - 4	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 4	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ea3effbb3a	InventoryTools/Extensions/InventoryNames.cs	110	translate	P1	House - Interior Storeroom - 5	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 5	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+8c61273a7d	InventoryTools/Extensions/InventoryNames.cs	111	translate	P1	House - Interior Storeroom - 6	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 6	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+54642316f5	InventoryTools/Extensions/InventoryNames.cs	112	translate	P1	House - Interior Storeroom - 7	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 7	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+873c86729f	InventoryTools/Extensions/InventoryNames.cs	113	translate	P1	House - Interior Storeroom - 8	!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋 - 內部倉庫 - 8	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7fa23544d8	InventoryTools/Extensions/InventoryNames.cs	114	translate	P1	House - Exterior Appearance	!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋 - 外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+acc9bb3cd2	InventoryTools/Extensions/InventoryNames.cs	115	translate	P1	House - Exterior Placed Items	!Exterior=外部裝潢配件#Addon:3583:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋 - 外部已擺設道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b99f6d31e9	InventoryTools/Extensions/InventoryNames.cs	116	translate	P1	House - Exterior Storeroom	!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋 - 外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+fd3695570f	InventoryTools/Extensions/InventoryNames.cs	122	translate	P1	Botany	!Botany=採集考察#Addon:2341:0	園藝	CriticalCommonLib name, wrapped at the draw sites through InventoryNames; reject Botany=採集考察: the catalog key Botany is shared with the gathering type (園藝, ItemInfoRenderer.cs:134)
+2c00ed6af6	InventoryTools/Extensions/InventoryNames.cs	123	translate	P1	Field Exploration		探索委託：平地	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+75d015567b	InventoryTools/Extensions/InventoryNames.cs	124	translate	P1	Highland Exploration		探索委託：山岳	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+832297c276	InventoryTools/Extensions/InventoryNames.cs	125	translate	P1	Waterside Exploration		探索委託：水岸	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+4e0b9129bd	InventoryTools/Extensions/InventoryNames.cs	126	translate	P1	Woodland Exploration		探索委託：森林	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c0408b1e4e	InventoryTools/Extensions/InventoryNames.cs	127	translate	P1	Fishing	Fishing=釣魚考察#Addon:2342:0;Fishing=釣魚#ContentType:34:0	釣魚	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+cc81011fb5	InventoryTools/Extensions/InventoryNames.cs	128	translate	P1	Hunting		狩獵	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+55652a0188	InventoryTools/Extensions/InventoryNames.cs	129	translate	P1	Mining	Mining=採掘考察#Addon:2340:0;Mining=採掘#Addon:4844:0	採掘	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+70810fa2a1	InventoryTools/Extensions/InventoryNames.cs	130	translate	P1	Quick Exploration	Quick Exploration=自由尋寶委託#RetainerTaskRandom:30053:0	自由尋寶委託	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+945a388750	InventoryTools/Extensions/InventoryNames.cs	131	translate	P1	Unknown		未知	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+44472f4d43	InventoryTools/Extensions/InventoryNames.cs	137	translate	P1	Hyur	Hyur=人族#Race:1:0	人族	
+d8641393f5	InventoryTools/Extensions/InventoryNames.cs	138	translate	P1	Elezen	Elezen=精靈族#Race:2:0	精靈族	
+a842e3e178	InventoryTools/Extensions/InventoryNames.cs	139	translate	P1	Lalafell	Lalafell=拉拉菲爾族#Race:3:0	拉拉菲爾族	
+472299a5b9	InventoryTools/Extensions/InventoryNames.cs	140	translate	P1	Miqote	Miqo'te=貓魅族#Race:4:0	貓魅族	
+be9170113a	InventoryTools/Extensions/InventoryNames.cs	141	translate	P1	Roegadyn	Roegadyn=魯加族#Race:5:0	魯加族	
+c0e62cf871	InventoryTools/Extensions/InventoryNames.cs	142	translate	P1	AuRa	Au Ra=敖龍族#Race:6:0	敖龍族	
+fbffcf6dd8	InventoryTools/Extensions/InventoryNames.cs	143	translate	P1	Hrothgar	Hrothgar=硌獅族#Race:7:0	硌獅族	
+27d78f8c13	InventoryTools/Extensions/InventoryNames.cs	144	translate	P1	Viera	Viera=維艾拉族#Race:8:0	維艾拉族	
+f1ecff225b	InventoryTools/Extensions/InventoryNames.cs	150	translate	P1	Male	Male=男性#Addon:15608:0	男性	
+197d576093	InventoryTools/Extensions/InventoryNames.cs	151	translate	P1	Female	Female=女性#Addon:15609:0	女性	
+1e7738c176	InventoryTools/Extensions/InventoryNames.cs	152	translate	P1	Either		任一性別	
+2ebbc86f93	InventoryTools/Extensions/InventoryNames.cs	153	translate	P1	MaleOnly		男性	
+3dabf8625a	InventoryTools/Extensions/InventoryNames.cs	154	translate	P1	FemaleOnly		女性	
+de905e4784	InventoryTools/Extensions/InventoryNames.cs	160	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	
+00b39fcc97	InventoryTools/Extensions/InventoryNames.cs	161	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	
+975c124d31	InventoryTools/Extensions/InventoryNames.cs	162	translate	P1	Output		成品	
+58cc62157d	InventoryTools/Extensions/InventoryNames.cs	163	translate	P1	Precraft		半成品	
+843c831357	InventoryTools/Extensions/InventoryNames.cs	164	translate	P1	Gather/Buy		採集／購買	
+11b0ec5fe0	InventoryTools/Extensions/InventoryNames.cs	165	translate	P1	Retrieve	!Retrieve=回收#Addon:640:0	取出	
+8b80a8322a	InventoryTools/Extensions/InventoryNames.cs	166	translate	P1	House Vendor		房屋商人	
+bdc0ed8edb	InventoryTools/Extensions/InventoryNames.cs	172	translate	P1	Character Bags	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0	角色物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+431a1bf277	InventoryTools/Extensions/InventoryNames.cs	173	translate	P1	Saddle Bags		陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+bf68fa468b	InventoryTools/Extensions/InventoryNames.cs	174	translate	P1	Premium Saddle Bags		額外陸行鳥鞍囊	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+e5f42c83b2	InventoryTools/Extensions/InventoryNames.cs	175	translate	P1	Free Company Bags	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0	公會儲物櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+0b9a76fc0a	InventoryTools/Extensions/InventoryNames.cs	176	translate	P1	Armoury Chest	Armoury Chest=兵裝庫#Addon:1370:0	兵裝庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+2d56c8e2c4	InventoryTools/Extensions/InventoryNames.cs	177	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+0552895614	InventoryTools/Extensions/InventoryNames.cs	178	translate	P1	Character Equipped	Character=角色#Addon:230:0;Character=靠近角色#Addon:4045:0;Character=人物#Addon:14685:0;Equipped=裝備中#Addon:1391:0	角色裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ef82892174	InventoryTools/Extensions/InventoryNames.cs	179	translate	P1	Armoire	Armoire=收藏櫃#Addon:3734:0	收藏櫃	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+6e2cbb808e	InventoryTools/Extensions/InventoryNames.cs	180	translate	P1	Retainer Bags	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0	僱員物品欄	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+ad14eb4912	InventoryTools/Extensions/InventoryNames.cs	181	translate	P1	Retainer Market	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Market=市場#Addon:6556:0	僱員市場	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+c5af0ec97f	InventoryTools/Extensions/InventoryNames.cs	182	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+cdbaf8f3d4	InventoryTools/Extensions/InventoryNames.cs	183	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+3735b52b83	InventoryTools/Extensions/InventoryNames.cs	184	translate	P1	Housing Exterior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋外部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+7e338ff437	InventoryTools/Extensions/InventoryNames.cs	185	translate	P1	Housing Exterior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋外部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+b793930731	InventoryTools/Extensions/InventoryNames.cs	186	translate	P1	Housing Exterior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋外部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+77acecf865	InventoryTools/Extensions/InventoryNames.cs	187	translate	P1	Housing Interior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋內部外觀	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+344255898b	InventoryTools/Extensions/InventoryNames.cs	188	translate	P1	Housing Interior Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋內部道具	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+dff94ae790	InventoryTools/Extensions/InventoryNames.cs	189	translate	P1	Housing Interior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋內部倉庫	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
+a22ce78bd2	InventoryTools/Extensions/InventoryNames.cs	190	translate	P1	Retainer Equipped	Retainer=僱員#Addon:532:0;Retainer=僱員名#Addon:1956:0;Retainer=展示管理僱員#Addon:6984:0;Equipped=裝備中#Addon:1391:0	僱員裝備中	CriticalCommonLib name, wrapped at the draw sites through InventoryNames
 18d4d9204e	InventoryTools/Extensions/ItemFlagsExtensions.cs	11	translate	P1	Normal Quality	Quality=品質#Addon:216:0;Quality=初期品質#Addon:1432:0;Quality=加工技能#Addon:13419:0	普通品質	
 ba2be9398b	InventoryTools/Extensions/ItemFlagsExtensions.cs	12	translate	P1	High Quality	!Quality=品質#Addon:216:0;!Quality=初期品質#Addon:1432:0;!Quality=加工技能#Addon:13419:0	優質	
 d73b6b912d	InventoryTools/Extensions/ItemFlagsExtensions.cs	13	translate	P1	Company Crest Applied	Company=公會#Addon:297:0;Company=所屬軍隊#Addon:102466:0;crest=徽章#glossary;!Applied=接受#Addon:2584:0	已套用公會徽章	
@@ -912,9 +919,9 @@ b90d25f26b	InventoryTools/Lists/TableService.cs	247	parser	-
 66de281710	InventoryTools/Lists/TableService.cs	376	log	-	Error occurred executing {WorkItem}.			
 fa74e27b85	InventoryTools/Lists/TableService.cs	383	log	-	Stopping service {Type} ({This})			
 9bc6433c67	InventoryTools/Lists/TableService.cs	389	log	-	Stopped service {Type} ({This})			
-2a701ddea3	InventoryTools/Localizers/CraftGroupingLocalizer.cs	23	translate	P1	Tier {0} 	!Tier=段位#Addon:5408:0	第{0}階 	
-f8fb8d110b	InventoryTools/Localizers/CraftGroupingLocalizer.cs	24	preserve	-	 Tier 			English-only branch of Loc.IsActive
-4df90b1365	InventoryTools/Localizers/CraftGroupingLocalizer.cs	32	preserve	-	 - 			
+2a701ddea3	InventoryTools/Localizers/CraftGroupingLocalizer.cs	30	translate	P1	Tier {0} 	!Tier=段位#Addon:5408:0	第{0}階 	
+f8fb8d110b	InventoryTools/Localizers/CraftGroupingLocalizer.cs	31	preserve	-	 Tier 			English-only branch of Loc.IsActive
+4df90b1365	InventoryTools/Localizers/CraftGroupingLocalizer.cs	39	preserve	-	 - 			
 04b1a8ce69	InventoryTools/Localizers/CraftItemLocalizer.cs	29	translate	P1	Company Craft	Company=公會#Addon:297:0;Company=所屬軍隊#Addon:102466:0;!Craft=開始製作#Addon:14304:0	公會製作	
 2ad306e585	InventoryTools/Localizers/CraftItemLocalizer.cs	29	translate	P1	Unknown		未知	
 259d9d3106	InventoryTools/Localizers/CraftItemLocalizer.cs	30	translate	P1	N/A		N/A	
@@ -940,65 +947,65 @@ f083317cb0	InventoryTools/Localizers/IngredientPreferenceLocalizer.cs	77	preserv
 cd4c5aa9aa	InventoryTools/Localizers/IngredientPreferenceLocalizer.cs	80	translate	P1	No item selected		未選擇道具	
 6ed26712f7	InventoryTools/Localizers/ItemLocalizer.cs	24	preserve	-				
 c47614ec9a	InventoryTools/Localizers/ItemLocalizer.cs	30	translate	P1	Unknown Cabinet		未知的收藏櫃分類	
-68efd04a6d	InventoryTools/Localizers/ItemLocalizer.cs	39	translate	P1	Addon Text Not Found		找不到 Addon 文字	
-47702e57da	InventoryTools/Localizers/ItemLocalizer.cs	50	translate	P1	Empty		空	
-082ff749b8	InventoryTools/Localizers/ItemLocalizer.cs	56	translate	P1	 (HQ)	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	（優質）	
-6840b86f92	InventoryTools/Localizers/ItemLocalizer.cs	60	translate	P1	 (Collectible)		（收藏品）	
-cbd9bf3ea6	InventoryTools/Localizers/ItemLocalizer.cs	64	translate	P1	 (NQ)	NQ=普通#Addon:1434:0	（普通）	
-22420c3427	InventoryTools/Localizers/ItemLocalizer.cs	69	preserve	-	 - 			
-ec58014b4b	InventoryTools/Localizers/ItemLocalizer.cs	73	preserve	-	 - 			
-78f8ff020c	InventoryTools/Localizers/ItemLocalizer.cs	73	preserve	-	 - 			
-05d9099c24	InventoryTools/Localizers/ItemLocalizer.cs	86	preserve	-	 - 			
-ccbd52b874	InventoryTools/Localizers/ItemLocalizer.cs	93	translate	P1	Bag 1	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 1	
-d91b1d1c79	InventoryTools/Localizers/ItemLocalizer.cs	97	translate	P1	Bag 2	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 2	
-e0452b48d2	InventoryTools/Localizers/ItemLocalizer.cs	101	translate	P1	Bag 3	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 3	
-5fee217fca	InventoryTools/Localizers/ItemLocalizer.cs	105	translate	P1	Bag 4	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 4	
-e2bd77efae	InventoryTools/Localizers/ItemLocalizer.cs	109	translate	P1	Bag 5	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 5	
-d66e22b5cc	InventoryTools/Localizers/ItemLocalizer.cs	113	translate	P1	Saddlebag Left	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 左	
-6bb59ec45b	InventoryTools/Localizers/ItemLocalizer.cs	117	translate	P1	Saddlebag Right	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 右	
-134510e811	InventoryTools/Localizers/ItemLocalizer.cs	121	translate	P1	Premium Saddlebag Left	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 左	
-460011b261	InventoryTools/Localizers/ItemLocalizer.cs	125	translate	P1	Premium Saddlebag Right	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 右	
-e4aec43363	InventoryTools/Localizers/ItemLocalizer.cs	129	translate	P1	Armory - Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	兵裝庫 - 身體	
-7dc307c838	InventoryTools/Localizers/ItemLocalizer.cs	133	translate	P1	Armory - Ear		兵裝庫 - 耳部	
-e70263dd77	InventoryTools/Localizers/ItemLocalizer.cs	137	translate	P1	Armory - Feet	Feet=腳部#Addon:745:0;Feet=・腳部#Addon:11987:0	兵裝庫 - 腳部	
-dd4b90ff24	InventoryTools/Localizers/ItemLocalizer.cs	141	translate	P1	Armory - Hand		兵裝庫 - 手臂	
-225b56b548	InventoryTools/Localizers/ItemLocalizer.cs	145	translate	P1	Armory - Head	Head=頭部#Addon:740:0;Head=頭部裝備#Addon:4950:0;Head=・頭部#Addon:11983:0	兵裝庫 - 頭部	
-3ef8f74951	InventoryTools/Localizers/ItemLocalizer.cs	149	translate	P1	Armory - Legs	Legs=腿部#Addon:744:0;Legs=腿部裝備#Addon:4954:0;Legs=・腿部#Addon:11986:0	兵裝庫 - 腿部	
-1393246270	InventoryTools/Localizers/ItemLocalizer.cs	153	translate	P1	Armory - Main		兵裝庫 - 主手	
-f530449795	InventoryTools/Localizers/ItemLocalizer.cs	157	translate	P1	Armory - Neck	Neck=頸部#Addon:747:0	兵裝庫 - 頸部	
-6515766fa9	InventoryTools/Localizers/ItemLocalizer.cs	161	translate	P1	Armory - Offhand		兵裝庫 - 副手	
-02ad0d34c6	InventoryTools/Localizers/ItemLocalizer.cs	165	translate	P1	Armory - Ring	Ring=戒指#Addon:14640:0	兵裝庫 - 戒指	
-f77bcf1056	InventoryTools/Localizers/ItemLocalizer.cs	169	translate	P1	Armory - Waist	!Waist=腰帶#Addon:743:0	兵裝庫 - 腰帶	
-240cc79838	InventoryTools/Localizers/ItemLocalizer.cs	173	translate	P1	Armory - Wrist		兵裝庫 - 腕部	
-6e6f3b09f0	InventoryTools/Localizers/ItemLocalizer.cs	177	translate	P1	Armory - Soul Crystal	Soul Crystal=靈魂水晶#Addon:751:0;Soul Crystal=守護者的靈魂水晶#BNpcName:4379:0	兵裝庫 - 靈魂水晶	
-7e3ca24a2d	InventoryTools/Localizers/ItemLocalizer.cs	181	translate	P1	Equipped Gear	Equipped=裝備中#Addon:1391:0;Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	裝備中	
-1e225ac9a1	InventoryTools/Localizers/ItemLocalizer.cs	185	translate	P1	Equipped Gear	Equipped=裝備中#Addon:1391:0;Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	裝備中	
-9b2c0abb68	InventoryTools/Localizers/ItemLocalizer.cs	189	translate	P1	Free Company Chest - 1	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 1	
-44a0795697	InventoryTools/Localizers/ItemLocalizer.cs	193	translate	P1	Free Company Chest - 2	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 2	
-4da481829d	InventoryTools/Localizers/ItemLocalizer.cs	197	translate	P1	Free Company Chest - 3	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 3	
-9bf515fd4b	InventoryTools/Localizers/ItemLocalizer.cs	201	translate	P1	Free Company Chest - 4	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 4	
-c5e51ce730	InventoryTools/Localizers/ItemLocalizer.cs	205	translate	P1	Free Company Chest - 5	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 5	
-e9511bab1d	InventoryTools/Localizers/ItemLocalizer.cs	209	translate	P1	Free Company Chest - 6	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 6	
-95af71b33c	InventoryTools/Localizers/ItemLocalizer.cs	213	translate	P1	Free Company Chest - 7	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 7	
-95fbcaa61c	InventoryTools/Localizers/ItemLocalizer.cs	217	translate	P1	Free Company Chest - 8	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 8	
-03e68c577f	InventoryTools/Localizers/ItemLocalizer.cs	221	translate	P1	Free Company Chest - 9	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 9	
-fa8dc9ea19	InventoryTools/Localizers/ItemLocalizer.cs	225	translate	P1	Free Company Chest - 10	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 10	
-e8b34f7a80	InventoryTools/Localizers/ItemLocalizer.cs	229	translate	P1	Free Company Chest - 11	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 11	
-ddbb19fda6	InventoryTools/Localizers/ItemLocalizer.cs	233	translate	P1	Market	Market=市場#Addon:6556:0	市場	
-2b4950e3f1	InventoryTools/Localizers/ItemLocalizer.cs	237	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	
-545e5cc554	InventoryTools/Localizers/ItemLocalizer.cs	241	translate	P1	Armoire - 	Armoire=收藏櫃#Addon:3734:0	收藏櫃 - 	
-05ebaf284c	InventoryTools/Localizers/ItemLocalizer.cs	245	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	
-0f5a42ed7d	InventoryTools/Localizers/ItemLocalizer.cs	249	translate	P1	Free Company - Gil	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	公會 - Gil	
-6e35a0c194	InventoryTools/Localizers/ItemLocalizer.cs	253	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	
-b78d442658	InventoryTools/Localizers/ItemLocalizer.cs	257	translate	P1	Free Company - Crystals	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Crystals=水晶#Addon:2882:0	公會 - 水晶	
-e602629364	InventoryTools/Localizers/ItemLocalizer.cs	261	translate	P1	Free Company - Currency	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	公會 - 貨幣	
-1c8cb22c65	InventoryTools/Localizers/ItemLocalizer.cs	265	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	
-dffb7d17d4	InventoryTools/Localizers/ItemLocalizer.cs	269	translate	P1	Housing Exterior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋外部外觀	
-3a4024a9e7	InventoryTools/Localizers/ItemLocalizer.cs	273	translate	P1	Housing Interior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋內部外觀	
-69146d0e44	InventoryTools/Localizers/ItemLocalizer.cs	277	translate	P1	Housing Exterior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋外部倉庫	
-9e66eb585f	InventoryTools/Localizers/ItemLocalizer.cs	281	translate	P1	Housing Interior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋內部倉庫	
-4a8ed65c2a	InventoryTools/Localizers/ItemLocalizer.cs	285	translate	P1	Housing Interior Placed Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋內部已擺設道具	
-550093aae3	InventoryTools/Localizers/ItemLocalizer.cs	289	translate	P1	Housing Exterior Placed Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋外部已擺設道具	
+68efd04a6d	InventoryTools/Localizers/ItemLocalizer.cs	41	translate	P1	Addon Text Not Found		找不到 Addon 文字	
+47702e57da	InventoryTools/Localizers/ItemLocalizer.cs	53	translate	P1	Empty		空	
+082ff749b8	InventoryTools/Localizers/ItemLocalizer.cs	59	translate	P1	 (HQ)	HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	（優質）	
+6840b86f92	InventoryTools/Localizers/ItemLocalizer.cs	63	translate	P1	 (Collectible)		（收藏品）	
+cbd9bf3ea6	InventoryTools/Localizers/ItemLocalizer.cs	67	translate	P1	 (NQ)	NQ=普通#Addon:1434:0	（普通）	
+22420c3427	InventoryTools/Localizers/ItemLocalizer.cs	72	preserve	-	 - 			
+ec58014b4b	InventoryTools/Localizers/ItemLocalizer.cs	76	preserve	-	 - 			
+78f8ff020c	InventoryTools/Localizers/ItemLocalizer.cs	76	preserve	-	 - 			
+05d9099c24	InventoryTools/Localizers/ItemLocalizer.cs	89	preserve	-	 - 			
+ccbd52b874	InventoryTools/Localizers/ItemLocalizer.cs	96	translate	P1	Bag 1	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 1	
+d91b1d1c79	InventoryTools/Localizers/ItemLocalizer.cs	100	translate	P1	Bag 2	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 2	
+e0452b48d2	InventoryTools/Localizers/ItemLocalizer.cs	104	translate	P1	Bag 3	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 3	
+5fee217fca	InventoryTools/Localizers/ItemLocalizer.cs	108	translate	P1	Bag 4	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 4	
+e2bd77efae	InventoryTools/Localizers/ItemLocalizer.cs	112	translate	P1	Bag 5	!Bag=持有數量#Addon:358:0;!Bag=持有數量：#Addon:4773:0	背包 5	
+d66e22b5cc	InventoryTools/Localizers/ItemLocalizer.cs	116	translate	P1	Saddlebag Left	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 左	
+6bb59ec45b	InventoryTools/Localizers/ItemLocalizer.cs	120	translate	P1	Saddlebag Right	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	陸行鳥鞍囊 右	
+134510e811	InventoryTools/Localizers/ItemLocalizer.cs	124	translate	P1	Premium Saddlebag Left	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 左	
+460011b261	InventoryTools/Localizers/ItemLocalizer.cs	128	translate	P1	Premium Saddlebag Right	Saddlebag=打開陸行鳥鞍囊#Addon:880:0;Saddlebag=陸行鳥鞍囊#Addon:12212:0	額外陸行鳥鞍囊 右	
+e4aec43363	InventoryTools/Localizers/ItemLocalizer.cs	132	translate	P1	Armory - Body	Body=信件內容#Addon:445:0;Body=身體#Addon:741:0;Body=身體裝備#Addon:4952:0;Body=・身體#Addon:11984:0	兵裝庫 - 身體	
+7dc307c838	InventoryTools/Localizers/ItemLocalizer.cs	136	translate	P1	Armory - Ear		兵裝庫 - 耳部	
+e70263dd77	InventoryTools/Localizers/ItemLocalizer.cs	140	translate	P1	Armory - Feet	Feet=腳部#Addon:745:0;Feet=・腳部#Addon:11987:0	兵裝庫 - 腳部	
+dd4b90ff24	InventoryTools/Localizers/ItemLocalizer.cs	144	translate	P1	Armory - Hand		兵裝庫 - 手臂	
+225b56b548	InventoryTools/Localizers/ItemLocalizer.cs	148	translate	P1	Armory - Head	Head=頭部#Addon:740:0;Head=頭部裝備#Addon:4950:0;Head=・頭部#Addon:11983:0	兵裝庫 - 頭部	
+3ef8f74951	InventoryTools/Localizers/ItemLocalizer.cs	152	translate	P1	Armory - Legs	Legs=腿部#Addon:744:0;Legs=腿部裝備#Addon:4954:0;Legs=・腿部#Addon:11986:0	兵裝庫 - 腿部	
+1393246270	InventoryTools/Localizers/ItemLocalizer.cs	156	translate	P1	Armory - Main		兵裝庫 - 主手	
+f530449795	InventoryTools/Localizers/ItemLocalizer.cs	160	translate	P1	Armory - Neck	Neck=頸部#Addon:747:0	兵裝庫 - 頸部	
+6515766fa9	InventoryTools/Localizers/ItemLocalizer.cs	164	translate	P1	Armory - Offhand		兵裝庫 - 副手	
+02ad0d34c6	InventoryTools/Localizers/ItemLocalizer.cs	168	translate	P1	Armory - Ring	Ring=戒指#Addon:14640:0	兵裝庫 - 戒指	
+f77bcf1056	InventoryTools/Localizers/ItemLocalizer.cs	172	translate	P1	Armory - Waist	!Waist=腰帶#Addon:743:0	兵裝庫 - 腰帶	
+240cc79838	InventoryTools/Localizers/ItemLocalizer.cs	176	translate	P1	Armory - Wrist		兵裝庫 - 腕部	
+6e6f3b09f0	InventoryTools/Localizers/ItemLocalizer.cs	180	translate	P1	Armory - Soul Crystal	Soul Crystal=靈魂水晶#Addon:751:0;Soul Crystal=守護者的靈魂水晶#BNpcName:4379:0	兵裝庫 - 靈魂水晶	
+7e3ca24a2d	InventoryTools/Localizers/ItemLocalizer.cs	184	translate	P1	Equipped Gear	Equipped=裝備中#Addon:1391:0;Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	裝備中	
+1e225ac9a1	InventoryTools/Localizers/ItemLocalizer.cs	188	translate	P1	Equipped Gear	Equipped=裝備中#Addon:1391:0;Gear=選擇裝備#Addon:852:0;Gear=裝備#Addon:3272:0;Gear=所選裝備#Addon:4762:0;Gear=通常裝備#Addon:16031:0	裝備中	
+9b2c0abb68	InventoryTools/Localizers/ItemLocalizer.cs	192	translate	P1	Free Company Chest - 1	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 1	
+44a0795697	InventoryTools/Localizers/ItemLocalizer.cs	196	translate	P1	Free Company Chest - 2	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 2	
+4da481829d	InventoryTools/Localizers/ItemLocalizer.cs	200	translate	P1	Free Company Chest - 3	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 3	
+9bf515fd4b	InventoryTools/Localizers/ItemLocalizer.cs	204	translate	P1	Free Company Chest - 4	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 4	
+c5e51ce730	InventoryTools/Localizers/ItemLocalizer.cs	208	translate	P1	Free Company Chest - 5	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 5	
+e9511bab1d	InventoryTools/Localizers/ItemLocalizer.cs	212	translate	P1	Free Company Chest - 6	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 6	
+95af71b33c	InventoryTools/Localizers/ItemLocalizer.cs	216	translate	P1	Free Company Chest - 7	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 7	
+95fbcaa61c	InventoryTools/Localizers/ItemLocalizer.cs	220	translate	P1	Free Company Chest - 8	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 8	
+03e68c577f	InventoryTools/Localizers/ItemLocalizer.cs	224	translate	P1	Free Company Chest - 9	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 9	
+fa8dc9ea19	InventoryTools/Localizers/ItemLocalizer.cs	228	translate	P1	Free Company Chest - 10	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 10	
+e8b34f7a80	InventoryTools/Localizers/ItemLocalizer.cs	232	translate	P1	Free Company Chest - 11	Company Chest=公會儲物櫃#Addon:2880:0	公會儲物櫃 - 11	
+ddbb19fda6	InventoryTools/Localizers/ItemLocalizer.cs	236	translate	P1	Market	Market=市場#Addon:6556:0	市場	
+2b4950e3f1	InventoryTools/Localizers/ItemLocalizer.cs	240	translate	P1	Glamour Chest	!Chest=儲物櫃#Addon:776:0	投影台	
+545e5cc554	InventoryTools/Localizers/ItemLocalizer.cs	244	translate	P1	Armoire - 	Armoire=收藏櫃#Addon:3734:0	收藏櫃 - 	
+05ebaf284c	InventoryTools/Localizers/ItemLocalizer.cs	248	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	
+0f5a42ed7d	InventoryTools/Localizers/ItemLocalizer.cs	252	translate	P1	Free Company - Gil	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Gil=Gil#Addon:830:0;Gil=費用#Addon:6871:0	公會 - Gil	
+6e35a0c194	InventoryTools/Localizers/ItemLocalizer.cs	256	translate	P1	Currency	Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	貨幣	
+b78d442658	InventoryTools/Localizers/ItemLocalizer.cs	260	translate	P1	Free Company - Crystals	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Crystals=水晶#Addon:2882:0	公會 - 水晶	
+e602629364	InventoryTools/Localizers/ItemLocalizer.cs	264	translate	P1	Free Company - Currency	Free Company=公會#Addon:646:0;Free Company=所屬公會#Addon:733:0;Currency=貨幣#Addon:761:0;Currency=貨幣一覽#Addon:3660:0	公會 - 貨幣	
+1c8cb22c65	InventoryTools/Localizers/ItemLocalizer.cs	268	translate	P1	Crystals	Crystals=水晶#Addon:2882:0	水晶	
+dffb7d17d4	InventoryTools/Localizers/ItemLocalizer.cs	272	translate	P1	Housing Exterior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋外部外觀	
+3a4024a9e7	InventoryTools/Localizers/ItemLocalizer.cs	276	translate	P1	Housing Interior Appearance	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Appearance=投影物品#Addon:3704:0;Appearance=外觀#Addon:4996:0;Appearance=道具名#Addon:5735:0	房屋內部外觀	
+69146d0e44	InventoryTools/Localizers/ItemLocalizer.cs	280	translate	P1	Housing Exterior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;Storeroom=倉庫#Addon:6838:0	房屋外部倉庫	
+9e66eb585f	InventoryTools/Localizers/ItemLocalizer.cs	284	translate	P1	Housing Interior Storeroom	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;Storeroom=倉庫#Addon:6838:0	房屋內部倉庫	
+4a8ed65c2a	InventoryTools/Localizers/ItemLocalizer.cs	288	translate	P1	Housing Interior Placed Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Interior=內部裝潢配件#Addon:3584:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋內部已擺設道具	
+550093aae3	InventoryTools/Localizers/ItemLocalizer.cs	292	translate	P1	Housing Exterior Placed Items	Housing=房屋#Addon:1999:0;Housing=房屋建材#Addon:4683:0;!Exterior=外部裝潢配件#Addon:3583:0;!Placed=佈置完畢的庭具#Addon:6267:0;!Placed=已佈置#Addon:6837:0;!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	房屋外部已擺設道具	
 bd67cdbfae	InventoryTools/Logic/ColumnConfiguration.cs	217	preserve	-	N			
 be940da435	InventoryTools/Logic/ColumnConfiguration.cs	225	preserve	-				
 7cc5bf9cd3	InventoryTools/Logic/Columns/Abstract/ButtonColumn.cs	19	preserve	-				
@@ -1130,6 +1137,11 @@ b289ca8559	InventoryTools/Logic/Columns/Abstract/IntegerColumn.cs	65	preserve	-	
 1e52fd9da7	InventoryTools/Logic/Columns/Abstract/TextColumn.cs	23	preserve	-				
 d65a7b6f9e	InventoryTools/Logic/Columns/Abstract/TextColumn.cs	30	translate	P1	N/A		N/A	
 060d79a721	InventoryTools/Logic/Columns/Abstract/TextColumn.cs	47	parser	-				
+4bdb0549ee	InventoryTools/Logic/Columns/Abstract/TextColumn.cs	84	parser	-	||			
+3502a948eb	InventoryTools/Logic/Columns/Abstract/TextColumn.cs	86	preserve	-	||			
+e26ff9448b	InventoryTools/Logic/Columns/Abstract/TextColumn.cs	89	parser	-	&&			
+4043500578	InventoryTools/Logic/Columns/Abstract/TextColumn.cs	91	preserve	-	&&			
+79c30bdd99	InventoryTools/Logic/Columns/Abstract/TextColumn.cs	94	parser	-	!			
 066f9ca399	InventoryTools/Logic/Columns/Abstract/TextIconColum.cs	19	preserve	-				
 13c306df31	InventoryTools/Logic/Columns/Abstract/TextIconColum.cs	26	translate	P1	N/A		N/A	
 b335dba0e6	InventoryTools/Logic/Columns/Abstract/TimeIntervalColumn.cs	28	preserve	-				
@@ -1588,16 +1600,15 @@ be3bfa4c4a	InventoryTools/Logic/Columns/DebugCraftColumn.cs	35	translate	P2	Can 
 9db100ce5c	InventoryTools/Logic/Columns/DebugCraftColumn.cs	36	translate	P2	Will Retrieve: 	Retrieve=回收#Addon:640:0		
 c1ee9194b7	InventoryTools/Logic/Columns/DebugCraftColumn.cs	40	translate	P2	Debug - Craft	Craft=開始製作#Addon:14304:0		
 4c9b70a610	InventoryTools/Logic/Columns/DebugCraftColumn.cs	42	translate	P2	Shows craft debug information			
-a1eb5981d6	InventoryTools/Logic/Columns/DestinationColumn.cs	23	preserve	-	Unknown			exported in English; translated in DisplayValue
-3bc6d46d00	InventoryTools/Logic/Columns/DestinationColumn.cs	26	translate	P1	Unknown		未知	
-a867569e8a	InventoryTools/Logic/Columns/DestinationColumn.cs	34	preserve	-				
-e40733f8eb	InventoryTools/Logic/Columns/DestinationColumn.cs	36	preserve	-				
-1549c2a978	InventoryTools/Logic/Columns/DestinationColumn.cs	37	preserve	-	 - 			
-42b6bdbe0d	InventoryTools/Logic/Columns/DestinationColumn.cs	47	preserve	-				
-2dd1259af1	InventoryTools/Logic/Columns/DestinationColumn.cs	50	preserve	-				
-c30cc6e6cb	InventoryTools/Logic/Columns/DestinationColumn.cs	51	preserve	-	 - 			
-33b9579a1c	InventoryTools/Logic/Columns/DestinationColumn.cs	57	translate	P1	Destination	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地	wrapped at use (Setting/Filter/Column base draw)
-e70075ddea	InventoryTools/Logic/Columns/DestinationColumn.cs	59	translate	P1	Shows where the item should be moved to or where the item was moved to in the case of a history filter.		顯示道具應移往何處；若為歷史篩選，則顯示道具被移往何處。	wrapped at use (Setting/Filter/Column base draw)
+76dfb136c4	InventoryTools/Logic/Columns/DestinationColumn.cs	30	translate	P1	Unknown		未知	
+a867569e8a	InventoryTools/Logic/Columns/DestinationColumn.cs	35	preserve	-				
+e40733f8eb	InventoryTools/Logic/Columns/DestinationColumn.cs	37	preserve	-				
+1549c2a978	InventoryTools/Logic/Columns/DestinationColumn.cs	38	preserve	-	 - 			
+42b6bdbe0d	InventoryTools/Logic/Columns/DestinationColumn.cs	48	preserve	-				
+2dd1259af1	InventoryTools/Logic/Columns/DestinationColumn.cs	51	preserve	-				
+c30cc6e6cb	InventoryTools/Logic/Columns/DestinationColumn.cs	52	preserve	-	 - 			
+33b9579a1c	InventoryTools/Logic/Columns/DestinationColumn.cs	58	translate	P1	Destination	Destination=目的地#Addon:6605:0;Destination=航線#Addon:13606:0;Destination=貼上至#Addon:15497:0	目的地	wrapped at use (Setting/Filter/Column base draw)
+e70075ddea	InventoryTools/Logic/Columns/DestinationColumn.cs	60	translate	P1	Shows where the item should be moved to or where the item was moved to in the case of a history filter.		顯示道具應移往何處；若為歷史篩選，則顯示道具被移往何處。	wrapped at use (Setting/Filter/Column base draw)
 592acd2d05	InventoryTools/Logic/Columns/DesynthesisClassColumn.cs	21	preserve	-	Unknown			exported in English; translated in DisplayValue
 dd2fa48fee	InventoryTools/Logic/Columns/DesynthesisClassColumn.cs	31	translate	P1	Unknown		未知	
 cb55214faf	InventoryTools/Logic/Columns/DesynthesisClassColumn.cs	33	translate	P1	Desynthesis Class	Desynthesis=道具分解#Addon:1815:0;Desynthesis=分解#GeneralAction:5:0;Class=修理職業#Addon:869:0;Class=職業#Addon:1008:0;Class=種類#Addon:1882:0;Class=職業技能#Addon:8579:0	分解職業	wrapped at use (Setting/Filter/Column base draw)
@@ -1687,9 +1698,9 @@ ec30ade6b5	InventoryTools/Logic/Columns/IsMobDropColumn.cs	22	translate	P1	Is th
 4705ca34a6	InventoryTools/Logic/Columns/LeveIsCraftLevelColumn.cs	20	translate	P1	Is Leve(Craft) Item?	!Craft=開始製作#Addon:14304:0;Item=道具#Addon:355:0;Item=裝備#Addon:856:0;Item=道具名#Addon:2163:0;Item=物品#Addon:2167:0;Item=物品名#Addon:3403:0;Item=所需道具#Addon:4376:0;Item=籌備委託品#Addon:4576:0;Item=接受道具#Addon:4930:0;Item=搜尋範圍#Addon:12206:0	是否為理符任務（製作）道具？	wrapped at use (Setting/Filter/Column base draw)
 dd82f545f5	InventoryTools/Logic/Columns/LeveIsCraftLevelColumn.cs	21	translate	P1	Leve (Craft)	!Craft=開始製作#Addon:14304:0	理符任務（製作）	wrapped at use (Setting/Filter/Column base draw)
 620fedd99b	InventoryTools/Logic/Columns/LeveIsCraftLevelColumn.cs	23	translate	P1	Is this item used in a craft leve?		此道具是否用於製作理符任務？	wrapped at use (Setting/Filter/Column base draw)
-08c6c88288	InventoryTools/Logic/Columns/LocationColumn.cs	29	translate	P1	Inventory Location	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0;Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	物品欄位置	wrapped at use (Setting/Filter/Column base draw)
-a933982a1d	InventoryTools/Logic/Columns/LocationColumn.cs	30	translate	P1	Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	地點	wrapped at use (Setting/Filter/Column base draw)
-36d7c3d63c	InventoryTools/Logic/Columns/LocationColumn.cs	32	translate	P1	Shows the location of the item in your inventory.		顯示道具在物品欄中的位置。	wrapped at use (Setting/Filter/Column base draw)
+08c6c88288	InventoryTools/Logic/Columns/LocationColumn.cs	39	translate	P1	Inventory Location	Inventory=物品#Addon:520:0;Inventory=打開物品欄#Addon:1386:0;Inventory=所持數量#Addon:3472:0;Inventory=背包#Addon:12209:0;Inventory=持有數量#Addon:12564:0;Inventory=道具#Addon:12584:0;Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	物品欄位置	wrapped at use (Setting/Filter/Column base draw)
+a933982a1d	InventoryTools/Logic/Columns/LocationColumn.cs	40	translate	P1	Location	Location=所在地#Addon:296:0;Location=地點#Addon:416:0;Location=地點/記錄#Addon:2577:0;Location=位置#Addon:12208:0	地點	wrapped at use (Setting/Filter/Column base draw)
+36d7c3d63c	InventoryTools/Logic/Columns/LocationColumn.cs	42	translate	P1	Shows the location of the item in your inventory.		顯示道具在物品欄中的位置。	wrapped at use (Setting/Filter/Column base draw)
 fffe112c48	InventoryTools/Logic/Columns/MarketBoardMinPriceColumn.cs	24	translate	P1	Shows the minimum price of both the NQ and HQ form of the item. If no world is selected, your home world is used. This data is sourced from universalis.	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0;!Home World=原始 World#Addon:4728:0;!Home World=按原始 World排序#Addon:10954:0;World=伺服器#glossary	顯示道具普通與優質版本的最低價格。若未選擇伺服器，會使用你的原始伺服器。此資料來自 Universalis。	wrapped at use (Setting/Filter/Column base draw)
 06171f0f61	InventoryTools/Logic/Columns/MarketBoardMinPriceColumn.cs	71	translate	P1	Market Board Minimum Price NQ/HQ	Market Board=市場佈告板#PlaceName:1281:0;NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場佈告板最低價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
 9547aab3d8	InventoryTools/Logic/Columns/MarketBoardMinPriceColumn.cs	72	translate	P1	MB Min. Price NQ/HQ	NQ=普通#Addon:1434:0;HQ=優質率#Addon:217:0;HQ=優質#Addon:493:0	市場最低價 普通/優質	wrapped at use (Setting/Filter/Column base draw)
@@ -1890,15 +1901,16 @@ f1c4053876	InventoryTools/Logic/Columns/VentureTypeColumn.cs	23	translate	P1	The
 6461b217a3	InventoryTools/Logic/CraftItemTable.cs	84	internal-id	-	CraftTabs			
 dea388973c	InventoryTools/Logic/CraftItemTable.cs	90	translate	P1	No Items	!Items=道具訊息#Addon:1926:0;!Items=其他#Addon:1966:0;!Items=物品#Addon:3650:0;!Items=特殊道具#Addon:10409:0	沒有道具	
 4ab778db7f	InventoryTools/Logic/CraftItemTable.cs	93	translate	P1	No items have been added to the list. Add items via the search menu button at the top right of the screen or by right clicking on an item anywhere within the plugin.	plugin=插件#glossary	列表中尚未加入任何道具。可透過畫面右上角的搜尋選單按鈕，或在插件內任何地方對道具按右鍵來加入道具。	
-f987b2799b	InventoryTools/Logic/CraftItemTable.cs	103	internal-id	-	CraftTable			
-5ede85801f	InventoryTools/Logic/CraftItemTable.cs	121	preserve	-	?			
-0fe78c6418	InventoryTools/Logic/CraftItemTable.cs	171	internal-id	-	CraftContent			
-ab84cb968a	InventoryTools/Logic/CraftItemTable.cs	175	internal-id	-	CraftTable			
-b75ed61bc1	InventoryTools/Logic/CraftItemTable.cs	195	preserve	-	?			
-07b98d7ca4	InventoryTools/Logic/CraftItemTable.cs	218	translate	P1	No items have been added to the list. Add items via the search menu button at the top right of the screen or by right clicking on an item anywhere within the plugin.	plugin=插件#glossary	列表中尚未加入任何道具。可透過畫面右上角的搜尋選單按鈕，或在插件內任何地方對道具按右鍵來加入道具。	
-e8798eeb2b	InventoryTools/Logic/CraftItemTable.cs	229	internal-id	-				
-04f395ed7b	InventoryTools/Logic/CraftItemTable.cs	336	external-schema	-	Id			
-0f68be54dc	InventoryTools/Logic/CraftItemTable.cs	339	preserve	-				
+e8798eeb2b	InventoryTools/Logic/CraftItemTable.cs	101	internal-id	-				
+f987b2799b	InventoryTools/Logic/CraftItemTable.cs	106	internal-id	-	CraftTable			
+5ede85801f	InventoryTools/Logic/CraftItemTable.cs	124	preserve	-	?			
+0fe78c6418	InventoryTools/Logic/CraftItemTable.cs	174	internal-id	-	CraftContent			
+ab84cb968a	InventoryTools/Logic/CraftItemTable.cs	178	internal-id	-	CraftTable			
+b75ed61bc1	InventoryTools/Logic/CraftItemTable.cs	198	preserve	-	?			
+07b98d7ca4	InventoryTools/Logic/CraftItemTable.cs	221	translate	P1	No items have been added to the list. Add items via the search menu button at the top right of the screen or by right clicking on an item anywhere within the plugin.	plugin=插件#glossary	列表中尚未加入任何道具。可透過畫面右上角的搜尋選單按鈕，或在插件內任何地方對道具按右鍵來加入道具。	
+0e4a252924	InventoryTools/Logic/CraftItemTable.cs	232	internal-id	-				
+04f395ed7b	InventoryTools/Logic/CraftItemTable.cs	339	external-schema	-	Id			
+0f68be54dc	InventoryTools/Logic/CraftItemTable.cs	342	preserve	-				
 8b991290cf	InventoryTools/Logic/Editors/CharacterScopePicker.cs	351	preserve	-	editButton			
 c81f62fb6e	InventoryTools/Logic/Editors/CharacterScopePicker.cs	356	preserve	-				
 5fbe03096f	InventoryTools/Logic/Editors/CharacterScopePicker.cs	359	translate	P1	Exclude 		排除 	

@@ -20,20 +20,21 @@ namespace InventoryTools.Logic.Columns
         public override ColumnCategory ColumnCategory => ColumnCategory.Inventory;
 
         public override string? CurrentValue(ColumnConfiguration columnConfiguration, SearchResult searchResult) =>
-            GetValue(searchResult, "Unknown");
+            GetValue(searchResult, false);
 
         public override string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult) =>
-            GetValue(searchResult, Loc.T("Unknown"));
+            GetValue(searchResult, true);
 
-        private string? GetValue(SearchResult searchResult, string unknown)
+        private string? GetValue(SearchResult searchResult, bool localize)
         {
+            var unknown = Loc.T("Unknown", localize);
             if (searchResult.InventoryChange != null)
             {
                 var toItem = searchResult.InventoryChange.ToItem;
                 var destination = toItem != null
                     ? _characterMonitor.Characters.ContainsKey(toItem.RetainerId) ? _characterMonitor.Characters[toItem.RetainerId].FormattedName : ""
                     : unknown;
-                var destinationBag = toItem != null ? _itemLocalizer.FormattedBagLocation(toItem) : "";
+                var destinationBag = toItem != null ? _itemLocalizer.FormattedBagLocation(toItem, localize) : "";
                 return destination + " - " + destinationBag;
             }
 

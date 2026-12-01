@@ -96,7 +96,10 @@ namespace InventoryTools.Logic
                         {
                             foreach (var groupedCraft in groupedCrafts)
                             {
-                                using var tabItem = ImRaii.TabItem( _craftGroupingLocalizer.FormattedName(groupedCraft.Item1));
+                                var groupName = _craftGroupingLocalizer.FormattedName(groupedCraft.Item1);
+                                using var tabItem = ImRaii.TabItem(Loc.IsActive
+                                    ? groupName + "###" + _craftGroupingLocalizer.EnglishFormattedName(groupedCraft.Item1)
+                                    : groupName);
                                 if (!tabItem.Success) continue;
 
                                 if (Columns.Count == 0) continue;
@@ -226,7 +229,7 @@ namespace InventoryTools.Logic
                                 ImGui.TableNextRow(ImGuiTableRowFlags.Headers, FilterConfiguration.TableHeight);
                                 ImGui.TableNextColumn();
                                 var headerColor = ImRaii.PushColor(ImGuiCol.Header, new Vector4(0, 0, 0, 0));
-                                using (var treeNode = ImRaii.TreeNode("##" + _craftGroupingLocalizer.FormattedName(groupedCraft.craftGrouping),
+                                using (var treeNode = ImRaii.TreeNode("##" + _craftGroupingLocalizer.EnglishFormattedName(groupedCraft.craftGrouping),
                                            ImGuiTreeNodeFlags.SpanFullWidth | ImGuiTreeNodeFlags.DefaultOpen |
                                            ImGuiTreeNodeFlags.CollapsingHeader))
                                 {

@@ -1,6 +1,7 @@
 using AllaganLib.GameSheets.Sheets;
 using CriticalCommonLib.Crafting;
 using CriticalCommonLib.Extensions;
+using InventoryTools.Extensions;
 
 namespace InventoryTools.Localizers;
 
@@ -14,12 +15,18 @@ public class CraftGroupingLocalizer
         _craftTypeSheet = craftTypeSheet;
         _mapSheet = mapSheet;
     }
-    public string FormattedName(CraftGrouping craftGrouping)
+    public string FormattedName(CraftGrouping craftGrouping) => FormattedName(craftGrouping, true);
+
+    public string EnglishFormattedName(CraftGrouping craftGrouping) => FormattedName(craftGrouping, false);
+
+    private string FormattedName(CraftGrouping craftGrouping, bool localize)
     {
-        var name = craftGrouping.CraftGroupType.FormattedName();
+        var name = localize
+            ? InventoryNames.Name(craftGrouping.CraftGroupType)
+            : craftGrouping.CraftGroupType.FormattedName();
         if (craftGrouping.Depth != null)
         {
-            name = Loc.IsActive
+            name = localize && Loc.IsActive
                 ? Loc.F("Tier {0} ", craftGrouping.Depth.Value) + name
                 : craftGrouping.Depth.Value.ConvertToOrdinal() + " Tier " + name;
         }

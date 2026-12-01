@@ -54,10 +54,49 @@ namespace InventoryTools.Logic.Columns.Abstract
 
                 if (FilterType == ColumnFilterType.Choice)
                 {
-                    return currentValue == columnConfiguration.FilterText;
+                    if (currentValue == columnConfiguration.FilterText)
+                    {
+                        return true;
+                    }
+
+                    return Loc.IsActive && DisplayValue(columnConfiguration, c) == columnConfiguration.FilterText;
                 }
-                return currentValue.ToLower().PassesFilter(columnConfiguration.FilterText.ToLower());
+
+                var filterLower = columnConfiguration.FilterText.ToLower();
+                if (!Loc.IsActive)
+                {
+                    return currentValue.ToLower().PassesFilter(filterLower);
+                }
+
+                var displayValue = DisplayValue(columnConfiguration, c);
+                if (displayValue == null || displayValue == currentValue)
+                {
+                    return currentValue.ToLower().PassesFilter(filterLower);
+                }
+
+                return MatchesTextFilter(currentValue.ToLower(), displayValue.ToLower(), filterLower);
             });
+        }
+
+        private static bool MatchesTextFilter(string currentLower, string displayLower, string filterLower)
+        {
+            var trimmed = filterLower.Trim();
+            if (trimmed.Contains("||", StringComparison.Ordinal))
+            {
+                return trimmed.Split("||").Any(part => MatchesTextFilter(currentLower, displayLower, part));
+            }
+
+            if (trimmed.Contains("&&", StringComparison.Ordinal))
+            {
+                return trimmed.Split("&&").All(part => MatchesTextFilter(currentLower, displayLower, part));
+            }
+
+            if (trimmed.StartsWith("!", StringComparison.Ordinal) && trimmed.Length >= 2)
+            {
+                return currentLower.PassesFilter(filterLower) && displayLower.PassesFilter(filterLower);
+            }
+
+            return currentLower.PassesFilter(filterLower) || displayLower.PassesFilter(filterLower);
         }
 
         public override IEnumerable<SearchResult> Sort(ColumnConfiguration columnConfiguration,

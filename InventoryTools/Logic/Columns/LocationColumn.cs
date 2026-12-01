@@ -21,6 +21,16 @@ namespace InventoryTools.Logic.Columns
         {
             if (searchResult.InventoryItem != null)
             {
+                return _itemLocalizer.FormattedBagLocation(searchResult.InventoryItem, false);
+            }
+
+            return null;
+        }
+
+        public override string? DisplayValue(ColumnConfiguration columnConfiguration, SearchResult searchResult)
+        {
+            if (searchResult.InventoryItem != null)
+            {
                 return _itemLocalizer.FormattedBagLocation(searchResult.InventoryItem);
             }
 
