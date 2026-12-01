@@ -194,7 +194,7 @@ namespace InventoryTools.Logic.Filters
                                 continue;
                             }
 
-                            if (ImGui.CollapsingHeader(groupedItem.Key.ToString(), ImGuiTreeNodeFlags.DefaultOpen))
+                            if (ImGui.CollapsingHeader(groupedItem.Key.FormattedName(), ImGuiTreeNodeFlags.DefaultOpen))
                             {
                                 foreach (var column in groupedItem)
                                 {

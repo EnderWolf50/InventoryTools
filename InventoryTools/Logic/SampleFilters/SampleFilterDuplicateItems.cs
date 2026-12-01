@@ -45,7 +45,7 @@ public class SampleFilterDuplicateItems : BooleanSetting, ISampleFilter
     public override string Key { get; set; } = "sample2";
     public override string Name { get; set; } = "Duplicate Items";
     public override string HelpText { get; set; } = Loc.T("Finds any items where there are 2 seperate stacks in retainers & characters and attempts to sort them into a single stack. This is great for making sure your retainers are as compacted as possible.");
-    public string SampleDefaultName => "Duplicated items";
+    public string SampleDefaultName => Loc.T("Duplicated items");
     public string SampleDescription =>
         Loc.T("This will add a list that will provide a list of all the distinct stacks that appear in 2 sets of inventories. You can use this to make sure only one retainer has a specific type of item.");
     public SampleFilterType SampleFilterType => SampleFilterType.Sample;
@@ -56,7 +56,7 @@ public class SampleFilterDuplicateItems : BooleanSetting, ISampleFilter
     public FilterConfiguration AddFilter()
     {
         var sampleFilter = _filterConfigFactory.Invoke();
-        sampleFilter.Name = Name;
+        sampleFilter.Name = Loc.T(Name);
         sampleFilter.FilterType = FilterType.SortingFilter;
         sampleFilter.DisplayInTabs = true;
         _sourceInventoriesFilter.UpdateFilterConfiguration(sampleFilter, [

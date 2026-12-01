@@ -40,7 +40,7 @@ public class DefaultFilterHousing : ISampleFilter
     }
 
     public string Name => "Housing";
-    public string SampleDefaultName => "Housing";
+    public string SampleDefaultName => Loc.T("Housing");
 
     public string SampleDescription =>
         Loc.T("This will add a list that will be preconfigured to show all items stored in the houses your character owns.");

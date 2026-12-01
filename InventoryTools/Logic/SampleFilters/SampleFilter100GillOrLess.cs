@@ -37,7 +37,7 @@ public class SampleFilter100GillOrLess : BooleanSetting, ISampleFilter
 
     public override string Key { get; set; } = "sample1";
     public override string Name { get; set; } = "100 gil or less";
-    public string SampleDefaultName => "100 gil or less";
+    public string SampleDefaultName => Loc.T("100 gil or less");
 
     public string SampleDescription =>
         Loc.T("This will add a list that will show all items that can be purchased from gil shops under 100 gil. It will look in both character and retainer inventories.");
@@ -51,7 +51,7 @@ public class SampleFilter100GillOrLess : BooleanSetting, ISampleFilter
     public FilterConfiguration AddFilter()
     {
         var sampleFilter = _filterConfigFactory.Invoke();
-        sampleFilter.Name = Name;
+        sampleFilter.Name = Loc.T(Name);
         sampleFilter.FilterType = FilterType.SearchFilter;
         sampleFilter.DisplayInTabs = true;
         _sourceInventoriesFilter.Value.UpdateFilterConfiguration(sampleFilter, [

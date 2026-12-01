@@ -9,6 +9,7 @@
 
 ## Changes
 
+- Localize list and craft editor categories, column groups, configuration sidebar labels, new sample and default craft list names, and registered command help through the tw catalog. New lists store the name selected at creation. The list loader retains names from saved configurations. The spiritbond display uses one percent sign in tw.
 - `.gitmodules` and `CriticalCommonLib` point to EnderWolf50/CriticalCommonLib commit `4b4fc48a691ba301d24a7a67a168a5296b2cdcb8`, based on the upstream submodule pin.
 - `CriticalCommonLib/Services/InventoryScanner.cs` uses the game inventory to track active retainer market listings on Taiwan. Upstream requires the market packet callback to populate a cache before it records any listings. The reference fork reports that listings and tooltip entries disappear on Taiwan and reads prices from `InventoryManager.GetRetainerMarketPrice` instead. The Taiwan path leaves the market packet hook disabled, reads prices by raw slot, and sets the display slot after sorting. The price and item are cleared together when a listing disappears. The standard packet and addon-order paths still serve other client languages.
 - `CriticalCommonLib/Services/IMarketOrderService.cs` and `CriticalCommonLib/Services/MarketOrderService.cs` implement the reference's live-list ordering for Taiwan, using item category, quality, row ID, and empty slots last.
@@ -36,6 +37,8 @@ Confirmed in game for this branch: none.
 - Check the existing native layout assumptions for retainer and other inventory tabs, housing storage, the company and submarine views, the craft recipe and event fields, and the container network data on the Taiwan client.
 - Pending in game: with Dalamud language `tw`, check the Chinese command help (`/allagantools`), the items and crafts windows (menus, tabs, list editor, column headers, right-click menus), the configuration window and wizard, the item window and source tooltips, the craft overlay and the in-game item tooltip lines. Switch Dalamud to English and confirm the same windows show English again; window titles set at creation and choice lists built at load switch after a plugin reload.
 - Pending in game (remaining P1): with Dalamud language `tw`, check column help tooltips and the column editor's settings, the source/use icon tooltips and item window sections, filter and setting help markers, the help window, the Teamcraft import window, the character/retainer page, the game right-click menu entries, and the gear recommendation, duties, mobs, NPCs, airships, submarines and retainer ventures windows (table headers and detail windows). Switch Dalamud to English and reload the plugin to confirm they show English again.
+
+- Pending in game: Check the list and craft editor tabs, column groups, configuration sidebar, command help, and spiritbond column in tw. Create a preconfigured list and verify its suggested name. Switch to English, reload, and repeat with a new list. Check that both lists retain their saved names.
 
 ## Rebase policy
 

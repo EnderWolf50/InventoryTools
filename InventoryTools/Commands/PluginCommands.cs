@@ -36,27 +36,27 @@ namespace InventoryTools.Commands
 
         [Command("/allagantools")]
         [Aliases("/atools")]
-        [HelpMessage("顯示 Allagan Tools 道具列表視窗。")]
+        [HelpMessage("Shows the allagan tools items list window.")]
         public void ShowHideInventoryToolsCommand(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(FiltersWindow)));
         }
         [Command("/duties")]
         [Aliases("/atduties")]
-        [HelpMessage("顯示 Allagan Tools 任務視窗。")]
+        [HelpMessage("Shows the allagan tools duties window.")]
         public void ShowHideDutiesWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(DutiesWindow)));
         }
         [Command("/mobs")]
         [Aliases("/atmobs")]
-        [HelpMessage("顯示 Allagan Tools 魔物視窗。")]
+        [HelpMessage("Shows the allagan tools mobs window.")]
         public void ShowHideMobsWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(BNpcsWindow)));
         }
         [Command("/atnpcs")]
-        [HelpMessage("顯示 Allagan Tools NPC 視窗。")]
+        [HelpMessage("Shows the allagan tools npcs window.")]
         public void ShowHideNpcsWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(ENpcsWindow)));
@@ -65,7 +65,7 @@ namespace InventoryTools.Commands
 
         [Command("/athighlight")]
         [Aliases("/atf")]
-        [HelpMessage("開啟／關閉指定列表的標示，並同時關閉其他標示。")]
+        [HelpMessage("Toggles the specified list's highlight on/off, turning off any other highlighting in the process.")]
         public  void FilterToggleCommand(string command, string args)
         {
             Logger.LogTrace(command);
@@ -81,7 +81,7 @@ namespace InventoryTools.Commands
         }
 
         [Command("/openlist")]
-        [HelpMessage("開啟／關閉顯示單一列表內容的視窗。")]
+        [HelpMessage("Open/closes a window displaying the contents of a single list.")]
         public  void OpenFilterCommand(string command, string args)
         {
             if (args.Trim() == "")
@@ -103,56 +103,56 @@ namespace InventoryTools.Commands
         }
 
         [Command("/crafts")]
-        [HelpMessage("開啟 Allagan Tools 製作視窗")]
+        [HelpMessage("Opens the allagan tools crafts window")]
         public  void OpenCraftsWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(CraftsWindow)));
         }
 
         [Command("/airships")]
-        [HelpMessage("開啟 Allagan Tools 飛空艇視窗")]
+        [HelpMessage("Opens the allagan tools airships window")]
         public  void ToggleAirshipsWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(AirshipsWindow)));
         }
 
         [Command("/submarines")]
-        [HelpMessage("開啟 Allagan Tools 潛水艇視窗")]
+        [HelpMessage("Opens the allagan tools submarines window")]
         public  void ToggleSubmarinesWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(SubmarinesWindow)));
         }
 
         [Command("/retainerventures")]
-        [HelpMessage("開啟 Allagan Tools 僱員探險視窗")]
+        [HelpMessage("Opens the allagan tools retainer ventures window")]
         public  void ToggleToggleRetainerTasksWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(RetainerTasksWindow)));
         }
 
         [Command("/atconfig")]
-        [HelpMessage("開啟 Allagan Tools 設定視窗")]
+        [HelpMessage("Opens the allagan tools configuration window")]
         public  void OpenConfigurationWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(ConfigurationWindow)));
         }
 
         [Command("/athelp")]
-        [HelpMessage("開啟 Allagan Tools 幫助視窗")]
+        [HelpMessage("Opens the allagan tools help window")]
         public void OpenHelpWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(HelpWindow)));
         }
 
         [Command("/atdebug")]
-        [HelpMessage("開啟 Allagan Tools 除錯視窗")]
+        [HelpMessage("Opens the allagan tools debug window")]
         public void ToggleDebugWindow(string command, string args)
         {
             _mediatorService.Publish(new ToggleDalamudWindowMessage(typeof(AllaganDebugWindow)));
         }
 
         [Command("/atclearhighlights", "/atclearfilter")]
-        [HelpMessage("清除目前啟用的標示。傳入 background 或 ui 可分別關閉背景或介面的標示。")]
+        [HelpMessage("Clears the currently active highlighting. Pass in background or ui to turn off highlighting for the background and ui highlighting respectively.")]
         public void ClearFilter(string command, string args)
         {
             args = args.Trim();
@@ -172,14 +172,14 @@ namespace InventoryTools.Commands
         }
 
         [Command("/atcloselists", "/atclosefilters")]
-        [HelpMessage("關閉所有列表視窗。")]
+        [HelpMessage("Closes all list windows.")]
         public void CloseFilterWindows(string command, string args)
         {
             _mediatorService.Publish(new CloseWindowsByTypeMessage(typeof(FilterWindow)));
         }
 
         [Command("/atclearall")]
-        [HelpMessage("關閉所有列表視窗並清除所有啟用中的標示。傳入 background 或 ui 可分別只關閉背景或介面的標示。")]
+        [HelpMessage("Closes all list windows and clears all active highlighting. Pass in background or ui to close just the background or ui highlighting respectively.")]
         public void ClearAll(string command, string args)
         {
             ClearFilter(command, args);
@@ -187,14 +187,14 @@ namespace InventoryTools.Commands
         }
 
         [Command("/craftoverlay")]
-        [HelpMessage("切換製作覆蓋層視窗。")]
+        [HelpMessage("Toggles the crafting overlay window.")]
         public void CraftOverlay(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(CraftOverlayWindow)));
         }
 
         [Command("/atrecommend", "/atr")]
-        [HelpMessage("切換裝備推薦視窗。")]
+        [HelpMessage("Toggles the equipment recommendation window.")]
         public void EquipmentRecommendation(string command, string args)
         {
             _mediatorService.Publish(new ToggleGenericWindowMessage(typeof(EquipmentSuggestWindow)));
@@ -202,7 +202,7 @@ namespace InventoryTools.Commands
 
         [Command("/moreinfo")]
         [Aliases("/itemwindow")]
-        [HelpMessage("開啟指定道具的詳細資訊視窗。請提供道具名稱或道具編號。")]
+        [HelpMessage("Opens the more information window for a specific item. Provide the name of the item or the ID of the item.")]
         public void MoreInformation(string command, string args)
         {
             args = args.Trim();

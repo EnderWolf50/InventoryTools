@@ -40,6 +40,12 @@ namespace InventoryTools.Extensions
                     return Loc.T("Items");
                 case SettingCategory.Highlighting:
                     return Loc.T("Highlighting");
+                case SettingCategory.None:
+                    return Loc.T("None");
+                case SettingCategory.Misc:
+                    return Loc.T("Misc");
+                case SettingCategory.Troubleshooting:
+                    return Loc.T("Troubleshooting");
                 case SettingCategory.EquipmentRecommendation:
                     return Loc.T("Equipment Recommendations");
             }

@@ -1,3 +1,5 @@
+using System.Collections.Generic;
+using DalaMock.Host.Mediator;
 using InventoryTools.Logic.Columns.Abstract;
 using InventoryTools.Services;
 using Microsoft.Extensions.Logging;
@@ -19,6 +21,14 @@ namespace InventoryTools.Logic.Columns
 
             return null;
         }
+        public override List<MessageBase>? DoDraw(SearchResult searchResult, string? currentValue, int rowIndex,
+            FilterConfiguration filterConfiguration, ColumnConfiguration columnConfiguration)
+        {
+            if (currentValue is not null)
+                currentValue = currentValue[..^2] + Loc.T("%%");
+            return base.DoDraw(searchResult, currentValue, rowIndex, filterConfiguration, columnConfiguration);
+        }
+
         public override FilterType AvailableIn => Logic.FilterType.SearchFilter | Logic.FilterType.SortingFilter;
         public override string Name { get; set; } = "Spiritbond";
         public override float Width { get; set; } = 90.0f;

@@ -40,7 +40,7 @@ public class DefaultFilterCharacter : ISampleFilter
     }
 
     public string Name => "Character";
-    public string SampleDefaultName => "Character";
+    public string SampleDefaultName => Loc.T("Character");
 
     public string SampleDescription =>
         Loc.T("This will add a list that will be preconfigured to show the items in your character's bags.");
